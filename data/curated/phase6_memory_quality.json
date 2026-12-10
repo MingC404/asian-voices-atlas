@@ -1,0 +1,38 @@
+{
+  "source_records_reviewed": 16,
+  "fact_updates_including_phase5": 4,
+  "coordinate_upgrades": [
+    {
+      "id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "precision": "site"
+    },
+    {
+      "id": "53275054-b45b-5911-867a-abc461c0af2f",
+      "precision": "site"
+    }
+  ],
+  "same_name_station_candidates": [
+    {
+      "id": "60",
+      "gtfs": "B13",
+      "line": "West End",
+      "routes": "D"
+    },
+    {
+      "id": "72",
+      "gtfs": "N03",
+      "line": "Sea Beach",
+      "routes": "N"
+    },
+    {
+      "id": "242",
+      "gtfs": "F26",
+      "line": "6th Av - Culver",
+      "routes": "F G"
+    }
+  ],
+  "held": [],
+  "unchanged_location_reason": "Other records retain city/reference precision: sources do not identify a reliably geocoded public site, are policy references, or privacy prevents finer publication. No city centroid is relabeled as site-level.",
+  "private_residential_coordinates_published": 0,
+  "remote_writes": 0
+}

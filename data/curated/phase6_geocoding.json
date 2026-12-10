@@ -1,0 +1,822 @@
+{
+  "10800 Torre Ave., Cupertino, CA 95014, Cupertino, CA": {
+    "query": "10800 Torre Ave., Cupertino, CA 95014, Cupertino, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10800+Torre+Ave.%2C+Cupertino%2C+CA+95014%2C+Cupertino%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "10800 TORRE AVE, CUPERTINO, CA, 95014",
+    "coordinates": [
+      -122.029147988651,
+      37.318335710996
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "388 9th St, Oakland, CA 94607, Oakland, CA": {
+    "query": "388 9th St, Oakland, CA 94607, Oakland, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=388+9th+St%2C+Oakland%2C+CA+94607%2C+Oakland%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "388 9TH ST, OAKLAND, CA, 94607",
+    "coordinates": [
+      -122.271844324466,
+      37.800350843859
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Paseo Padre Pkwy & Walnut Ave, Fremont, CA, Fremont, CA": {
+    "query": "Paseo Padre Pkwy & Walnut Ave, Fremont, CA, Fremont, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Paseo+Padre+Pkwy+%26+Walnut+Ave%2C+Fremont%2C+CA%2C+Fremont%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "200 N Grand Ave, Los Angeles, CA 90012, Los Angeles, CA": {
+    "query": "200 N Grand Ave, Los Angeles, CA 90012, Los Angeles, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200+N+Grand+Ave%2C+Los+Angeles%2C+CA+90012%2C+Los+Angeles%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "200 N GRAND AVE, LOS ANGELES, CA, 90012",
+    "coordinates": [
+      -118.247700490477,
+      34.056995515922
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Irvine City Hall Lawn, 1 Civic Center Plaza, Irvine, CA": {
+    "query": "Irvine City Hall Lawn, 1 Civic Center Plaza, Irvine, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Irvine+City+Hall+Lawn%2C+1+Civic+Center+Plaza%2C+Irvine%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "1 CIVIC CENTER PLZ, IRVINE, CA, 92606",
+    "coordinates": [
+      -117.826300321793,
+      33.687524276951
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "1315 10th St, Sacramento, CA 95814, Sacramento, CA": {
+    "query": "1315 10th St, Sacramento, CA 95814, Sacramento, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1315+10th+St%2C+Sacramento%2C+CA+95814%2C+Sacramento%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "1315 10TH ST, SACRAMENTO, CA, 95814",
+    "coordinates": [
+      -121.494921447183,
+      38.576770901007
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "2301 S Wentworth Ave, Chicago, IL 60616, Chicago, IL": {
+    "query": "2301 S Wentworth Ave, Chicago, IL 60616, Chicago, IL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2301+S+Wentworth+Ave%2C+Chicago%2C+IL+60616%2C+Chicago%2C+IL&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "2301 S WENTWORTH AVE, CHICAGO, IL, 60616",
+    "coordinates": [
+      -87.631896532505,
+      41.850931867253
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Post Oak Blvd & Westheimer Rd, Houston, TX, Houston, TX": {
+    "query": "Post Oak Blvd & Westheimer Rd, Houston, TX, Houston, TX",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Post+Oak+Blvd+%26+Westheimer+Rd%2C+Houston%2C+TX%2C+Houston%2C+TX&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "POST OAK BLVD & WESTHEIMER RD, HOUSTON, TX, 77056",
+    "coordinates": [
+      -95.460906032359,
+      29.740906019819
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "2049 Coit Rd. Unit 300, Plano, TX 75075, Plano, TX": {
+    "query": "2049 Coit Rd. Unit 300, Plano, TX 75075, Plano, TX",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2049+Coit+Rd.+Unit+300%2C+Plano%2C+TX+75075%2C+Plano%2C+TX&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "2049 COIT RD, PLANO, TX, 75075",
+    "coordinates": [
+      -96.770245983408,
+      33.029566053776
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "200 E Colfax Ave, Denver, CO 80203, Denver, CO": {
+    "query": "200 E Colfax Ave, Denver, CO 80203, Denver, CO",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200+E+Colfax+Ave%2C+Denver%2C+CO+80203%2C+Denver%2C+CO&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "200 E COLFAX AVE, DENVER, CO, 80203",
+    "coordinates": [
+      -104.984403184626,
+      39.739996725077
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "2 Lincoln Memorial Cir NW, Washington, DC 20002, Washington, DC": {
+    "query": "2 Lincoln Memorial Cir NW, Washington, DC 20002, Washington, DC",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2+Lincoln+Memorial+Cir+NW%2C+Washington%2C+DC+20002%2C+Washington%2C+DC&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Beach St & Hudson St, Boston, MA, Boston, MA": {
+    "query": "Beach St & Hudson St, Boston, MA, Boston, MA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Beach+St+%26+Hudson+St%2C+Boston%2C+MA%2C+Boston%2C+MA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "BEACH ST & HUDSON ST, BOSTON, MA, 02111",
+    "coordinates": [
+      -71.059875023959,
+      42.351228012743
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Broadway Sidewalk (West Side of City Hall Park), New York, NY, New York, NY": {
+    "query": "Broadway Sidewalk (West Side of City Hall Park), New York, NY, New York, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Broadway+Sidewalk+%28West+Side+of+City+Hall+Park%29%2C+New+York%2C+NY%2C+New+York%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "1550 Franklin Avenue, Mineola, NY, Mineola, NY": {
+    "query": "1550 Franklin Avenue, Mineola, NY, Mineola, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1550+Franklin+Avenue%2C+Mineola%2C+NY%2C+Mineola%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "1550 FRANKLIN AVE, MINEOLA, NY, 11501",
+    "coordinates": [
+      -73.639000732055,
+      40.73813768185
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "100 Main St, Millburn, NJ 07041, Millburn, NJ": {
+    "query": "100 Main St, Millburn, NJ 07041, Millburn, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=100+Main+St%2C+Millburn%2C+NJ+07041%2C+Millburn%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "100 MAIN ST, MILLBURN, NJ, 07041",
+    "coordinates": [
+      -74.306991337437,
+      40.720492888758
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "357 S. Livingston Ave., Livingston, NJ 07039, Livingston, NJ": {
+    "query": "357 S. Livingston Ave., Livingston, NJ 07039, Livingston, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=357+S.+Livingston+Ave.%2C+Livingston%2C+NJ+07039%2C+Livingston%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "357 S LIVINGSTON AVE, LIVINGSTON, NJ, 07039",
+    "coordinates": [
+      -74.31481542476,
+      40.782913567254
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "600 E 4th Street, Charlotte, NC 28202, Charlotte, NC": {
+    "query": "600 E 4th Street, Charlotte, NC 28202, Charlotte, NC",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600+E+4th+Street%2C+Charlotte%2C+NC+28202%2C+Charlotte%2C+NC&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "600 E 4TH ST, CHARLOTTE, NC, 28202",
+    "coordinates": [
+      -80.839212861788,
+      35.222019006959
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "101 Dry Avenue, Cary, NC 27511, Cary, NC": {
+    "query": "101 Dry Avenue, Cary, NC 27511, Cary, NC",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=101+Dry+Avenue%2C+Cary%2C+NC+27511%2C+Cary%2C+NC&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "101 DRY AVE, CARY, NC, 27511",
+    "coordinates": [
+      -78.781314657472,
+      35.783003686053
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "333 S Franklin St, Tampa, FL 33602, Tampa, FL": {
+    "query": "333 S Franklin St, Tampa, FL 33602, Tampa, FL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=333+S+Franklin+St%2C+Tampa%2C+FL+33602%2C+Tampa%2C+FL&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "333 S FRANKLIN ST, TAMPA, FL, 33602",
+    "coordinates": [
+      -82.455497974405,
+      27.941968023641
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "2055 Niagara Falls Blvd, Amherst, NY 14228, Amherst, NY": {
+    "query": "2055 Niagara Falls Blvd, Amherst, NY 14228, Amherst, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2055+Niagara+Falls+Blvd%2C+Amherst%2C+NY+14228%2C+Amherst%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "2055 NIAGARA FALLS BLVD, AMHERST, NY, 14228",
+    "coordinates": [
+      -78.822214710264,
+      43.01103144893
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "4201 Central Pkwy, Dublin, CA 94568, Dublin, CA": {
+    "query": "4201 Central Pkwy, Dublin, CA 94568, Dublin, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4201+Central+Pkwy%2C+Dublin%2C+CA+94568%2C+Dublin%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "4201 CENTRAL PKWY, DUBLIN, CA, 94568",
+    "coordinates": [
+      -121.879552133891,
+      37.708773112391
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "耶鲁大学 Beinecke Plaza, New Haven, CT": {
+    "query": "耶鲁大学 Beinecke Plaza, New Haven, CT",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E8%80%B6%E9%B2%81%E5%A4%A7%E5%AD%A6+Beinecke+Plaza%2C+New+Haven%2C+CT&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "纽约市政厅外（City Hall，242 Broadway, Manhattan, NY）, Manhattan, NY": {
+    "query": "纽约市政厅外（City Hall，242 Broadway, Manhattan, NY）, Manhattan, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E7%BA%BD%E7%BA%A6%E5%B8%82%E6%94%BF%E5%8E%85%E5%A4%96%EF%BC%88City+Hall%EF%BC%8C242+Broadway%2C+Manhattan%2C+NY%EF%BC%89%2C+Manhattan%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Moʻoheau Park Bandstand（369 Kamehameha Ave, Hilo, HI）, Hilo, HI": {
+    "query": "Moʻoheau Park Bandstand（369 Kamehameha Ave, Hilo, HI）, Hilo, HI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Mo%CA%BBoheau+Park+Bandstand%EF%BC%88369+Kamehameha+Ave%2C+Hilo%2C+HI%EF%BC%89%2C+Hilo%2C+HI&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "369 KAMEHAMEHA AVE, HILO, HI, 96720",
+    "coordinates": [
+      -155.08465929855,
+      19.723744945219
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "夏威夷州议会大厦（Hawaii State Capitol，415 S Beretania St, Honolulu, HI 96813）, Honolulu, HI": {
+    "query": "夏威夷州议会大厦（Hawaii State Capitol，415 S Beretania St, Honolulu, HI 96813）, Honolulu, HI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E5%A4%8F%E5%A8%81%E5%A4%B7%E5%B7%9E%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6%EF%BC%88Hawaii+State+Capitol%EF%BC%8C415+S+Beretania+St%2C+Honolulu%2C+HI+96813%EF%BC%89%2C+Honolulu%2C+HI&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "275 W Kaahumanu Ave, Kahului, HI 96732, Kahului, HI": {
+    "query": "275 W Kaahumanu Ave, Kahului, HI 96732, Kahului, HI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=275+W+Kaahumanu+Ave%2C+Kahului%2C+HI+96732%2C+Kahului%2C+HI&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "275 W KAAHUMANU AVE, KAHULUI, HI, 96732",
+    "coordinates": [
+      -156.477196111845,
+      20.88865883867
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Tom McCall Waterfront Park（98 SW Naito Pkwy, Portland, OR 97204）, Portland, OR": {
+    "query": "Tom McCall Waterfront Park（98 SW Naito Pkwy, Portland, OR 97204）, Portland, OR",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Tom+McCall+Waterfront+Park%EF%BC%8898+SW+Naito+Pkwy%2C+Portland%2C+OR+97204%EF%BC%89%2C+Portland%2C+OR&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "98 SW NAITO PKWY, PORTLAND, OR, 97201",
+    "coordinates": [
+      -122.670386781812,
+      45.52152533679
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "尔湾市政厅草坪（Irvine City Hall Lawn，1 Civic Center Plaza, Irvine, CA 92606）, Irvine, CA": {
+    "query": "尔湾市政厅草坪（Irvine City Hall Lawn，1 Civic Center Plaza, Irvine, CA 92606）, Irvine, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E5%B0%94%E6%B9%BE%E5%B8%82%E6%94%BF%E5%8E%85%E8%8D%89%E5%9D%AA%EF%BC%88Irvine+City+Hall+Lawn%EF%BC%8C1+Civic+Center+Plaza%2C+Irvine%2C+CA+92606%EF%BC%89%2C+Irvine%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Bellevue Downtown Park（10201 NE 4th St, Bellevue, WA 98004）, Bellevue, WA": {
+    "query": "Bellevue Downtown Park（10201 NE 4th St, Bellevue, WA 98004）, Bellevue, WA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Bellevue+Downtown+Park%EF%BC%8810201+NE+4th+St%2C+Bellevue%2C+WA+98004%EF%BC%89%2C+Bellevue%2C+WA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "10201 NE 4TH ST, BELLEVUE, WA, 98004",
+    "coordinates": [
+      -122.204219157426,
+      47.613774789543
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "843 Stockton Street, San Francisco, CA, San Francisco, CA": {
+    "query": "843 Stockton Street, San Francisco, CA, San Francisco, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=843+Stockton+Street%2C+San+Francisco%2C+CA%2C+San+Francisco%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "843 STOCKTON ST, SAN FRANCISCO, CA, 94108",
+    "coordinates": [
+      -122.407892503613,
+      37.79363965675
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Crissy Field 集合（1199 E Beach），可免费停车, San Francisco, CA": {
+    "query": "Crissy Field 集合（1199 E Beach），可免费停车, San Francisco, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Crissy+Field+%E9%9B%86%E5%90%88%EF%BC%881199+E+Beach%EF%BC%89%EF%BC%8C%E5%8F%AF%E5%85%8D%E8%B4%B9%E5%81%9C%E8%BD%A6%2C+San+Francisco%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "旧金山市政厅 Polk Street 台阶（1 Dr Carlton B Goodlett Pl）, San Francisco, CA": {
+    "query": "旧金山市政厅 Polk Street 台阶（1 Dr Carlton B Goodlett Pl）, San Francisco, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E6%97%A7%E9%87%91%E5%B1%B1%E5%B8%82%E6%94%BF%E5%8E%85+Polk+Street+%E5%8F%B0%E9%98%B6%EF%BC%881+Dr+Carlton+B+Goodlett+Pl%EF%BC%89%2C+San+Francisco%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "210 E 400 S, Salt Lake City, UT, Salt Lake City, UT": {
+    "query": "210 E 400 S, Salt Lake City, UT, Salt Lake City, UT",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=210+E+400+S%2C+Salt+Lake+City%2C+UT%2C+Salt+Lake+City%2C+UT&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "210 E 400 S, SALT LAKE CITY, UT, 84111",
+    "coordinates": [
+      -111.885288333952,
+      40.760593690671
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "72nd St 与 Dodge St 路口的人行道（靠近 Target），Omaha, NE, Omaha, NE": {
+    "query": "72nd St 与 Dodge St 路口的人行道（靠近 Target），Omaha, NE, Omaha, NE",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=72nd+St+%E4%B8%8E+Dodge+St+%E8%B7%AF%E5%8F%A3%E7%9A%84%E4%BA%BA%E8%A1%8C%E9%81%93%EF%BC%88%E9%9D%A0%E8%BF%91+Target%EF%BC%89%EF%BC%8COmaha%2C+NE%2C+Omaha%2C+NE&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "6710 Clayton Rd, Richmond Heights, MO 63117, Richmond Heights, MO": {
+    "query": "6710 Clayton Rd, Richmond Heights, MO 63117, Richmond Heights, MO",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6710+Clayton+Rd%2C+Richmond+Heights%2C+MO+63117%2C+Richmond+Heights%2C+MO&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "6710 CLAYTON RD, RICHMOND HEIGHTS, MO, 63117",
+    "coordinates": [
+      -90.316307407375,
+      38.634490074063
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Wooldridge Square（900 Guadalupe St）, Austin, TX": {
+    "query": "Wooldridge Square（900 Guadalupe St）, Austin, TX",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Wooldridge+Square%EF%BC%88900+Guadalupe+St%EF%BC%89%2C+Austin%2C+TX&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "900 GUADALUPE ST, AUSTIN, TX, 78701",
+    "coordinates": [
+      -97.745277649852,
+      30.271890720621
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "明尼苏达州议会大厦 Upper Mall，MLK Blvd 北侧, St. Paul, MN": {
+    "query": "明尼苏达州议会大厦 Upper Mall，MLK Blvd 北侧, St. Paul, MN",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E6%98%8E%E5%B0%BC%E8%8B%8F%E8%BE%BE%E5%B7%9E%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6+Upper+Mall%EF%BC%8CMLK+Blvd+%E5%8C%97%E4%BE%A7%2C+St.+Paul%2C+MN&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "5680 Nolensville Pk, Nashville, TN 37211, Nashville, TN": {
+    "query": "5680 Nolensville Pk, Nashville, TN 37211, Nashville, TN",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5680+Nolensville+Pk%2C+Nashville%2C+TN+37211%2C+Nashville%2C+TN&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "5680 NOLENSVILLE PIKE, NASHVILLE, TN, 37211",
+    "coordinates": [
+      -86.713341846082,
+      36.046745884011
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "100 North Side Square, Huntsville, AL 35801, Huntsville, AL": {
+    "query": "100 North Side Square, Huntsville, AL 35801, Huntsville, AL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=100+North+Side+Square%2C+Huntsville%2C+AL+35801%2C+Huntsville%2C+AL&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "100 NORTHSIDE SQ, HUNTSVILLE, AL, 35801",
+    "coordinates": [
+      -86.585834274288,
+      34.730391193489
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "400 S Monroe St, Tallahassee, FL, Tallahassee, FL": {
+    "query": "400 S Monroe St, Tallahassee, FL, Tallahassee, FL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=400+S+Monroe+St%2C+Tallahassee%2C+FL%2C+Tallahassee%2C+FL&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "400 S MONROE ST, TALLAHASSEE, FL, 32399",
+    "coordinates": [
+      -84.280698770816,
+      30.438134315101
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "400 S Orange Ave, Orlando, FL 32801, Orlando, FL": {
+    "query": "400 S Orange Ave, Orlando, FL 32801, Orlando, FL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=400+S+Orange+Ave%2C+Orlando%2C+FL+32801%2C+Orlando%2C+FL&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "400 S ORANGE AVE, ORLANDO, FL, 32801",
+    "coordinates": [
+      -81.378959733629,
+      28.538315907505
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "149 Church St, Burlington, VT 05401, Burlington, VT": {
+    "query": "149 Church St, Burlington, VT 05401, Burlington, VT",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=149+Church+St%2C+Burlington%2C+VT+05401%2C+Burlington%2C+VT&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "149 CHURCH ST, BURLINGTON, VT, 05401",
+    "coordinates": [
+      -73.212573025269,
+      44.476011701933
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "AsiaTown Cleveland（3236 Payne Ave, Cleveland, OH 44114）, Cleveland, OH": {
+    "query": "AsiaTown Cleveland（3236 Payne Ave, Cleveland, OH 44114）, Cleveland, OH",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=AsiaTown+Cleveland%EF%BC%883236+Payne+Ave%2C+Cleveland%2C+OH+44114%EF%BC%89%2C+Cleveland%2C+OH&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "3236 PAYNE AVE, CLEVELAND, OH, 44114",
+    "coordinates": [
+      -81.665827929159,
+      41.5086627971
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "141 号公路（Peachtree Parkway）与 McGinnis Ferry Rd 交叉口南侧人行道，Johns Creek, GA, Johns Creek, GA": {
+    "query": "141 号公路（Peachtree Parkway）与 McGinnis Ferry Rd 交叉口南侧人行道，Johns Creek, GA, Johns Creek, GA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=141+%E5%8F%B7%E5%85%AC%E8%B7%AF%EF%BC%88Peachtree+Parkway%EF%BC%89%E4%B8%8E+McGinnis+Ferry+Rd+%E4%BA%A4%E5%8F%89%E5%8F%A3%E5%8D%97%E4%BE%A7%E4%BA%BA%E8%A1%8C%E9%81%93%EF%BC%8CJohns+Creek%2C+GA%2C+Johns+Creek%2C+GA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "匹兹堡市县政府大楼门廊（City-County Building Portico，414 Grant St）, Pittsburgh, PA": {
+    "query": "匹兹堡市县政府大楼门廊（City-County Building Portico，414 Grant St）, Pittsburgh, PA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E5%8C%B9%E5%85%B9%E5%A0%A1%E5%B8%82%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%A4%A7%E6%A5%BC%E9%97%A8%E5%BB%8A%EF%BC%88City-County+Building+Portico%EF%BC%8C414+Grant+St%EF%BC%89%2C+Pittsburgh%2C+PA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Calder Plaza，300 Monroe Ave NW, Grand Rapids, MI 49503；在市政厅旁的红色雕塑处集合, Grand Rapids, MI": {
+    "query": "Calder Plaza，300 Monroe Ave NW, Grand Rapids, MI 49503；在市政厅旁的红色雕塑处集合, Grand Rapids, MI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Calder+Plaza%EF%BC%8C300+Monroe+Ave+NW%2C+Grand+Rapids%2C+MI+49503%EF%BC%9B%E5%9C%A8%E5%B8%82%E6%94%BF%E5%8E%85%E6%97%81%E7%9A%84%E7%BA%A2%E8%89%B2%E9%9B%95%E5%A1%91%E5%A4%84%E9%9B%86%E5%90%88%2C+Grand+Rapids%2C+MI&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "2 Woodward Ave, Detroit, MI 48226, Detroit, MI": {
+    "query": "2 Woodward Ave, Detroit, MI 48226, Detroit, MI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2+Woodward+Ave%2C+Detroit%2C+MI+48226%2C+Detroit%2C+MI&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "2 WOODWARD AVE, DETROIT, MI, 48226",
+    "coordinates": [
+      -83.044504758001,
+      42.328935285986
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "3405 Valley Road, Basking Ridge, NJ 07920, Basking Ridge, NJ": {
+    "query": "3405 Valley Road, Basking Ridge, NJ 07920, Basking Ridge, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3405+Valley+Road%2C+Basking+Ridge%2C+NJ+07920%2C+Basking+Ridge%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "3405 VALLEY RD, BASKING RIDGE, NJ, 07920",
+    "coordinates": [
+      -74.562739801567,
+      40.661314249717
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "46 Mountain Blvd, Warren, NJ 07059, Warren, NJ": {
+    "query": "46 Mountain Blvd, Warren, NJ 07059, Warren, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=46+Mountain+Blvd%2C+Warren%2C+NJ+07059%2C+Warren%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "46 MOUNTAIN BLVD EXD, WARREN, NJ, 07059",
+    "coordinates": [
+      -74.49755491821,
+      40.616502334973
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "第 44 街和 Fort Hamilton Parkway 路口，邻近梁杰财遇袭的地铁站, Brooklyn, NY": {
+    "query": "第 44 街和 Fort Hamilton Parkway 路口，邻近梁杰财遇袭的地铁站, Brooklyn, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E7%AC%AC+44+%E8%A1%97%E5%92%8C+Fort+Hamilton+Parkway+%E8%B7%AF%E5%8F%A3%EF%BC%8C%E9%82%BB%E8%BF%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E7%9A%84%E5%9C%B0%E9%93%81%E7%AB%99%2C+Brooklyn%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Broadway Sidewalk (West Side of City Hall Park), New York, NY, Manhattan, NY": {
+    "query": "Broadway Sidewalk (West Side of City Hall Park), New York, NY, Manhattan, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Broadway+Sidewalk+%28West+Side+of+City+Hall+Park%29%2C+New+York%2C+NY%2C+Manhattan%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Asian American Arts Alliance（29 West 38th Street，9 楼）, Manhattan, NY": {
+    "query": "Asian American Arts Alliance（29 West 38th Street，9 楼）, Manhattan, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Asian+American+Arts+Alliance%EF%BC%8829+West+38th+Street%EF%BC%8C9+%E6%A5%BC%EF%BC%89%2C+Manhattan%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Crossgates Mall Road 与 Courage Way 路口（纽约州奥尔巴尼都会区）, Albany, NY": {
+    "query": "Crossgates Mall Road 与 Courage Way 路口（纽约州奥尔巴尼都会区）, Albany, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Crossgates+Mall+Road+%E4%B8%8E+Courage+Way+%E8%B7%AF%E5%8F%A3%EF%BC%88%E7%BA%BD%E7%BA%A6%E5%B7%9E%E5%A5%A5%E5%B0%94%E5%B7%B4%E5%B0%BC%E9%83%BD%E4%BC%9A%E5%8C%BA%EF%BC%89%2C+Albany%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "史泰登岛区政厅外台阶（Staten Island Borough Hall）, Staten Island, NY": {
+    "query": "史泰登岛区政厅外台阶（Staten Island Borough Hall）, Staten Island, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E5%8F%B2%E6%B3%B0%E7%99%BB%E5%B2%9B%E5%8C%BA%E6%94%BF%E5%8E%85%E5%A4%96%E5%8F%B0%E9%98%B6%EF%BC%88Staten+Island+Borough+Hall%EF%BC%89%2C+Staten+Island%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "30 Grace Ave, Great Neck, NY, Great Neck, NY": {
+    "query": "30 Grace Ave, Great Neck, NY, Great Neck, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=30+Grace+Ave%2C+Great+Neck%2C+NY%2C+Great+Neck%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "30 GRACE AVE, GREAT NECK, NY, 11021",
+    "coordinates": [
+      -73.725852678899,
+      40.788791232714
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "从华埠友谊门（10th St 和 Arch St 路口）出发，经 Market Street 向西至市政府，绕行一圈后返回, Philadelphia, PA": {
+    "query": "从华埠友谊门（10th St 和 Arch St 路口）出发，经 Market Street 向西至市政府，绕行一圈后返回, Philadelphia, PA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E4%BB%8E%E5%8D%8E%E5%9F%A0%E5%8F%8B%E8%B0%8A%E9%97%A8%EF%BC%8810th+St+%E5%92%8C+Arch+St+%E8%B7%AF%E5%8F%A3%EF%BC%89%E5%87%BA%E5%8F%91%EF%BC%8C%E7%BB%8F+Market+Street+%E5%90%91%E8%A5%BF%E8%87%B3%E5%B8%82%E6%94%BF%E5%BA%9C%EF%BC%8C%E7%BB%95%E8%A1%8C%E4%B8%80%E5%9C%88%E5%90%8E%E8%BF%94%E5%9B%9E%2C+Philadelphia%2C+PA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "钱德勒市政厅正门前（Chandler City Hall，175 S Arizona Ave, Chandler, AZ 85225）, Chandler, AZ": {
+    "query": "钱德勒市政厅正门前（Chandler City Hall，175 S Arizona Ave, Chandler, AZ 85225）, Chandler, AZ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E9%92%B1%E5%BE%B7%E5%8B%92%E5%B8%82%E6%94%BF%E5%8E%85%E6%AD%A3%E9%97%A8%E5%89%8D%EF%BC%88Chandler+City+Hall%EF%BC%8C175+S+Arizona+Ave%2C+Chandler%2C+AZ+85225%EF%BC%89%2C+Chandler%2C+AZ&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Waterfront Park（1600 Pacific Highway, San Diego, CA 92101）, San Diego, CA": {
+    "query": "Waterfront Park（1600 Pacific Highway, San Diego, CA 92101）, San Diego, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Waterfront+Park%EF%BC%881600+Pacific+Highway%2C+San+Diego%2C+CA+92101%EF%BC%89%2C+San+Diego%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "1600 PACIFIC HWY, SAN DIEGO, CA, 92101",
+    "coordinates": [
+      -117.171405941667,
+      32.723464408956
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "纳舒厄市政厅门前（Nashua City Hall，229 Main St）。注意：周日举行，比各地晚一天, Nashua, NH": {
+    "query": "纳舒厄市政厅门前（Nashua City Hall，229 Main St）。注意：周日举行，比各地晚一天, Nashua, NH",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E7%BA%B3%E8%88%92%E5%8E%84%E5%B8%82%E6%94%BF%E5%8E%85%E9%97%A8%E5%89%8D%EF%BC%88Nashua+City+Hall%EF%BC%8C229+Main+St%EF%BC%89%E3%80%82%E6%B3%A8%E6%84%8F%EF%BC%9A%E5%91%A8%E6%97%A5%E4%B8%BE%E8%A1%8C%EF%BC%8C%E6%AF%94%E5%90%84%E5%9C%B0%E6%99%9A%E4%B8%80%E5%A4%A9%2C+Nashua%2C+NH&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "ACA Chinese Community Center（32585 Concord Dr., Madison Heights, MI 48071）, Madison Heights, MI": {
+    "query": "ACA Chinese Community Center（32585 Concord Dr., Madison Heights, MI 48071）, Madison Heights, MI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=ACA+Chinese+Community+Center%EF%BC%8832585+Concord+Dr.%2C+Madison+Heights%2C+MI+48071%EF%BC%89%2C+Madison+Heights%2C+MI&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "32585 CONCORD DR, MADISON HEIGHTS, MI, 48071",
+    "coordinates": [
+      -83.11304303458,
+      42.531931680971
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "家和超市广场（Marlton Plaza，2005 E Marlton Pike）, Cherry Hill, NJ": {
+    "query": "家和超市广场（Marlton Plaza，2005 E Marlton Pike）, Cherry Hill, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=%E5%AE%B6%E5%92%8C%E8%B6%85%E5%B8%82%E5%B9%BF%E5%9C%BA%EF%BC%88Marlton+Plaza%EF%BC%8C2005+E+Marlton+Pike%EF%BC%89%2C+Cherry+Hill%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Buckingham Memorial Fountain; Buckingham Fountain, 301 S Columbus Dr, Chicago, IL 60605, Chicago Area, IL": {
+    "query": "Buckingham Memorial Fountain; Buckingham Fountain, 301 S Columbus Dr, Chicago, IL 60605, Chicago Area, IL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Buckingham+Memorial+Fountain%3B+Buckingham+Fountain%2C+301+S+Columbus+Dr%2C+Chicago%2C+IL+60605%2C+Chicago+Area%2C+IL&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Harms Woods – North; Morton Grove, IL 60053, Chicago Area, IL": {
+    "query": "Harms Woods – North; Morton Grove, IL 60053, Chicago Area, IL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Harms+Woods+%E2%80%93+North%3B+Morton+Grove%2C+IL+60053%2C+Chicago+Area%2C+IL&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Busse Woods – Picnic Grove 31; Elk Grove Village, IL, Chicago Area, IL": {
+    "query": "Busse Woods – Picnic Grove 31; Elk Grove Village, IL, Chicago Area, IL",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Busse+Woods+%E2%80%93+Picnic+Grove+31%3B+Elk+Grove+Village%2C+IL%2C+Chicago+Area%2C+IL&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Saddle River Park – Wild Duck Pond; Meet at the 4th parking lot, 1133 E Ridgewood Ave, Ridgewood, NJ, Bergen County, NJ": {
+    "query": "Saddle River Park – Wild Duck Pond; Meet at the 4th parking lot, 1133 E Ridgewood Ave, Ridgewood, NJ, Bergen County, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Saddle+River+Park+%E2%80%93+Wild+Duck+Pond%3B+Meet+at+the+4th+parking+lot%2C+1133+E+Ridgewood+Ave%2C+Ridgewood%2C+NJ%2C+Bergen+County%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Brooklyn – Marine Park; 3000 Fillmore Ave, Brooklyn, NY 11229, New York Area, NY": {
+    "query": "Brooklyn – Marine Park; 3000 Fillmore Ave, Brooklyn, NY 11229, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Brooklyn+%E2%80%93+Marine+Park%3B+3000+Fillmore+Ave%2C+Brooklyn%2C+NY+11229%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "3000 FILLMORE AVE, BROOKLYN, NY, 11234",
+    "coordinates": [
+      -73.93786462852,
+      40.608268137046
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Manhattan – Grand Army Plaza; 5th Ave & E 60th St, New York, NY 10019, New York Area, NY": {
+    "query": "Manhattan – Grand Army Plaza; 5th Ave & E 60th St, New York, NY 10019, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Manhattan+%E2%80%93+Grand+Army+Plaza%3B+5th+Ave+%26+E+60th+St%2C+New+York%2C+NY+10019%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "5TH AVE & E 60TH ST, NEW YORK, NY, 10022",
+    "coordinates": [
+      -73.972553005229,
+      40.764898003942
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Queens – Corona Park Unisphere; Flushing, NY 11354, New York Area, NY": {
+    "query": "Queens – Corona Park Unisphere; Flushing, NY 11354, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Queens+%E2%80%93+Corona+Park+Unisphere%3B+Flushing%2C+NY+11354%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "TimeoutError"
+  },
+  "Long Island – Bethpage State Park Playground; Old Bethpage, NY 11804, New York Area, NY": {
+    "query": "Long Island – Bethpage State Park Playground; Old Bethpage, NY 11804, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Long+Island+%E2%80%93+Bethpage+State+Park+Playground%3B+Old+Bethpage%2C+NY+11804%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Westchester – Dunkin' at Scarsdale Train Station; 10 Depot Pl, Scarsdale, NY 10583, New York Area, NY": {
+    "query": "Westchester – Dunkin' at Scarsdale Train Station; 10 Depot Pl, Scarsdale, NY 10583, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Westchester+%E2%80%93+Dunkin%27+at+Scarsdale+Train+Station%3B+10+Depot+Pl%2C+Scarsdale%2C+NY+10583%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Jersey City – McDonald's; 325 Grove St, Jersey City, NJ 07303, Jersey City, NJ": {
+    "query": "Jersey City – McDonald's; 325 Grove St, Jersey City, NJ 07303, Jersey City, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Jersey+City+%E2%80%93+McDonald%27s%3B+325+Grove+St%2C+Jersey+City%2C+NJ+07303%2C+Jersey+City%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "325 GROVE ST, JERSEY CITY, NJ, 07302",
+    "coordinates": [
+      -74.043033093344,
+      40.719573702822
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Jersey City – 325 Grove St; 325 Grove St, Jersey City, NJ 07303, Jersey City, NJ": {
+    "query": "Jersey City – 325 Grove St; 325 Grove St, Jersey City, NJ 07303, Jersey City, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Jersey+City+%E2%80%93+325+Grove+St%3B+325+Grove+St%2C+Jersey+City%2C+NJ+07303%2C+Jersey+City%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "325 GROVE ST, JERSEY CITY, NJ, 07302",
+    "coordinates": [
+      -74.043033093344,
+      40.719573702822
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Princeton Shopping Center – Starbucks; 301 N Harrison St, Princeton, NJ 08540, Princeton, NJ": {
+    "query": "Princeton Shopping Center – Starbucks; 301 N Harrison St, Princeton, NJ 08540, Princeton, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Princeton+Shopping+Center+%E2%80%93+Starbucks%3B+301+N+Harrison+St%2C+Princeton%2C+NJ+08540%2C+Princeton%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "301 N HARRISON ST, PRINCETON, NJ, 08540",
+    "coordinates": [
+      -74.651625836959,
+      40.362321545131
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Cove Island; Stamford, CT 06902, Stamford, CT": {
+    "query": "Cove Island; Stamford, CT 06902, Stamford, CT",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Cove+Island%3B+Stamford%2C+CT+06902%2C+Stamford%2C+CT&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Central Park – Maine Monument (Columbus Circle entrance); Central Park South at Columbus Circle, New York, NY 10019, New York Area, NY": {
+    "query": "Central Park – Maine Monument (Columbus Circle entrance); Central Park South at Columbus Circle, New York, NY 10019, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Central+Park+%E2%80%93+Maine+Monument+%28Columbus+Circle+entrance%29%3B+Central+Park+South+at+Columbus+Circle%2C+New+York%2C+NY+10019%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Long Island – Chinese School; Wenwood Dr, Glen Head, NY 11545, New York Area, NY": {
+    "query": "Long Island – Chinese School; Wenwood Dr, Glen Head, NY 11545, New York Area, NY",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Long+Island+%E2%80%93+Chinese+School%3B+Wenwood+Dr%2C+Glen+Head%2C+NY+11545%2C+New+York+Area%2C+NY&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Fremont – Paseo Padre Pkwy & Walnut Ave; Paseo Padre Pkwy & Walnut Ave, Fremont, CA, San Francisco Bay Area, CA": {
+    "query": "Fremont – Paseo Padre Pkwy & Walnut Ave; Paseo Padre Pkwy & Walnut Ave, Fremont, CA, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Fremont+%E2%80%93+Paseo+Padre+Pkwy+%26+Walnut+Ave%3B+Paseo+Padre+Pkwy+%26+Walnut+Ave%2C+Fremont%2C+CA%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "San José City Hall; 200 E Santa Clara St, San José, CA 95113, San Francisco Bay Area, CA": {
+    "query": "San José City Hall; 200 E Santa Clara St, San José, CA 95113, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=San+Jos%C3%A9+City+Hall%3B+200+E+Santa+Clara+St%2C+San+Jos%C3%A9%2C+CA+95113%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "200 E SANTA CLARA ST, SAN JOSE, CA, 95113",
+    "coordinates": [
+      -121.886224209159,
+      37.338163163635
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Cupertino Library; 10800 Torre Ave, Cupertino, CA 95014, San Francisco Bay Area, CA": {
+    "query": "Cupertino Library; 10800 Torre Ave, Cupertino, CA 95014, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Cupertino+Library%3B+10800+Torre+Ave%2C+Cupertino%2C+CA+95014%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "10800 TORRE AVE, CUPERTINO, CA, 95014",
+    "coordinates": [
+      -122.029147988651,
+      37.318335710996
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Emerald Glen Park; Emerald Glen Park, Dublin, CA, San Francisco Bay Area, CA": {
+    "query": "Emerald Glen Park; Emerald Glen Park, Dublin, CA, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Emerald+Glen+Park%3B+Emerald+Glen+Park%2C+Dublin%2C+CA%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Oakland Chinatown – Pacific Renaissance Plaza; Pacific Renaissance Plaza, Oakland, CA, San Francisco Bay Area, CA": {
+    "query": "Oakland Chinatown – Pacific Renaissance Plaza; Pacific Renaissance Plaza, Oakland, CA, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Oakland+Chinatown+%E2%80%93+Pacific+Renaissance+Plaza%3B+Pacific+Renaissance+Plaza%2C+Oakland%2C+CA%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "San Francisco – 843 Stockton St; 843 Stockton St, San Francisco, CA, San Francisco Bay Area, CA": {
+    "query": "San Francisco – 843 Stockton St; 843 Stockton St, San Francisco, CA, San Francisco Bay Area, CA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=San+Francisco+%E2%80%93+843+Stockton+St%3B+843+Stockton+St%2C+San+Francisco%2C+CA%2C+San+Francisco+Bay+Area%2C+CA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "843 STOCKTON ST, SAN FRANCISCO, CA, 94108",
+    "coordinates": [
+      -122.407892503613,
+      37.79363965675
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Huron High School – parking lot by the tennis courts; Meet and park by the tennis courts, 2727 Fuller Rd, Ann Arbor, MI 48103, Ann Arbor, MI": {
+    "query": "Huron High School – parking lot by the tennis courts; Meet and park by the tennis courts, 2727 Fuller Rd, Ann Arbor, MI 48103, Ann Arbor, MI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Huron+High+School+%E2%80%93+parking+lot+by+the+tennis+courts%3B+Meet+and+park+by+the+tennis+courts%2C+2727+Fuller+Rd%2C+Ann+Arbor%2C+MI+48103%2C+Ann+Arbor%2C+MI&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Hawk Woods Park; Auburn Hills, MI, Detroit Area, MI": {
+    "query": "Hawk Woods Park; Auburn Hills, MI, Detroit Area, MI",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Hawk+Woods+Park%3B+Auburn+Hills%2C+MI%2C+Detroit+Area%2C+MI&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Peace Valley Park (Lake Galena); Meet and park at the lot near the dam, Doylestown, PA, Philadelphia Area, PA": {
+    "query": "Peace Valley Park (Lake Galena); Meet and park at the lot near the dam, Doylestown, PA, Philadelphia Area, PA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Peace+Valley+Park+%28Lake+Galena%29%3B+Meet+and+park+at+the+lot+near+the+dam%2C+Doylestown%2C+PA%2C+Philadelphia+Area%2C+PA&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Betzwood Park; Sullivan Ln, Norristown, PA 19406, Philadelphia Area, PA": {
+    "query": "Betzwood Park; Sullivan Ln, Norristown, PA 19406, Philadelphia Area, PA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Betzwood+Park%3B+Sullivan+Ln%2C+Norristown%2C+PA+19406%2C+Philadelphia+Area%2C+PA&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Middlesex Greenway – trailhead entrance; Middlesex Greenway trailhead, Metuchen, NJ, Middlesex County, NJ": {
+    "query": "Middlesex Greenway – trailhead entrance; Middlesex Greenway trailhead, Metuchen, NJ, Middlesex County, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Middlesex+Greenway+%E2%80%93+trailhead+entrance%3B+Middlesex+Greenway+trailhead%2C+Metuchen%2C+NJ%2C+Middlesex+County%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Horseshoe Lake – park pavilion; Horseshoe Lake Park, Eyland Ave, Morris County, NJ, Morris County, NJ": {
+    "query": "Horseshoe Lake – park pavilion; Horseshoe Lake Park, Eyland Ave, Morris County, NJ, Morris County, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Horseshoe+Lake+%E2%80%93+park+pavilion%3B+Horseshoe+Lake+Park%2C+Eyland+Ave%2C+Morris+County%2C+NJ%2C+Morris+County%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Duke Island Park – park pavilion; Duke Island Park, Old York Rd, Bridgewater, NJ, Somerset County, NJ": {
+    "query": "Duke Island Park – park pavilion; Duke Island Park, Old York Rd, Bridgewater, NJ, Somerset County, NJ",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Duke+Island+Park+%E2%80%93+park+pavilion%3B+Duke+Island+Park%2C+Old+York+Rd%2C+Bridgewater%2C+NJ%2C+Somerset+County%2C+NJ&benchmark=Public_AR_Current&format=json",
+    "status": "error",
+    "error_type": "HTTPError"
+  },
+  "Creve Coeur Park – Taco Bell Shelter; 13450 Marine Ave, St. Louis, MO 63146, St. Louis Area, MO": {
+    "query": "Creve Coeur Park – Taco Bell Shelter; 13450 Marine Ave, St. Louis, MO 63146, St. Louis Area, MO",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Creve+Coeur+Park+%E2%80%93+Taco+Bell+Shelter%3B+13450+Marine+Ave%2C+St.+Louis%2C+MO+63146%2C+St.+Louis+Area%2C+MO&benchmark=Public_AR_Current&format=json",
+    "status": "unmatched"
+  },
+  "Windhaven Meadows Park; 5400 Windhaven Pkwy, Plano, TX 75093, Dallas–Fort Worth Area, TX": {
+    "query": "Windhaven Meadows Park; 5400 Windhaven Pkwy, Plano, TX 75093, Dallas–Fort Worth Area, TX",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Windhaven+Meadows+Park%3B+5400+Windhaven+Pkwy%2C+Plano%2C+TX+75093%2C+Dallas%E2%80%93Fort+Worth+Area%2C+TX&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "5400 WINDHAVEN PKWY, PLANO, TX, 75093",
+    "coordinates": [
+      -96.807777220482,
+      33.057422044012
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Horseshoe Trails Park; 2700-2710 Dove Rd, Grapevine, TX 76051, Dallas–Fort Worth Area, TX": {
+    "query": "Horseshoe Trails Park; 2700-2710 Dove Rd, Grapevine, TX 76051, Dallas–Fort Worth Area, TX",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Horseshoe+Trails+Park%3B+2700-2710+Dove+Rd%2C+Grapevine%2C+TX+76051%2C+Dallas%E2%80%93Fort+Worth+Area%2C+TX&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "2710 DOVE RD, GRAPEVINE, TX, 76051",
+    "coordinates": [
+      -97.10524904415,
+      32.955533732571
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  },
+  "Rock Mill Park; 3100 Kimball Bridge Rd, Alpharetta, GA 30022, Atlanta Area, GA": {
+    "query": "Rock Mill Park; 3100 Kimball Bridge Rd, Alpharetta, GA 30022, Atlanta Area, GA",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Rock+Mill+Park%3B+3100+Kimball+Bridge+Rd%2C+Alpharetta%2C+GA+30022%2C+Atlanta+Area%2C+GA&benchmark=Public_AR_Current&format=json",
+    "status": "matched",
+    "matched_address": "3100 KIMBALL BRIDGE RD, ALPHARETTA, GA, 30022",
+    "coordinates": [
+      -84.267640404571,
+      34.050085112379
+    ],
+    "precision": "street",
+    "method": "Census interpolated address, not a surveyed venue entrance"
+  }
+}

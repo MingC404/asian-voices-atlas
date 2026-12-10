@@ -1,0 +1,26 @@
+export const eventInput = {
+  title: "TEST — fictional community forum",
+  action_type: "Community Forum",
+  format: "Online",
+  start_local: "2027-02-15T18:00",
+  end_local: "2027-02-15T19:00",
+  timezone: "America/New_York",
+  city: null,
+  state: null,
+  public_location: null,
+  longitude: null,
+  latitude: null,
+  organizer: "TEST fictional organizer",
+  description: "TEST only. Not a real public event or announcement.",
+  official_url: "https://example.org/test-announcement",
+  related_incident_id: null,
+  publicly_announced: true,
+  public_venue_confirmed: true,
+};
+export const correctionInput = {
+  record_id: "11111111-1111-4111-8111-111111111111",
+  record_type: "event",
+  issue_type: "incorrect_information",
+  description: "TEST correction; fictional information for isolated tests.",
+  source_url: "https://example.org/test-source",
+};

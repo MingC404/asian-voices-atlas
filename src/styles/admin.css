@@ -1,0 +1,50 @@
+.admin-main {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  height: auto;
+  overflow: auto;
+}
+.admin-main label {
+  display: block;
+  margin: 12px 0;
+}
+.admin-main form {
+  max-width: 650px;
+}
+.admin-main textarea {
+  width: 100%;
+}
+.admin-main article {
+  padding: 12px;
+  border-bottom: 1px solid #D5D8DE;
+}
+.admin-main nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.admin-main button {
+  margin: 4px;
+}
+.admin-main pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  max-height: 350px;
+  overflow: auto;
+}
+body:has(.admin-main) {
+  height: auto;
+  overflow: auto;
+}
+#editor {
+  padding: 20px;
+  border: 1px solid #D5D8DE;
+  margin-top: 20px;
+}
+#admin-status {
+  white-space: pre-wrap;
+  color: #002FA7;
+}

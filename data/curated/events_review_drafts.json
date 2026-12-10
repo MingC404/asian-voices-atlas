@@ -1,0 +1,62 @@
+[
+  {
+    "id": "13bc91b6-4392-59e0-9bb2-bf6f65c794dd",
+    "title": "Virtual commemoration of the 1871 Los Angeles Chinese massacre",
+    "description": "The museum publicly announced a virtual commemoration on October 24, 2020 at 5 p.m. PDT. Its archive preserves the program. No end time is supplied for this entry; it is a past online memorial, not a current invitation.",
+    "source_urls": [
+      "https://camla.org/commemoration/"
+    ],
+    "source_names": [
+      "Chinese American Museum, Los Angeles"
+    ],
+    "last_verified": "2026-12-09",
+    "publication_status": "draft",
+    "source_type": "curated",
+    "longitude": null,
+    "latitude": null,
+    "action_type": "Memorial",
+    "format": "Online",
+    "start_datetime": "2020-10-24T17:00:00-07:00",
+    "end_datetime": null,
+    "start_date": null,
+    "time_precision": "minute",
+    "timezone": "America/Los_Angeles",
+    "city": null,
+    "state": null,
+    "public_location": null,
+    "organizer": "Chinese American Museum, Los Angeles",
+    "official_url": "https://camla.org/commemoration/",
+    "event_status": "scheduled",
+    "related_incident_id": "c06ee3bf-cfad-5c2f-bd49-1eb154f6c572"
+  },
+  {
+    "id": "e9d282f4-8a68-5289-9aee-d8f83ae5505d",
+    "title": "Stop AAPI Hate Action statement on Jacky Jie Cai Liang",
+    "description": "A public advocacy statement mourns Liang and calls for investigation and solidarity. It explicitly notes that authorities had not established motive. This is an archived online statement, not a petition, fundraising page, or upcoming gathering.",
+    "source_urls": [
+      "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+    ],
+    "source_names": [
+      "Stop AAPI Hate Action"
+    ],
+    "last_verified": "2026-12-09",
+    "publication_status": "draft",
+    "source_type": "curated",
+    "longitude": null,
+    "latitude": null,
+    "action_type": "Other",
+    "format": "Online",
+    "start_datetime": null,
+    "end_datetime": null,
+    "start_date": "2026-12-07",
+    "time_precision": "day",
+    "timezone": "America/New_York",
+    "city": null,
+    "state": null,
+    "public_location": null,
+    "organizer": "Stop AAPI Hate Action",
+    "official_url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+    "event_status": "scheduled",
+    "related_incident_id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899"
+  }
+]

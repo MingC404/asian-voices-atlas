@@ -1,0 +1,30 @@
+{
+  "checked_on": "2026-12-09",
+  "meaning": "Source-level registry. Inclusion permits citation checks, not blanket truth, licensing or publication approval; each record still needs fact-check evidence.",
+  "hosts": [
+    "www.lapl.org",
+    "civicmemory.la",
+    "www.archives.gov",
+    "www.loc.gov",
+    "tacomachinesepark.org",
+    "www.historylink.org",
+    "www.nps.gov",
+    "home.nps.gov",
+    "encyclopedia.densho.org",
+    "jmc.msu.edu",
+    "law.justia.com",
+    "www.justice.gov",
+    "manhattanda.org",
+    "apnews.com",
+    "www.cbsnews.com",
+    "www.brooklynda.org",
+    "stopaapihate.org",
+    "depts.washington.edu",
+    "documentedny.com",
+    "history.state.gov",
+    "www.aaldef.org",
+    "www.nysenate.gov",
+    "data.ny.gov",
+    "npgallery.nps.gov"
+  ]
+}

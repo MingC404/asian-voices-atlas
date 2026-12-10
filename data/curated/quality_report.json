@@ -1,0 +1,24 @@
+{
+  "verified_on": "2026-12-09",
+  "generated_at": "2026-12-09T23:08:36.122283+00:00",
+  "candidate_incidents": 16,
+  "historical": 10,
+  "recent": 6,
+  "candidate_actions": 3,
+  "source_checked_incidents": 16,
+  "source_checked_actions": 2,
+  "held_actions": [
+    {
+      "slug": "cadman-plaza-liang-march-2026",
+      "reason": "CAIPA is a documented participant, not proven sole organizer. Do not infer an organizer or start hour; exclude from import until resolved."
+    }
+  ],
+  "human_approved_for_publication": 0,
+  "duplicate_ids": [],
+  "near_duplicates": [],
+  "census_sha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29",
+  "coordinates": "Official Census 2025 representative place points rounded to 0.01 degree; no incident/residential coordinates. Manzanar withheld.",
+  "source_verification": "Core facts checked against linked sources on verified_on; not an independent full docket search or a legal certification. Link reachability is a separate check.",
+  "privacy": "No residential addresses, minor suspect identities, participant lists or personal contacts retained.",
+  "publication": "All imports are draft. Source-checked is not human approval. No remote database operations."
+}

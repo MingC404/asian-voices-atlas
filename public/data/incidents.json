@@ -1,0 +1,78 @@
+[
+  {
+    "id": "memory-1",
+    "title": "A neighborhood remembers (fictional)",
+    "date": "2021-05-12",
+    "city": "New York",
+    "state": "NY",
+    "coordinates": [
+      -73.98,
+      40.73
+    ],
+    "location_precision": "City-level illustrative point; not an incident address",
+    "incident_type": "Reported harassment",
+    "bias_status": "Not assessed ? fictional demonstration",
+    "legal_status": "No legal finding ? fictional demonstration",
+    "description": "A fictional record illustrating how community memory could be documented with context, sources, and careful language. This does not describe a real person, incident, or historical finding.",
+    "source_urls": [],
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "memory-2",
+    "title": "Stories from a changing street (fictional)",
+    "date": "2022-05-12",
+    "city": "San Francisco",
+    "state": "CA",
+    "coordinates": [
+      -122.42,
+      37.77
+    ],
+    "location_precision": "City-level illustrative point; not an incident address",
+    "incident_type": "Community displacement",
+    "bias_status": "Not assessed ? fictional demonstration",
+    "legal_status": "No legal finding ? fictional demonstration",
+    "description": "A fictional record illustrating how community memory could be documented with context, sources, and careful language. This does not describe a real person, incident, or historical finding.",
+    "source_urls": [],
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "memory-3",
+    "title": "An archive of belonging (fictional)",
+    "date": "2023-05-12",
+    "city": "Atlanta",
+    "state": "GA",
+    "coordinates": [
+      -84.39,
+      33.75
+    ],
+    "location_precision": "City-level illustrative point; not an incident address",
+    "incident_type": "Reported harassment",
+    "bias_status": "Not assessed ? fictional demonstration",
+    "legal_status": "No legal finding ? fictional demonstration",
+    "description": "A fictional record illustrating how community memory could be documented with context, sources, and careful language. This does not describe a real person, incident, or historical finding.",
+    "source_urls": [],
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "memory-4",
+    "title": "Remembering a community space (fictional)",
+    "date": "2024-05-12",
+    "city": "Chicago",
+    "state": "IL",
+    "coordinates": [
+      -87.63,
+      41.88
+    ],
+    "location_precision": "City-level illustrative point; not an incident address",
+    "incident_type": "Community displacement",
+    "bias_status": "Not assessed ? fictional demonstration",
+    "legal_status": "No legal finding ? fictional demonstration",
+    "description": "A fictional record illustrating how community memory could be documented with context, sources, and careful language. This does not describe a real person, incident, or historical finding.",
+    "source_urls": [],
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  }
+]

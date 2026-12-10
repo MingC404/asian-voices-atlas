@@ -1,0 +1,47 @@
+name: Publish Pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VITE_DATA_MODE: live
+      VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+      VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
+      VITE_SUBMISSION_ENDPOINT: ${{ vars.VITE_SUBMISSION_ENDPOINT }}
+      VITE_PUBLIC_SUBMISSIONS_ENABLED: ${{ vars.VITE_PUBLIC_SUBMISSIONS_ENABLED == 'true' && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Check public configuration without printing values
+        run: |
+          node --input-type=module -e "const e=process.env;if(!e.VITE_SUPABASE_URL||!e.VITE_SUPABASE_PUBLISHABLE_KEY?.startsWith('sb_publishable_'))process.exit(1);if(e.VITE_PUBLIC_SUBMISSIONS_ENABLED==='true'&&(!e.VITE_TURNSTILE_SITE_KEY?.startsWith('0x')||e.VITE_SUBMISSION_ENDPOINT!=='https://ava-intake.asian-voices-atlas.workers.dev'))process.exit(1)"
+      - run: npm test
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

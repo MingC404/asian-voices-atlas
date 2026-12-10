@@ -1,0 +1,304 @@
+[
+  {
+    "slug": "california-alien-land-law-1913",
+    "verification_status": "verified",
+    "evidence_checked_on": "2026-12-09",
+    "fact_check_notes": "Original act reproduced in FRUS 1913 document 723 gives approval date May 19, not a guessed January 1 date. Distinguish enactment from later enforcement.",
+    "verified_source_hosts": [
+      "history.state.gov",
+      "www.archives.gov"
+    ],
+    "payload": {
+      "id": "0ad44c21-71ac-56ff-8ccf-4075f4c86a58",
+      "title": "California alien land ownership restriction",
+      "title_zh": null,
+      "description": "California approved Chapter 113 on May 19, 1913. Its text restricted real-property rights of people ineligible for U.S. citizenship, subject to treaty provisions, and allowed agricultural leases of up to three years. Sacramento is a legislative reference point for a statewide policy, not a particular site of harm.",
+      "description_zh": null,
+      "date": "1913-05-19",
+      "city": "Sacramento",
+      "state": "CA",
+      "longitude": -121.47,
+      "latitude": 38.57,
+      "location_precision": "city",
+      "incident_type": "Institutional exclusion",
+      "bias_status": "Restrictions targeted those ineligible for citizenship, including Japanese immigrants.",
+      "legal_status": "Historical state legislation, not a criminal prosecution.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/executive-order-9066",
+        "https://history.state.gov/historicaldocuments/frus1913/d723"
+      ],
+      "last_verified": "2026-12-09",
+      "publication_status": "published",
+      "source_type": "curated",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Archives",
+        "U.S. Department of State, Office of the Historian: California Chapter 113 (1913)"
+      ]
+    },
+    "expected": {
+      "id": "0ad44c21-71ac-56ff-8ccf-4075f4c86a58",
+      "title": "California alien land ownership restriction",
+      "title_zh": null,
+      "description": "The National Archives describes California's 1913 restriction on land ownership by people ineligible for citizenship. Only the year is represented here. Sacramento is a state-capital reference point for a statewide policy, not the site of a particular victim's loss.",
+      "description_zh": null,
+      "date": null,
+      "city": "Sacramento",
+      "state": "CA",
+      "longitude": -121.47,
+      "latitude": 38.57,
+      "location_precision": "city",
+      "incident_type": "Institutional exclusion",
+      "bias_status": "Restrictions targeted those ineligible for citizenship, including Japanese immigrants.",
+      "legal_status": "Historical state legislation, not a criminal prosecution.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/executive-order-9066"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "year",
+      "date_text": "1913",
+      "source_names": [
+        "National Archives"
+      ]
+    }
+  },
+  {
+    "slug": "navroze-mody-assault-1987",
+    "verification_status": "verified",
+    "evidence_checked_on": "2026-12-09",
+    "fact_check_notes": "Independent history corroborates date and Hoboken location. Retain the civil ruling’s procedural qualification; do not convert historical reporting into a criminal hate-crime conviction.",
+    "verified_source_hosts": [
+      "law.justia.com",
+      "www.aaldef.org"
+    ],
+    "payload": {
+      "id": "484ec5ac-7226-57c3-9f1a-d6d4da57de7a",
+      "title": "Fatal assault on Navroze Mody",
+      "title_zh": null,
+      "description": "AALDEF’s 2024 republication of an independently reported history corroborates the September 27, 1987 assault on Navroze Mody in Hoboken. The cited 1991 civil decision recounts contested allegations using the plaintiff’s version for a summary-judgment motion; that procedural ruling is not a final liability or criminal bias finding. The point represents the city, not an attack address.",
+      "description_zh": null,
+      "date": "1987-09-27",
+      "city": "Hoboken",
+      "state": "NJ",
+      "longitude": -74.03,
+      "latitude": 40.75,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Racial-violence context appears in the plaintiff's account summarized by the court; no criminal bias finding is inferred.",
+      "legal_status": "1991 civil decision denied summary judgment; that procedural ruling is not a final liability or hate-crime finding.",
+      "source_urls": [
+        "https://law.justia.com/cases/federal/district-courts/FSupp/758/1027/1809376/",
+        "https://www.aaldef.org/news/the-juggernaut-the-dotbusters-were-not-a-joke/"
+      ],
+      "last_verified": "2026-12-09",
+      "publication_status": "published",
+      "source_type": "curated",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "U.S. District Court opinion, reproduced by Justia",
+        "AALDEF: The Juggernaut, May 23, 2024"
+      ]
+    },
+    "expected": {
+      "id": "484ec5ac-7226-57c3-9f1a-d6d4da57de7a",
+      "title": "Fatal assault on Navroze Mody",
+      "title_zh": null,
+      "description": "A federal civil decision recounts the September 27, 1987 assault that led to Navroze Mody's death and contested allegations about the police response. Its factual discussion adopts the plaintiff's version for a summary-judgment motion. The city-level record does not turn those allegations into a final merits finding.",
+      "description_zh": null,
+      "date": "1987-09-27",
+      "city": "Hoboken",
+      "state": "NJ",
+      "longitude": -74.03,
+      "latitude": 40.75,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Racial-violence context appears in the plaintiff's account summarized by the court; no criminal bias finding is inferred.",
+      "legal_status": "1991 civil decision denied summary judgment; that procedural ruling is not a final liability or hate-crime finding.",
+      "source_urls": [
+        "https://law.justia.com/cases/federal/district-courts/FSupp/758/1027/1809376/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "U.S. District Court opinion, reproduced by Justia"
+      ]
+    }
+  },
+  {
+    "slug": "jacky-jie-cai-liang-attack-2026",
+    "verification_status": "verified",
+    "evidence_checked_on": "2026-12-09",
+    "fact_check_notes": "Follow-up sources corroborate indictment, not conviction. Keep motive undetermined and juvenile identities omitted. Recheck December 14 hearing before any later release. Station disambiguated by official D-train account and MTA line/GTFS ID, all three same-name station rows retained in audit.",
+    "verified_source_hosts": [
+      "apnews.com",
+      "data.ny.gov",
+      "documentedny.com",
+      "stopaapihate.org",
+      "www.brooklynda.org",
+      "www.nysenate.gov"
+    ],
+    "payload": {
+      "id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "title": "Fatal subway attack on Jacky Jie Cai Liang",
+      "title_zh": null,
+      "description": "Jacky Jie Cai Liang was assaulted in Brooklyn on November 25 and died on December 4, 2026. An official state-senator statement identifies a D train and Fort Hamilton Parkway station. The marker uses the MTA station reference for the West End D station, not an exact platform position. No racial motive is inferred.",
+      "description_zh": "Jacky Jie Cai Liang 于2026年11月25日在布鲁克林遭袭，12月4日去世。州参议员办公室声明提及 D 线列车及 Fort Hamilton Parkway 站。地图使用 MTA 的 West End D 线车站参考坐标，不代表站台上的精确位置，也不据此推断种族动机。",
+      "date": "2026-11-25",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.994304,
+      "latitude": 40.640914,
+      "location_precision": "site",
+      "incident_type": "Individual violence",
+      "bias_status": "Motive remains undetermined in reviewed sources; community concern is not a judicial hate-crime finding.",
+      "legal_status": "Murder indictment reported December 7, 2026; December 8–9 follow-up reporting reviewed. Charges remain allegations, not convictions. No racial motive or hate-crime conviction is established by these sources as of December 9, 2026.",
+      "source_urls": [
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://apnews.com/article/938481103c649846969bd1b281ade301",
+        "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+        "https://documentedny.com/2026/12/08/upgraded-murder-charges-subway-attack/",
+        "https://apnews.com/article/442f87c91a02c71b4002cbe69003576d",
+        "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+        "https://data.ny.gov/d/39hk-dx4f"
+      ],
+      "last_verified": "2026-12-09",
+      "publication_status": "published",
+      "source_type": "curated",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Brooklyn District Attorney",
+        "Associated Press, December 7, 2026",
+        "Stop AAPI Hate Action",
+        "Documented, December 8, 2026",
+        "Associated Press, December 9, 2026",
+        "NY State Senate statement: D train and station",
+        "MTA Subway Stations: station 60 / B13"
+      ],
+      "location_source_url": "https://data.ny.gov/resource/39hk-dx4f.json?station_id=60",
+      "location_note": "MTA station reference: BMT West End, D route, station 60 / GTFS B13. Not the same-name Sea Beach N or Culver F/G stations; not an exact victim or platform position.",
+      "location_note_zh": "MTA 车站参考点：BMT West End 线 D 车，车站60／GTFS B13。不是同名的N线或F/G线车站，也不代表受害者或站台上的精确位置。"
+    },
+    "expected": {
+      "id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "title": "Fatal subway attack on Jacky Jie Cai Liang",
+      "title_zh": null,
+      "description": "Jacky Jie Cai Liang was assaulted in Brooklyn on November 25 and died on December 4, 2026. The DA's initial statement and subsequent reporting describe criminal proceedings. This record does not infer a racial motive and uses a New York City representative point rather than a subway-platform coordinate.",
+      "description_zh": null,
+      "date": "2026-11-25",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.94,
+      "latitude": 40.66,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Motive remains undetermined in reviewed sources; community concern is not a judicial hate-crime finding.",
+      "legal_status": "AP reported a murder indictment on December 7, 2026. Charges are allegations; no conviction is established in the sources reviewed as of December 9.",
+      "source_urls": [
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://apnews.com/article/938481103c649846969bd1b281ade301",
+        "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Brooklyn District Attorney",
+        "Associated Press, December 7, 2026",
+        "Stop AAPI Hate Action"
+      ]
+    },
+    "recheck_after": "2026-12-14"
+  },
+  {
+    "slug": "manzanar-opening-1942",
+    "verification_status": "verified",
+    "evidence_checked_on": "2026-12-09",
+    "fact_check_notes": "NPS public-domain cultural-landscape asset explicitly lists the historic site location and coordinates. This is not claimed to identify an individual arrival or residence.",
+    "verified_source_hosts": [
+      "www.nps.gov",
+      "encyclopedia.densho.org",
+      "npgallery.nps.gov"
+    ],
+    "expected": {
+      "id": "53275054-b45b-5911-867a-abc461c0af2f",
+      "title": "First arrivals at Manzanar detention facility",
+      "title_zh": null,
+      "description": "The National Park Service timeline records the first arrivals at Manzanar on March 21, 1942. Densho distinguishes the earlier reception-center period from the later War Relocation Authority administration. Coordinates are withheld here until a public-site representative point is independently checked.",
+      "description_zh": null,
+      "date": "1942-03-21",
+      "city": "Manzanar, Inyo County",
+      "state": "CA",
+      "longitude": null,
+      "latitude": null,
+      "location_precision": "public_site",
+      "incident_type": "Forced removal",
+      "bias_status": "Japanese American wartime confinement documented by NPS and Densho.",
+      "legal_status": "Wartime state confinement; no criminal hate-crime classification asserted.",
+      "source_urls": [
+        "https://www.nps.gov/articles/000/timeline-manzanar-1942-1945.htm",
+        "https://encyclopedia.densho.org/Manzanar/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Park Service",
+        "Densho Encyclopedia"
+      ]
+    },
+    "payload": {
+      "id": "53275054-b45b-5911-867a-abc461c0af2f",
+      "title": "First arrivals at Manzanar detention facility",
+      "title_zh": null,
+      "description": "The National Park Service timeline records the first arrivals at Manzanar on March 21, 1942. Densho distinguishes the earlier reception-center period from later War Relocation Authority administration. The marker uses an NPS cultural-landscape site reference, not an individual dwelling or reconstructed arrival location.",
+      "description_zh": "美国国家公园管理局时间线记载，首批被拘禁者于1942年3月21日抵达曼赞纳。Densho 区分了早期接收中心阶段与后来由战时迁置管理局管理的阶段。地图采用 NPS 文化景观资料中的历史遗址参考点，不是个人住所或重建的精确抵达位置。",
+      "date": "1942-03-21",
+      "city": "Manzanar, Inyo County",
+      "state": "CA",
+      "longitude": -118.154998779297,
+      "latitude": 36.7256011962891,
+      "location_precision": "site",
+      "incident_type": "Forced removal",
+      "bias_status": "Japanese American wartime confinement documented by NPS and Densho.",
+      "legal_status": "Wartime state confinement; no criminal hate-crime classification asserted.",
+      "source_urls": [
+        "https://www.nps.gov/articles/000/timeline-manzanar-1942-1945.htm",
+        "https://encyclopedia.densho.org/Manzanar/",
+        "https://npgallery.nps.gov/AssetDetail/48cdd6e8-319a-437e-b26b-6713941d9bfd"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Park Service",
+        "Densho Encyclopedia",
+        "NPS cultural-landscape metadata: public site coordinates"
+      ],
+      "location_source_url": "https://npgallery.nps.gov/AssetDetail/48cdd6e8-319a-437e-b26b-6713941d9bfd",
+      "location_note": "NPS Manzanar cultural-landscape location reference. Represents the public historic site, not any individual dwelling or precise arrival position.",
+      "location_note_zh": "NPS 曼赞纳文化景观资料中的地点参考，代表公共历史遗址，不是个人住所或首批抵达者的精确位置。"
+    }
+  }
+]

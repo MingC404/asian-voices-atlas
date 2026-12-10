@@ -1,0 +1,154 @@
+[
+  {
+    "id": "action-1",
+    "title": "An evening of shared memory (fictional)",
+    "action_type": "Vigil",
+    "format": "In person",
+    "start_datetime": "2027-02-12T18:00:00-05:00",
+    "end_datetime": "2027-02-12T20:00:00-05:00",
+    "timezone": "America/New_York",
+    "city": "New York",
+    "state": "NY",
+    "coordinates": [
+      -73.98,
+      40.73
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [
+      "memory-1"
+    ],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "action-2",
+    "title": "Community voices gathering (fictional)",
+    "action_type": "Rally",
+    "format": "In person",
+    "start_datetime": "2027-02-12T18:00:00-08:00",
+    "end_datetime": "2027-02-12T20:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "city": "San Francisco",
+    "state": "CA",
+    "coordinates": [
+      -122.42,
+      37.77
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [
+      "memory-2"
+    ],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "action-3",
+    "title": "Together in solidarity (fictional)",
+    "action_type": "March",
+    "format": "In person",
+    "start_datetime": "2027-02-12T18:00:00-05:00",
+    "end_datetime": "2027-02-12T20:00:00-05:00",
+    "timezone": "America/New_York",
+    "city": "Atlanta",
+    "state": "GA",
+    "coordinates": [
+      -84.39,
+      33.75
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [
+      "memory-3"
+    ],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "action-4",
+    "title": "A public listening circle (fictional)",
+    "action_type": "Community Forum",
+    "format": "Hybrid",
+    "start_datetime": "2027-02-12T18:00:00-06:00",
+    "end_datetime": "2027-02-12T20:00:00-06:00",
+    "timezone": "America/Chicago",
+    "city": "Chicago",
+    "state": "IL",
+    "coordinates": [
+      -87.63,
+      41.88
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [
+      "memory-4"
+    ],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "action-5",
+    "title": "Memory garden gathering (fictional)",
+    "action_type": "Memorial",
+    "format": "In person",
+    "start_datetime": "2027-02-12T18:00:00-08:00",
+    "end_datetime": "2027-02-12T20:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "city": "Seattle",
+    "state": "WA",
+    "coordinates": [
+      -122.33,
+      47.61
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  },
+  {
+    "id": "action-6",
+    "title": "Neighborhood story forum (fictional)",
+    "action_type": "Community Forum",
+    "format": "In person",
+    "start_datetime": "2026-06-12T18:00:00-07:00",
+    "end_datetime": "2026-06-12T20:00:00-07:00",
+    "timezone": "America/Los_Angeles",
+    "city": "Los Angeles",
+    "state": "CA",
+    "coordinates": [
+      -118.24,
+      34.05
+    ],
+    "public_location": "Illustrative city-level location; no real venue",
+    "organizer": "Fictional demonstration group",
+    "description": "A fictional community action used to demonstrate discovery and filtering. No public event has been announced. Do not travel to this map point.",
+    "official_url": null,
+    "related_incident_ids": [],
+    "event_status": "Fictional example ? not scheduled",
+    "moderation_status": "demo_only",
+    "last_verified": "2026-12-09",
+    "record_origin": "fictional_demo"
+  }
+]

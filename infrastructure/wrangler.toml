@@ -1,0 +1,11 @@
+name = "ava-intake"
+main = "intake-worker.js"
+compatibility_date = "2026-12-09"
+compatibility_flags = ["fetch_redirect_error"]
+
+[vars]
+PUBLIC_SUBMISSIONS_ENABLED = "true"
+TEST_ACCESS_REQUIRED = "false"
+ALLOWED_ORIGINS = "https://mingc404.github.io"
+EDGE_URL = "https://idrqevamoprynqzjazpj.supabase.co/functions/v1/community-submit"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_MeLJIHCIsKZotcVeSIwH-Q_3BDy1Qkt"

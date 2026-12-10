@@ -1,0 +1,611 @@
+{
+  "candidates": 126,
+  "publishable": 100,
+  "held": 25,
+  "with_coordinates": 49,
+  "online": 1,
+  "canada": 8,
+  "dec12_us": 85,
+  "dec12_ca": 7,
+  "offline_list_only": 50,
+  "runs": 34,
+  "tracker_only": 30,
+  "cancelled": 0,
+  "updated_from_original23": 3,
+  "removed_from_original23": [
+    "6890869f-fa6c-5abd-a354-f463d022ddf4"
+  ],
+  "exceptions": [
+    {
+      "number": "46",
+      "id": "7a270926-186a-5343-ab84-28ebb6dd7826",
+      "city": "Brooklyn",
+      "state": "NY",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Public meeting venue identity not independently established; do not expose an unverified possibly private address."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "47",
+      "id": "e5404570-bd5f-52d2-b28a-0c3ac184a0d2",
+      "city": "Brooklyn",
+      "state": "NY",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Court calendar and public access arrangements remain unverified."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 具体开庭时间和旁听安排以法院通知为准"
+      ]
+    },
+    {
+      "number": "4",
+      "id": "6642fa3a-9068-5ddf-bf4c-bec94a1bd7b8",
+      "city": "San Jose",
+      "state": "CA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+        "https://www.ucausa.org/national-rally#rally-san-jose"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "San Jose time conflict: forwarded change says 15:00-17:00, UCA and organizer registration still say 12:00.",
+        "Tracker and original organizer start times disagree."
+      ],
+      "changes": [],
+      "tracker_only": false,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 据读者转发的 SVCA Foundation 改期通知，因场地原因改为下午 3–5 点，地点不变。UCA 公开活动页及下方早版海报仍写中午 12 点，请在出发前核对主办方最新通知。"
+      ]
+    },
+    {
+      "number": "3",
+      "id": "6890869f-fa6c-5abd-a354-f463d022ddf4",
+      "city": "Cupertino",
+      "state": "CA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+        "https://www.ucausa.org/national-rally#rally-cupertino"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Cupertino meeting point conflict: tracker/registration 10350 Torre Ave versus UCA 10800; final meeting point explicitly pending."
+      ],
+      "changes": [],
+      "tracker_only": false,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 最终集合点待确认"
+      ]
+    },
+    {
+      "number": "new-31",
+      "id": "4ce2a304-e174-50d7-9a9b-9774b87bb9ca",
+      "city": "Olathe",
+      "state": "KS",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-28c2213d0ff435e812",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-28c2213d0ff435e812"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Public meeting venue remains provisional."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 地点为拟定，出发前请再确认"
+      ]
+    },
+    {
+      "number": "18",
+      "id": "e9fc7cca-d859-58ae-b6f5-ced58758bbeb",
+      "city": "Madison",
+      "state": "WI",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Specific meeting point has not been announced."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "16",
+      "id": "76cc4fbf-dbde-5d1c-b394-4f838ee2afba",
+      "city": "Iowa City",
+      "state": "IA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Conflicting 11:00 and 14:00-15:00 announcements remain unresolved."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 UCA 同时刊登了上午 11 点和下午 2 点到 3 点两版海报；读者帖称上午 11 点，最终时间仍待确认。出发前请核对主办方通知。",
+        "读者留言待确认 出发前请核对最新消息。"
+      ]
+    },
+    {
+      "number": "new-44",
+      "id": "d37e38fc-b308-551a-bef5-c60d3a9c423a",
+      "city": "Miami",
+      "state": "FL",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-miami-torch-20261212",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-miami-torch-20261212",
+        "https://www.ucausa.org/national-rally#rally-miami"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Venue is provisional and permit pending."
+      ],
+      "changes": [],
+      "tracker_only": false,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 主办方注明地点暂定，许可仍在办理。请在出发前查看原公告和海报。"
+      ]
+    },
+    {
+      "number": "new-47",
+      "id": "56286014-7b02-5998-afef-93cd80ea1ce3",
+      "city": "Markham",
+      "state": "ON",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-52d70c42b5d61c6324",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-52d70c42b5d61c6324"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Only an intersection area is given; the actual meeting point remains unconfirmed."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 仅据读者补充，出发前请核对时间和集合地点。",
+        "读者留言待确认 出发前请核对最新消息。"
+      ]
+    },
+    {
+      "number": "33",
+      "id": "7c971ac9-ae52-509b-9e28-7013a59a10cb",
+      "city": "Raleigh",
+      "state": "NC",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Start time explicitly tentative."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-53",
+      "id": "e1eaebd1-9953-5d10-9150-89674a4f3961",
+      "city": "Indianapolis",
+      "state": "IN",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-1a5cb0921f15921097",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-1a5cb0921f15921097"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Specific meeting point has not been announced."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "读者留言待确认 出发前请核对最新消息。"
+      ]
+    },
+    {
+      "number": "24",
+      "id": "684ee799-4d71-5992-b9ef-61613b4f339a",
+      "city": "Atlanta",
+      "state": "GA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Atlanta Liberty Plaza versus Doraville Asian Square: latest poster and UCA disagree; no original relocation notice verified."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 按最新提供的海报列为亚特兰大市区活动。美国华人联盟仍刊登旧版多拉维尔地点，两处不要混淆。"
+      ]
+    },
+    {
+      "number": "32",
+      "id": "8a160b65-7619-566a-8020-095011ab1795",
+      "city": "Princeton",
+      "state": "NJ",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+        "https://www.ucausa.org/national-rally#rally-princeton-nj"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Conflicting 13:00-14:00 and 14:00-16:00 schedules remain unresolved."
+      ],
+      "changes": [],
+      "tracker_only": false,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 美国华人联盟的活动列表和海报写下午 1–2 点；读者提供的另一版海报写下午 2–4 点。两版地点一致，尚未确认最终时段。"
+      ]
+    },
+    {
+      "number": "new-76",
+      "id": "7b6cecf9-effa-53ed-8dc4-ab19ab301743",
+      "city": "Columbus",
+      "state": "OH",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-columbus-uca-20261212",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-columbus-uca-20261212"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Time and venue not announced.",
+        "No usable exact start time."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-77",
+      "id": "9c59c0c0-9d01-5a17-a03b-29aa58b3f220",
+      "city": "Cincinnati",
+      "state": "OH",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-cincinnati-uca-20261212",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-cincinnati-uca-20261212"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Time and venue not announced.",
+        "No usable exact start time."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "45",
+      "id": "b0680c6b-5e52-503a-924e-3df9f824958f",
+      "city": "Montreal",
+      "state": "QC",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Time and venue both still under coordination."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 当地报道指集合时间、地点仍在协调，请以组织者后续公告为准。"
+      ]
+    },
+    {
+      "number": "36",
+      "id": "83a508f7-5b29-54b8-8255-74dc32773af5",
+      "city": "Columbia",
+      "state": "SC",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5"
+      ],
+      "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Start time not announced.",
+        "No usable exact start time."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 集会时间待公布"
+      ]
+    },
+    {
+      "number": "new-83",
+      "id": "c02497e1-df6a-5d0f-a4b2-f4437a69ecad",
+      "city": "Memphis",
+      "state": "TN",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-memphis-uca-20261212",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-memphis-uca-20261212"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Time and venue not announced.",
+        "No usable exact start time."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-87",
+      "id": "3f4cfdb6-4d18-51b1-b1ab-2e38b24e3d8c",
+      "city": "Riverside",
+      "state": "CA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-57aa39c0a5420d0aba",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-57aa39c0a5420d0aba"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Time explicitly awaiting verification."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 周日举行，比各地晚一天"
+      ]
+    },
+    {
+      "number": "new-89",
+      "id": "dc63b601-b578-5ddb-8ad2-a811b3fcb044",
+      "city": "Ottawa",
+      "state": "ON",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-792f410bdbfb20b0d4",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-792f410bdbfb20b0d4"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Venue provisional; time and public safety arrangements unconfirmed."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": [
+        "注意 主办方表示场地与安全协调仍在进行，出发前请查原文。"
+      ]
+    },
+    {
+      "number": "new-94",
+      "id": "2947b34d-9854-5cab-88c4-6a4573181e19",
+      "city": "Montclair",
+      "state": "NJ",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-montclair-downtown-vigil-20261215",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-montclair-downtown-vigil-20261215",
+        "https://www.ucausa.org/national-rally#rally-r-3a9caab8"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Registration link exists but a public venue has not been established; no private meeting address will be published."
+      ],
+      "changes": [],
+      "tracker_only": false,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-97",
+      "id": "37e0f96d-27b9-5457-8abd-ec95703e77b5",
+      "city": "Fort Lee",
+      "state": "NJ",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-fort-lee-commons-20261207",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-fort-lee-commons-20261207"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Historical record lacks an established public venue.",
+        "No usable public venue."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-98",
+      "id": "af7349ea-8a62-5344-8a08-993ba7f8a9b4",
+      "city": "Renton",
+      "state": "WA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-622f50343d22c3702d",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-622f50343d22c3702d"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Historical record lacks exact time and public venue.",
+        "No usable exact start time.",
+        "No usable public venue."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-99",
+      "id": "367d9cdf-3849-500e-98f5-89b6716ae3d0",
+      "city": "San Francisco",
+      "state": "CA",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2d01b927b2013a6037",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-2d01b927b2013a6037"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Historical record lacks exact time and public venue.",
+        "No usable exact start time.",
+        "No usable public venue."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    },
+    {
+      "number": "new-101",
+      "id": "9523e1d7-5fee-5d8c-b774-e6855624ea5a",
+      "city": "Chicago",
+      "state": "IL",
+      "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-0a7df6ffc3c120ae0a",
+      "source_urls": [
+        "https://houniaohome.com/tracker/jacky-liang/#event-x-0a7df6ffc3c120ae0a"
+      ],
+      "poster_version": null,
+      "checked_on": "2026-12-09",
+      "recommendation": "hold",
+      "hold_reasons": [
+        "Historical record lacks usable time and public venue.",
+        "No usable exact start time.",
+        "No usable public venue."
+      ],
+      "changes": [],
+      "tracker_only": true,
+      "verified_schedule": null,
+      "source_warnings": []
+    }
+  ],
+  "excluded": [
+    {
+      "anchor": "event-x-munich-odeonsplatz-20261210",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-amsterdam-museumplein-20261212",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-paris-bastille-20261212",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-dublin-gpo-20261212",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-chi-run-multi-20261212",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-296fcf09d89945afaf",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-barcelona-universitat-20261212",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-london-us-embassy-20261213",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-manchester-st-peters-square-20261213",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    },
+    {
+      "anchor": "event-x-paris-republique-20261213",
+      "reason": "Out of North American scope or umbrella directory (individual runs processed separately)."
+    }
+  ],
+  "checked_on": "2026-12-09",
+  "remote_writes": 0
+}

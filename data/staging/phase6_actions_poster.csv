@@ -1,0 +1,53 @@
+number|slug|city|state|country|date|start|end|timezone|venue|uncertainty
+1|sf-crissy-field|San Francisco|CA|US|2026-12-12|09:00|17:00|America/Los_Angeles|Crissy Field, 1199 E Beach|
+2|sf-city-hall|San Francisco|CA|US|2026-12-12|11:00||America/Los_Angeles|City Hall, Polk Street Steps|March begins 11:30
+3|cupertino-library|Cupertino|CA|US|2026-12-12|10:00||America/Los_Angeles|10350 / 10800 Torre Ave|Conflicting venue
+4|san-jose-city-hall|San Jose|CA|US|2026-12-12|12:00||America/Los_Angeles|City Hall, 200 E Santa Clara St|
+5|oakland-plaza|Oakland|CA|US|2026-12-12|12:00||America/Los_Angeles|Pacific Renaissance Plaza, 388 9th St|
+6|fremont-rally|Fremont|CA|US|2026-12-12|15:30|16:30|America/Los_Angeles|Paseo Padre Pkwy & Walnut Ave|
+7|bellevue-park|Bellevue|WA|US|2026-12-12|11:00|12:00|America/Los_Angeles|Bellevue Downtown Park, 10201 NE 4th St|
+8|los-angeles-city-hall|Los Angeles|CA|US|2026-12-12|11:00||America/Los_Angeles|City Hall / Grand Park, 200 N Spring St|
+9|irvine-city-hall|Irvine|CA|US|2026-12-12|10:30|12:00|America/Los_Angeles|Irvine City Hall Lawn, 1 Civic Center Plaza|
+10|portland-waterfront|Portland|OR|US|2026-12-12|14:30|16:30|America/Los_Angeles|Tom McCall Waterfront Park, 98 SW Naito Pkwy|
+11|sacramento-capitol|Sacramento|CA|US|2026-12-12|11:00|12:30|America/Los_Angeles|California State Capitol, 1315 10th St|
+12|chicago-chinatown|Chicago|IL|US|2026-12-12|13:00||America/Chicago|Allen Lee Plaza, 2301 S Wentworth Ave|Meeting point pending
+13|houston-galleria|Houston|TX|US|2026-12-12|13:00|16:00|America/Chicago|The Galleria, Post Oak Blvd & Westheimer Rd|
+14|plano-vigil|Plano|TX|US|2026-12-12|14:00|15:00|America/Chicago|Z Tao Marketplace, 2049 Coit Rd, Unit 300|
+15|austin-square|Austin|TX|US|2026-12-12|11:30||America/Chicago|Wooldridge Square, 900 Guadalupe St|Conflicting end time
+16|iowa-city-ped-mall|Iowa City|IA|US|2026-12-12|||America/Chicago|Ped Mall|11:00 or 14:00, unresolved
+17|st-paul-capitol|St. Paul|MN|US|2026-12-12|14:00|16:00|America/Chicago|Minnesota State Capitol Upper Mall|
+18|madison-rally|Madison|WI|US|2026-12-12|||America/Chicago|Downtown Madison|Time and venue pending
+19|denver-capitol|Denver|CO|US|2026-12-12|13:00|15:00|America/Denver|Colorado State Capitol, West Steps|
+20|honolulu-capitol|Honolulu|HI|US|2026-12-12|10:00|12:00|Pacific/Honolulu|Hawaii State Capitol, 415 S Beretania St|
+21|kahului-rally|Kahului|HI|US|2026-12-12|10:00||Pacific/Honolulu|275 W Kaahumanu Ave|Public venue identity to verify
+22|hilo-bandstand|Hilo|HI|US|2026-12-12|10:00||Pacific/Honolulu|Moʻoheau Park Bandstand, 369 Kamehameha Ave|
+23|washington-lincoln|Washington|DC|US|2026-12-12|13:00|16:00|America/New_York|Lincoln Memorial|
+24|atlanta-doraville|Doraville|GA|US|2026-12-12|14:00|16:00|America/New_York|Asian Square, 5150 Buford Hwy NE|Check updated location
+25|boston-chinatown|Boston|MA|US|2026-12-12|15:00||America/New_York|Chinatown Gateway, Beach St & Hudson St|
+26|philadelphia-chinatown|Philadelphia|PA|US|2026-12-12|12:00|15:00|America/New_York|10th St & Arch St|
+27|manhattan-city-hall|New York|NY|US|2026-12-12|12:00|15:00|America/New_York|City Hall Park, Broadway Sidewalk|
+28|brooklyn-vigil|New York|NY|US|2026-12-12|16:00|17:00|America/New_York|44th St & Fort Hamilton Pkwy|
+29|mineola-county|Mineola|NY|US|2026-12-12|12:00||America/New_York|Theodore Roosevelt Executive & Legislative Building, 1550 Franklin Ave|
+30|millburn-taylor|Millburn|NJ|US|2026-12-12|16:00||America/New_York|Taylor Park|
+31|livingston-town-hall|Livingston|NJ|US|2026-12-12|15:30|17:00|America/New_York|Livingston Town Hall, 357 S Livingston Ave|
+32|princeton-monument|Princeton|NJ|US|2026-12-12|13:00|14:00|America/New_York|Monument Park, Route 27 & Nassau St|Check latest schedule
+33|raleigh-capitol|Raleigh|NC|US|2026-12-12|13:00|14:00|America/New_York|NC State Capitol, 1 E Edenton St|Tentative
+34|charlotte-government|Charlotte|NC|US|2026-12-12|13:30|14:30|America/New_York|Charlotte-Mecklenburg Government Center, 600 E 4th St|
+35|cary-arts|Cary|NC|US|2026-12-12|17:00||America/New_York|Cary Arts Center, 101 Dry Ave|End time not announced
+36|columbia-state-house|Columbia|SC|US|2026-12-12|||America/New_York|SC State House, 1100 Gervais St|Time pending
+37|tampa-convention|Tampa|FL|US|2026-12-12|10:00|14:00|America/New_York|Tampa Convention Center, 333 S Franklin St|
+38|buffalo-amherst|Amherst|NY|US|2026-12-12|16:30|17:30|America/New_York|Asia Food Market, 2055 Niagara Falls Blvd|Time to verify
+39|vancouver-memorial|Vancouver|BC|CA|2026-12-12|13:00|15:00|America/Vancouver|Chinatown Memorial Square, Keefer St & Columbia St|
+40|richmond-library|Richmond|BC|CA|2026-12-12|15:00|17:00|America/Vancouver|Richmond Public Library Plaza, 7700 Minoru Gate|Tentative
+41|coquitlam-city-hall|Coquitlam|BC|CA|2026-12-12|14:00|15:00|America/Vancouver|Coquitlam City Hall, Guildford Way & Pinetree Way|
+42|kelowna-ben-lee|Kelowna|BC|CA|2026-12-12|11:00||America/Vancouver|Ben Lee Park|
+43|calgary-municipal|Calgary|AB|CA|2026-12-12|12:00|14:00|America/Edmonton|Municipal Plaza, 800 Macleod Trail SE|
+44|toronto-nathan-phillips|Toronto|ON|CA|2026-12-12|13:00|15:00|America/Toronto|Nathan Phillips Square, 100 Queen St W|
+45|montreal-bethune|Montreal|QC|CA|2026-12-12|13:00||America/Toronto|Place Bethune / Norman Bethune Square|To verify
+46|brooklyn-community-meeting|New York|NY|US|2026-12-09|19:00||America/New_York|6023 Fort Hamilton Pkwy|Public venue identity to verify
+47|brooklyn-family-court|New York|NY|US|2026-12-10|11:00||America/New_York|Brooklyn Family Court, 330 Jay St|Court schedule and public access require official confirmation
+48|markham-xinflix|Markham|ON|CA|2026-12-10|14:00|16:00|America/Toronto|Xinflix Auditorium, 421 Bentley St, Unit 8|
+49|uca-online-meeting|Online||US|2026-12-10|20:30||America/New_York|Online|No geographic point
+50|dublin-emerald|Dublin|CA|US|2026-12-13|15:00||America/Los_Angeles|Emerald Glen Park, 4201 Central Pkwy|
+51|nashua-city-hall|Nashua|NH|US|2026-12-13|13:00|14:00|America/New_York|Nashua City Hall, 229 Main St|To verify
+52|cherry-hill-vigil|Cherry Hill|NJ|US|2026-12-19|17:30|19:00|America/New_York|Marlton Plaza, 2005 E Marlton Pike|Rain date 2026-12-20

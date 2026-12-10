@@ -1,0 +1,7 @@
+project_id = "asian-voices-atlas"
+
+[functions.community-submit]
+verify_jwt = false
+import_map = "./functions/deno.json"
+# Public intake has its own fail-closed gateway, CAPTCHA and DB-backed limits.
+# A publishable key is not a user JWT. Never weaken handler checks to fix a 401.

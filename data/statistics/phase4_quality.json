@@ -1,0 +1,48 @@
+{
+  "source": "NYPD Reported Hate Crimes",
+  "category": "ANTI-ASIAN",
+  "source_url": "https://data.cityofnewyork.us/d/bqiq-cu78",
+  "boundary_url": "https://data.cityofnewyork.us/resource/y76i-bdw7.geojson?$limit=1000",
+  "boundary_metadata_url": "https://data.cityofnewyork.us/api/views/y76i-bdw7.json",
+  "boundary_rows_updated_at": 1793650994,
+  "boundary_release_note": "DCP metadata PDF edition 26D; API snapshot retained separately, current boundaries applied to historical complaints; not historical boundary reconstruction.",
+  "boundary_license": "DCP: freely available to agencies and public; informational purposes, no accuracy/fitness warranty. See nypp_metadata.pdf.",
+  "checked_on": "2026-12-09",
+  "raw_rows": 4575,
+  "distinct_complaints": 4217,
+  "anti_asian_distinct": 381,
+  "boundary_count": 78,
+  "unmatched_precincts": [],
+  "observed_years": [
+    2015,
+    2016,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "missing_years": [
+    2017
+  ],
+  "year_max_month": {
+    "2015": 7,
+    "2016": 7,
+    "2018": 12,
+    "2019": 12,
+    "2020": 12,
+    "2021": 12,
+    "2022": 12,
+    "2023": 12,
+    "2024": 12,
+    "2025": 12,
+    "2026": 9
+  },
+  "counts_semantics": "Unique complaint IDs, police bias classification, not convictions or victim risk. Zero means no matching record in this snapshot, not proven absence. Unobserved years are missing, not zero.",
+  "source_sha256": "5952cea1432d0e357031e6fba4a5a7b166264ddceb972a0987604837a6cc06c7",
+  "zcta_count": 33791
+}

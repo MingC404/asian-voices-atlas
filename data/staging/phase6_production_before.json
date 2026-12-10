@@ -1,0 +1,594 @@
+{
+  "incidents": [
+    {
+      "id": "04259cd5-21ba-5bc4-ad1e-613f25a28851",
+      "title": "Anti-Asian attack on Vilma Kari",
+      "title_zh": null,
+      "description": "Vilma Kari was attacked on a Midtown sidewalk in 2021. The Manhattan DA's plea announcement documents anti-Asian statements during the assault. This record omits the building address and uses the city's generalized representative point.",
+      "description_zh": null,
+      "date": "2021-03-29",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.94,
+      "latitude": 40.66,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Anti-Asian statements and hate-crime plea documented by the Manhattan DA.",
+      "legal_status": "Guilty plea documented December 2023; CBS reported a 15-year sentence on February 21, 2024.",
+      "source_urls": [
+        "https://manhattanda.org/d-a-bragg-announces-guilty-plea-of-brandon-elliot-for-2021-hate-crime-attack-on-65-year-old-asian-american-woman-in-midtown/",
+        "https://www.cbsnews.com/newyork/news/vilma-kari-anti-asian-hate-crime-hells-kitchen-brandon-elliot-sentenced/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Manhattan District Attorney",
+        "CBS New York"
+      ]
+    },
+    {
+      "id": "0507521c-5940-5f57-addc-986b7e6667fb",
+      "title": "Fatal attack on Yao Pan Ma",
+      "title_zh": null,
+      "description": "Yao Pan Ma was attacked in East Harlem on April 23, 2021 and died from his injuries on December 31. The Manhattan DA reports a guilty plea and sentence for manslaughter as a hate crime. The map point represents New York City, not the attack address.",
+      "description_zh": null,
+      "date": "2021-04-23",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.94,
+      "latitude": 40.66,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Anti-Asian targeting admitted in the guilty plea, per the Manhattan DA.",
+      "legal_status": "First-degree manslaughter as a hate crime; 22-year sentence reported March 31, 2023.",
+      "source_urls": [
+        "https://manhattanda.org/d-a-bragg-announces-sentencing-of-jarrod-powell-for-hate-crime-killing-of-yao-pan-ma/",
+        "https://apnews.com/article/27354bcf23c0193c556048fed87cb26c"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Manhattan District Attorney",
+        "Associated Press"
+      ]
+    },
+    {
+      "id": "0ad44c21-71ac-56ff-8ccf-4075f4c86a58",
+      "title": "California alien land ownership restriction",
+      "title_zh": null,
+      "description": "The National Archives describes California's 1913 restriction on land ownership by people ineligible for citizenship. Only the year is represented here. Sacramento is a state-capital reference point for a statewide policy, not the site of a particular victim's loss.",
+      "description_zh": null,
+      "date": null,
+      "city": "Sacramento",
+      "state": "CA",
+      "longitude": -121.47,
+      "latitude": 38.57,
+      "location_precision": "city",
+      "incident_type": "Institutional exclusion",
+      "bias_status": "Restrictions targeted those ineligible for citizenship, including Japanese immigrants.",
+      "legal_status": "Historical state legislation, not a criminal prosecution.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/executive-order-9066"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "year",
+      "date_text": "1913",
+      "source_names": [
+        "National Archives"
+      ]
+    },
+    {
+      "id": "23b6727b-5107-5b58-ad59-22694aafb352",
+      "title": "Anti-South Asian violence and expulsion in Bellingham",
+      "title_zh": null,
+      "description": "A mob attacked South Asian mill workers and drove the community out of Bellingham in September 1907. The University of Washington historical project documents the violence beginning on September 4. This city-level record does not reconstruct individual residences or victim locations.",
+      "description_zh": null,
+      "date": "1907-09-04",
+      "city": "Bellingham",
+      "state": "WA",
+      "longitude": -122.47,
+      "latitude": 48.75,
+      "location_precision": "city",
+      "incident_type": "Forced removal",
+      "bias_status": "Anti-South Asian targeting documented by the cited historical projects.",
+      "legal_status": "Historical mob violence and expulsion; no modern hate-crime adjudication asserted.",
+      "source_urls": [
+        "https://depts.washington.edu/civilr/bham_intro.shtml",
+        "https://www.historylink.org/File/8039"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "University of Washington, Seattle Civil Rights and Labor History Project",
+        "HistoryLink"
+      ]
+    },
+    {
+      "id": "24020c32-d726-5937-8953-31341b59ede6",
+      "title": "Racially motivated attack on a Bloomington bus passenger",
+      "title_zh": null,
+      "description": "A passenger of Chinese descent was attacked on a Bloomington Transit bus. DOJ records the guilty plea and federal sentence. This record withholds the victim's identifying details and maps only the city-level representative point.",
+      "description_zh": null,
+      "date": "2023-01-11",
+      "city": "Bloomington",
+      "state": "IN",
+      "longitude": -86.52,
+      "latitude": 39.16,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Race and national-origin motive admitted in the federal plea, according to DOJ.",
+      "legal_status": "Federal hate-crime guilty plea; 72-month sentence reported December 11, 2024.",
+      "source_urls": [
+        "https://www.justice.gov/archives/opa/pr/indiana-woman-sentenced-racially-motivated-attack-against-woman-chinese-descent"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "U.S. Department of Justice"
+      ]
+    },
+    {
+      "id": "2c594beb-81ef-530a-beef-d094416fe017",
+      "title": "Killing of Christina Yuna Lee",
+      "title_zh": null,
+      "description": "Christina Yuna Lee was killed in Manhattan in February 2022. The Manhattan DA documents a murder conviction and sentence. This record separates those findings from racial motive and excludes her residential address and graphic details.",
+      "description_zh": null,
+      "date": "2022-02-13",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.94,
+      "latitude": 40.66,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Racial motive is not established by the cited convictions; victim identity alone does not establish bias.",
+      "legal_status": "Murder and sexually motivated burglary guilty pleas; 30-years-to-life sentence reported July 30, 2024. Not presented as a hate-crime conviction.",
+      "source_urls": [
+        "https://manhattanda.org/d-a-bragg-announces-sentencing-of-assamad-nash-for-murder-of-christina-yuna-lee/",
+        "https://apnews.com/article/c3c16dd3cc8fb016eedf201ebe7b0854"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Manhattan District Attorney",
+        "Associated Press"
+      ]
+    },
+    {
+      "id": "484ec5ac-7226-57c3-9f1a-d6d4da57de7a",
+      "title": "Fatal assault on Navroze Mody",
+      "title_zh": null,
+      "description": "A federal civil decision recounts the September 27, 1987 assault that led to Navroze Mody's death and contested allegations about the police response. Its factual discussion adopts the plaintiff's version for a summary-judgment motion. The city-level record does not turn those allegations into a final merits finding.",
+      "description_zh": null,
+      "date": "1987-09-27",
+      "city": "Hoboken",
+      "state": "NJ",
+      "longitude": -74.03,
+      "latitude": 40.75,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Racial-violence context appears in the plaintiff's account summarized by the court; no criminal bias finding is inferred.",
+      "legal_status": "1991 civil decision denied summary judgment; that procedural ruling is not a final liability or hate-crime finding.",
+      "source_urls": [
+        "https://law.justia.com/cases/federal/district-courts/FSupp/758/1027/1809376/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "U.S. District Court opinion, reproduced by Justia"
+      ]
+    },
+    {
+      "id": "4c5b14a9-684e-52ba-8510-3b410a077337",
+      "title": "Executive Order 9066 issued",
+      "title_zh": null,
+      "description": "President Roosevelt issued Executive Order 9066, enabling exclusion and removal that resulted in Japanese American incarceration. The map uses Washington as an enactment reference point; the affected geography extended well beyond the capital.",
+      "description_zh": null,
+      "date": "1942-02-19",
+      "city": "Washington",
+      "state": "DC",
+      "longitude": -77.02,
+      "latitude": 38.9,
+      "location_precision": "city",
+      "incident_type": "Institutional exclusion",
+      "bias_status": "Documented policy of exclusion that resulted in Japanese American incarceration.",
+      "legal_status": "Executive order and state action; not a criminal hate-crime case.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/executive-order-9066"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Archives"
+      ]
+    },
+    {
+      "id": "514703e6-84cb-5361-b139-f17e486d1f31",
+      "title": "Rock Springs massacre",
+      "title_zh": null,
+      "description": "White miners attacked Chinese workers in Rock Springs, killing people and destroying homes. The Library of Congress documents the attack and displacement. The map location is a city representative point, not an individual attack site.",
+      "description_zh": null,
+      "date": "1885-09-02",
+      "city": "Rock Springs",
+      "state": "WY",
+      "longitude": -109.22,
+      "latitude": 41.59,
+      "location_precision": "city",
+      "incident_type": "Mass violence",
+      "bias_status": "Anti-Chinese violence documented in the Library of Congress account.",
+      "legal_status": "Historical massacre; no modern hate-crime conviction asserted.",
+      "source_urls": [
+        "https://www.loc.gov/item/today-in-history/september-02/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Library of Congress"
+      ]
+    },
+    {
+      "id": "53275054-b45b-5911-867a-abc461c0af2f",
+      "title": "First arrivals at Manzanar detention facility",
+      "title_zh": null,
+      "description": "The National Park Service timeline records the first arrivals at Manzanar on March 21, 1942. Densho distinguishes the earlier reception-center period from the later War Relocation Authority administration. Coordinates are withheld here until a public-site representative point is independently checked.",
+      "description_zh": null,
+      "date": "1942-03-21",
+      "city": "Manzanar, Inyo County",
+      "state": "CA",
+      "longitude": null,
+      "latitude": null,
+      "location_precision": "public_site",
+      "incident_type": "Forced removal",
+      "bias_status": "Japanese American wartime confinement documented by NPS and Densho.",
+      "legal_status": "Wartime state confinement; no criminal hate-crime classification asserted.",
+      "source_urls": [
+        "https://www.nps.gov/articles/000/timeline-manzanar-1942-1945.htm",
+        "https://encyclopedia.densho.org/Manzanar/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Park Service",
+        "Densho Encyclopedia"
+      ]
+    },
+    {
+      "id": "5d9a0ee1-9971-5c33-b2c2-d6b97c9e9def",
+      "title": "Attack on an Asian family in Midland",
+      "title_zh": null,
+      "description": "An attacker targeted an Asian family in a Midland store during the early COVID-19 pandemic. DOJ's sentencing release describes admitted racial and national-origin bias. Family members, including children, are not identified in this record; only a city-level point is used.",
+      "description_zh": null,
+      "date": "2020-03-14",
+      "city": "Midland",
+      "state": "TX",
+      "longitude": -102.11,
+      "latitude": 32.02,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Bias admitted in federal guilty pleas, according to DOJ.",
+      "legal_status": "DOJ reported a 25-year federal hate-crime sentence on August 4, 2022. This does not summarize separate state proceedings.",
+      "source_urls": [
+        "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-hate-crime-charges-attacking-asian-family"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "U.S. Department of Justice, Western District of Texas"
+      ]
+    },
+    {
+      "id": "826aedbc-1fad-52f1-9d64-493a94b4e7ae",
+      "title": "Expulsion of Tacoma's Chinese community",
+      "title_zh": null,
+      "description": "A mob forced Chinese residents out of Tacoma on November 3, 1885. The reconciliation park's historical account and HistoryLink document the expulsion. The location shown represents Tacoma as a whole.",
+      "description_zh": null,
+      "date": "1885-11-03",
+      "city": "Tacoma",
+      "state": "WA",
+      "longitude": -122.46,
+      "latitude": 47.25,
+      "location_precision": "city",
+      "incident_type": "Forced removal",
+      "bias_status": "Anti-Chinese expulsion documented by local historical sources.",
+      "legal_status": "Historical forced removal; not labeled as a modern hate-crime adjudication.",
+      "source_urls": [
+        "https://tacomachinesepark.org/tacoma-chinese-park/expulsion-the-tacoma-method/",
+        "https://www.historylink.org/File/5063"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Tacoma Chinese Reconciliation Park",
+        "HistoryLink"
+      ]
+    },
+    {
+      "id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "title": "Fatal subway attack on Jacky Jie Cai Liang",
+      "title_zh": null,
+      "description": "Jacky Jie Cai Liang was assaulted in Brooklyn on November 25 and died on December 4, 2026. The DA's initial statement and subsequent reporting describe criminal proceedings. This record does not infer a racial motive and uses a New York City representative point rather than a subway-platform coordinate.",
+      "description_zh": null,
+      "date": "2026-11-25",
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.94,
+      "latitude": 40.66,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Motive remains undetermined in reviewed sources; community concern is not a judicial hate-crime finding.",
+      "legal_status": "AP reported a murder indictment on December 7, 2026. Charges are allegations; no conviction is established in the sources reviewed as of December 9.",
+      "source_urls": [
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://apnews.com/article/938481103c649846969bd1b281ade301",
+        "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:45:06.559022+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Brooklyn District Attorney",
+        "Associated Press, December 7, 2026",
+        "Stop AAPI Hate Action"
+      ]
+    },
+    {
+      "id": "979eaa90-e384-5011-bfc8-e1940f3cbd90",
+      "title": "Fatal assault on Vincent Chin",
+      "title_zh": null,
+      "description": "Vincent Chin was attacked in Highland Park on June 19, 1982 and died four days later. The case helped mobilize Asian American civil-rights organizing. The date here identifies the assault rather than his death; the marker is generalized to the city.",
+      "description_zh": null,
+      "date": "1982-06-19",
+      "city": "Highland Park",
+      "state": "MI",
+      "longitude": -83.1,
+      "latitude": 42.41,
+      "location_precision": "city",
+      "incident_type": "Individual violence",
+      "bias_status": "Racial motivation documented in the cited historical accounts.",
+      "legal_status": "Complex historical criminal and civil-rights proceedings; no single modern hate-crime conviction is asserted here.",
+      "source_urls": [
+        "https://home.nps.gov/people/vincent-chin.htm",
+        "https://jmc.msu.edu/news/archives/2021-2022/remembering-vincent-chin"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Park Service",
+        "Michigan State University"
+      ]
+    },
+    {
+      "id": "a7c96080-a61e-5584-a0c0-9318e21be244",
+      "title": "Chinese Exclusion Act enacted",
+      "title_zh": null,
+      "description": "The Chinese Exclusion Act restricted Chinese labor immigration and naturalization. Washington is used only as the location of federal enactment; the policy affected communities nationally. It must not be counted as a localized violent crime.",
+      "description_zh": null,
+      "date": "1882-05-06",
+      "city": "Washington",
+      "state": "DC",
+      "longitude": -77.02,
+      "latitude": 38.9,
+      "location_precision": "city",
+      "incident_type": "Institutional exclusion",
+      "bias_status": "Nationality-based exclusion is explicit in the archived legislation.",
+      "legal_status": "Federal legislation, not an individual criminal incident or hate-crime conviction.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-09T23:47:52.74598+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "National Archives"
+      ]
+    },
+    {
+      "id": "c06ee3bf-cfad-5c2f-bd49-1eb154f6c572",
+      "title": "Anti-Chinese massacre in Los Angeles",
+      "title_zh": null,
+      "description": "A mob killed Chinese residents in Los Angeles on October 24, 1871. The public library and city civic-memory account document the massacre. This record uses a generalized city point rather than a reconstructed victim address.",
+      "description_zh": null,
+      "date": "1871-10-24",
+      "city": "Los Angeles",
+      "state": "CA",
+      "longitude": -118.41,
+      "latitude": 34.02,
+      "location_precision": "city",
+      "incident_type": "Mass violence",
+      "bias_status": "Anti-Chinese mob violence documented by the public library and civic history sources.",
+      "legal_status": "Historical violence; no modern hate-crime adjudication is asserted.",
+      "source_urls": [
+        "https://www.lapl.org/news-stories/articles/forgotten-los-angeles-history-chinese-massacre-1871",
+        "https://civicmemory.la/report/1871/"
+      ],
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "publication_status": "published",
+      "source_type": "curated",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "date_precision": "day",
+      "date_text": null,
+      "source_names": [
+        "Los Angeles Public Library",
+        "Los Angeles Civic Memory Working Group"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "13bc91b6-4392-59e0-9bb2-bf6f65c794dd",
+      "title": "Virtual commemoration of the 1871 Los Angeles Chinese massacre",
+      "title_zh": null,
+      "action_type": "Memorial",
+      "format": "Online",
+      "start_datetime": "2020-10-25T00:00:00+00:00",
+      "end_datetime": null,
+      "timezone": "America/Los_Angeles",
+      "city": null,
+      "state": null,
+      "public_location": null,
+      "longitude": null,
+      "latitude": null,
+      "organizer": "Chinese American Museum, Los Angeles",
+      "description": "The museum publicly announced a virtual commemoration on October 24, 2020 at 5 p.m. PDT. Its archive preserves the program. No end time is supplied for this entry; it is a past online memorial, not a current invitation.",
+      "description_zh": null,
+      "official_url": "https://camla.org/commemoration/",
+      "related_incident_id": "c06ee3bf-cfad-5c2f-bd49-1eb154f6c572",
+      "event_status": "scheduled",
+      "publication_status": "published",
+      "source_type": "curated",
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "time_precision": "minute",
+      "start_date": null,
+      "source_urls": [
+        "https://camla.org/commemoration/"
+      ],
+      "source_names": [
+        "Chinese American Museum, Los Angeles"
+      ]
+    },
+    {
+      "id": "3a31238b-a419-5281-be81-120d6261a651",
+      "title": "Community march for Jacky Jie Cai Liang from Cadman Plaza",
+      "title_zh": null,
+      "action_type": "March",
+      "format": "In person",
+      "start_datetime": null,
+      "end_datetime": null,
+      "timezone": "America/New_York",
+      "city": "New York",
+      "state": "NY",
+      "public_location": "Cadman Plaza and Brooklyn Bridge, public march route",
+      "longitude": null,
+      "latitude": null,
+      "organizer": "Council Member Susan Zhuang (organizer identified by AP)",
+      "description": "A public march crossed the Brooklyn Bridge on December 5, 2026 following Liang’s death. AP identifies Council Member Susan Zhuang as an organizer; CAIPA records its participation. The exact start time is unknown. This is a past community response, not a current invitation.",
+      "description_zh": null,
+      "official_url": "https://www.caipa.com/latest-events/united-against-hate-and-violence-justice-for-jacky-liang/",
+      "related_incident_id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "event_status": "completed",
+      "publication_status": "published",
+      "source_type": "curated",
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "created_at": "2026-12-10T01:40:42.726584+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "time_precision": "day",
+      "start_date": "2026-12-05",
+      "source_urls": [
+        "https://www.caipa.com/latest-events/united-against-hate-and-violence-justice-for-jacky-liang/",
+        "https://apnews.com/article/16a45ae71f458404233451efbe35f29b"
+      ],
+      "source_names": [
+        "CAIPA participant account",
+        "Associated Press"
+      ]
+    },
+    {
+      "id": "e9d282f4-8a68-5289-9aee-d8f83ae5505d",
+      "title": "Stop AAPI Hate Action statement on Jacky Jie Cai Liang",
+      "title_zh": null,
+      "action_type": "Other",
+      "format": "Online",
+      "start_datetime": null,
+      "end_datetime": null,
+      "timezone": "America/New_York",
+      "city": null,
+      "state": null,
+      "public_location": null,
+      "longitude": null,
+      "latitude": null,
+      "organizer": "Stop AAPI Hate Action",
+      "description": "A public advocacy statement mourns Liang and calls for investigation and solidarity. It explicitly notes that authorities had not established motive. This is an archived online statement, not a petition, fundraising page, or upcoming gathering.",
+      "description_zh": null,
+      "official_url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+      "related_incident_id": "851dbddc-4e04-5d7a-b30c-8a9fb90da899",
+      "event_status": "scheduled",
+      "publication_status": "published",
+      "source_type": "curated",
+      "last_verified": "2026-12-09T00:00:00+00:00",
+      "created_at": "2026-12-09T23:46:10.361135+00:00",
+      "updated_at": "2026-12-10T01:40:42.726584+00:00",
+      "time_precision": "day",
+      "start_date": "2026-12-07",
+      "source_urls": [
+        "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+      ],
+      "source_names": [
+        "Stop AAPI Hate Action"
+      ]
+    }
+  ]
+}

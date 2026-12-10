@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-12-09T22:53:49.520886+00:00",
+  "meaning": "HTTP reachability only; not fact verification or a redistribution license",
+  "results": [
+    {
+      "url": "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://apnews.com/article/27354bcf23c0193c556048fed87cb26c",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://apnews.com/article/938481103c649846969bd1b281ade301",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://apnews.com/article/c3c16dd3cc8fb016eedf201ebe7b0854",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://camla.org/commemoration/",
+      "status": 200,
+      "final_url": "https://camla.org/commemoration/"
+    },
+    {
+      "url": "https://civicmemory.la/report/1871/",
+      "status": 200,
+      "final_url": "https://civicmemory.la/report/1871/"
+    },
+    {
+      "url": "https://depts.washington.edu/civilr/bham_intro.shtml",
+      "status": 200,
+      "final_url": "https://depts.washington.edu/civilr/bham_intro.shtml"
+    },
+    {
+      "url": "https://encyclopedia.densho.org/Manzanar/",
+      "status": 200,
+      "final_url": "https://encyclopedia.densho.org/Manzanar/"
+    },
+    {
+      "url": "https://home.nps.gov/people/vincent-chin.htm",
+      "status": 200,
+      "final_url": "https://home.nps.gov/people/vincent-chin.htm"
+    },
+    {
+      "url": "https://jmc.msu.edu/news/archives/2021-2022/remembering-vincent-chin",
+      "status": 200,
+      "final_url": "https://jmc.msu.edu/news/archives/2021-2022/remembering-vincent-chin"
+    },
+    {
+      "url": "https://law.justia.com/cases/federal/district-courts/FSupp/758/1027/1809376/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://manhattanda.org/d-a-bragg-announces-guilty-plea-of-brandon-elliot-for-2021-hate-crime-attack-on-65-year-old-asian-american-woman-in-midtown/",
+      "status": 200,
+      "final_url": "https://manhattanda.org/d-a-bragg-announces-guilty-plea-of-brandon-elliot-for-2021-hate-crime-attack-on-65-year-old-asian-american-woman-in-midtown/"
+    },
+    {
+      "url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-assamad-nash-for-murder-of-christina-yuna-lee/",
+      "status": 200,
+      "final_url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-assamad-nash-for-murder-of-christina-yuna-lee/"
+    },
+    {
+      "url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-jarrod-powell-for-hate-crime-killing-of-yao-pan-ma/",
+      "status": 200,
+      "final_url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-jarrod-powell-for-hate-crime-killing-of-yao-pan-ma/"
+    },
+    {
+      "url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+      "status": 200,
+      "final_url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+    },
+    {
+      "url": "https://tacomachinesepark.org/tacoma-chinese-park/expulsion-the-tacoma-method/",
+      "status": 200,
+      "final_url": "https://tacomachinesepark.org/tacoma-chinese-park/expulsion-the-tacoma-method/"
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+      "status": 200,
+      "final_url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/executive-order-9066",
+      "status": 200,
+      "final_url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+    },
+    {
+      "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+      "status": 200,
+      "final_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+    },
+    {
+      "url": "https://www.caipa.com/latest-events/united-against-hate-and-violence-justice-for-jacky-liang/",
+      "status": 200,
+      "final_url": "https://www.caipa.com/latest-events/united-against-hate-and-violence-justice-for-jacky-liang/"
+    },
+    {
+      "url": "https://www.cbsnews.com/newyork/news/vilma-kari-anti-asian-hate-crime-hells-kitchen-brandon-elliot-sentenced/",
+      "status": 200,
+      "final_url": "https://www.cbsnews.com/newyork/news/vilma-kari-anti-asian-hate-crime-hells-kitchen-brandon-elliot-sentenced/"
+    },
+    {
+      "url": "https://www.historylink.org/File/5063",
+      "status": 200,
+      "final_url": "https://www.historylink.org/File/5063"
+    },
+    {
+      "url": "https://www.historylink.org/File/8039",
+      "status": 200,
+      "final_url": "https://www.historylink.org/File/8039"
+    },
+    {
+      "url": "https://www.justice.gov/archives/opa/pr/indiana-woman-sentenced-racially-motivated-attack-against-woman-chinese-descent",
+      "status": 200,
+      "final_url": "https://www.justice.gov/archives/opa/pr/indiana-woman-sentenced-racially-motivated-attack-against-woman-chinese-descent"
+    },
+    {
+      "url": "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-hate-crime-charges-attacking-asian-family",
+      "status": 200,
+      "final_url": "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-hate-crime-charges-attacking-asian-family"
+    },
+    {
+      "url": "https://www.lapl.org/news-stories/articles/forgotten-los-angeles-history-chinese-massacre-1871",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.loc.gov/item/today-in-history/september-02/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.nps.gov/articles/000/timeline-manzanar-1942-1945.htm",
+      "status": 200,
+      "final_url": "https://www.nps.gov/articles/000/timeline-manzanar-1942-1945.htm"
+    }
+  ]
+}

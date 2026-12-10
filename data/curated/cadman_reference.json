@@ -1,0 +1,11 @@
+{
+  "source_url": "https://data.cityofnewyork.us/resource/enfh-gkve.json?gispropnum=B113A",
+  "park_id": "B113A",
+  "name": "Cadman Plaza Park",
+  "method": "Area centroid of largest official polygon exterior, checked inside polygon; rounded to 5 decimal places. Public venue reference only, not participants or march trajectory.",
+  "coordinates": [
+    -73.99058,
+    40.6982
+  ],
+  "checked_on": "2026-12-09"
+}

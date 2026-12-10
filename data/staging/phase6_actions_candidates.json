@@ -1,0 +1,2993 @@
+[
+  {
+    "number": "46",
+    "id": "7a270926-186a-5343-ab84-28ebb6dd7826",
+    "city": "Brooklyn",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Public meeting venue identity not independently established; do not expose an unverified possibly private address."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "48",
+    "id": "40b9aca5-52d2-5373-8fd6-af869bfca331",
+    "city": "Markham",
+    "state": "ON",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-317ecee6b7e49aaf27",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-317ecee6b7e49aaf27"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-10",
+      "start": "14:00",
+      "end": "16:00",
+      "timezone": "America/Toronto",
+      "venue": "Xinflix Auditorium（421 Bentley St, Unit 8, Markham, ON L3R 9T2）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-2",
+    "id": "ff50ee59-0dd3-5a5a-9d79-0c897bfcef31",
+    "city": "New Haven",
+    "state": "CT",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-0ac5bb6fae7c1e7e15",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-0ac5bb6fae7c1e7e15"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-10",
+      "start": "20:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "耶鲁大学 Beinecke Plaza"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "47",
+    "id": "e5404570-bd5f-52d2-b28a-0c3ac184a0d2",
+    "city": "Brooklyn",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Court calendar and public access arrangements remain unverified."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 具体开庭时间和旁听安排以法院通知为准"
+    ]
+  },
+  {
+    "number": "new-4",
+    "id": "cf6014e6-dc1f-575e-8e8d-dcfe1306606a",
+    "city": "Manhattan",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-manhattan-city-hall-vigil-20261210",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-manhattan-city-hall-vigil-20261210"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-10",
+      "start": "18:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "纽约市政厅外（City Hall，242 Broadway, Manhattan, NY）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "49",
+    "id": "1fe800b5-6dbb-55e6-9dda-63fb25f2bb28",
+    "city": "Online",
+    "state": "",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ef579df2eaa4f63598",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ef579df2eaa4f63598",
+      "https://www.ucausa.org/national-rally#rally-online"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-10",
+      "start": "20:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": null
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "22",
+    "id": "26647721-3ba9-5f62-a9b8-d43cb68e5934",
+    "city": "Hilo",
+    "state": "HI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-38c20596b8fc0a8417",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-38c20596b8fc0a8417"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": null,
+      "timezone": "Pacific/Honolulu",
+      "venue": "Moʻoheau Park Bandstand（369 Kamehameha Ave, Hilo, HI）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "20",
+    "id": "a62c8819-c1d1-5781-a771-ce3f07e6d667",
+    "city": "Honolulu",
+    "state": "HI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3c0cccd85191faf4ba",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3c0cccd85191faf4ba"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": null,
+      "timezone": "Pacific/Honolulu",
+      "venue": "夏威夷州议会大厦（Hawaii State Capitol，415 S Beretania St, Honolulu, HI 96813）"
+    },
+    "source_warnings": [
+      "注意 此前汇总列为中午 12 点结束，新海报未注明结束时间。"
+    ]
+  },
+  {
+    "number": "21",
+    "id": "70c2ec29-b1ae-5169-8366-a0bdb21a456e",
+    "city": "Kahului",
+    "state": "HI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-87d226dbbe9142d982",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-87d226dbbe9142d982"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": null,
+      "timezone": "Pacific/Honolulu",
+      "venue": "275 W Kaahumanu Ave, Kahului, HI 96732"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "10",
+    "id": "8a695800-d7ff-5ab9-8d49-566c851d680c",
+    "city": "Portland",
+    "state": "OR",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-a079773aace173b5e4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-a079773aace173b5e4"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:30",
+      "end": "16:30",
+      "timezone": "America/Los_Angeles",
+      "venue": "Tom McCall Waterfront Park（98 SW Naito Pkwy, Portland, OR 97204）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "9",
+    "id": "b7cb1142-f209-5420-8fb4-53d22f092cfb",
+    "city": "Irvine",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7326b27802ebc8df1b",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7326b27802ebc8df1b",
+      "https://luma.com/vosfhzft"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "public_location"
+    ],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:30",
+      "end": "13:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "尔湾市政厅草坪（Irvine City Hall Lawn，1 Civic Center Plaza, Irvine, CA 92606）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "11",
+    "id": "a7c159a6-4f6c-53fa-aae8-a7e775311ad9",
+    "city": "Sacramento",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-12d9cfc0145c6b17d2",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-12d9cfc0145c6b17d2",
+      "https://www.ucausa.org/national-rally#rally-sub-5a898150"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": "12:30",
+      "timezone": "America/Los_Angeles",
+      "venue": "1315 10th St, Sacramento, CA 95814"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "40",
+    "id": "044ca4c1-886a-565a-ac6f-09f92d3546bb",
+    "city": "Richmond",
+    "state": "BC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-d583185f0ebeb49e00",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-d583185f0ebeb49e00",
+      "https://www.eventbrite.com/e/justice-for-jacky-liang-a-community-candlelight-vigil-tickets-2006245245536"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "public_location"
+    ],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:00",
+      "end": "17:00",
+      "timezone": "America/Vancouver",
+      "venue": "列治文公共图书馆广场（Richmond Public Library Plaza，7700 Minoru Gate）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "42",
+    "id": "74aa64df-d99e-5ee5-b3e4-eb4ab96c3109",
+    "city": "Kelowna",
+    "state": "BC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-f203c892e3e31e7223",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-f203c892e3e31e7223"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": null,
+      "timezone": "America/Vancouver",
+      "venue": "Ben Lee Park, Kelowna, BC"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "39",
+    "id": "cf80084c-d00d-566a-89a3-5e428870a660",
+    "city": "Vancouver",
+    "state": "BC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ba027c1b45d850ed8e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ba027c1b45d850ed8e"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "15:00",
+      "timezone": "America/Vancouver",
+      "venue": "华埠纪念广场（Keefer St 和 Columbia St 路口）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "41",
+    "id": "152988ab-a88c-5416-83af-c64b995068fc",
+    "city": "Coquitlam",
+    "state": "BC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-a3f1c491b71f03c575",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-a3f1c491b71f03c575"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "15:00",
+      "timezone": "America/Vancouver",
+      "venue": "高贵林市政厅（Guildford Way 和 Pinetree Way 路口）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "7",
+    "id": "c4e30177-6474-589d-8d1c-01860b7f76ab",
+    "city": "Bellevue",
+    "state": "WA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-aa6f946af673f94e1c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-aa6f946af673f94e1c"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": "12:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "Bellevue Downtown Park（10201 NE 4th St, Bellevue, WA 98004）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-18",
+    "id": "4a1ee9ff-604a-5e4c-82cd-2847db3fd556",
+    "city": "San Francisco",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-e59d9159706ac7db26",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-e59d9159706ac7db26",
+      "https://www.ucausa.org/national-rally#rally-san-francisco"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "843 Stockton Street, San Francisco, CA"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "1",
+    "id": "8064bb42-6bfd-53e4-942e-8afbd0731b1d",
+    "city": "San Francisco",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-36f37514beb876a633",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-36f37514beb876a633"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:00",
+      "end": "17:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "Crissy Field 集合（1199 E Beach），可免费停车"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "2",
+    "id": "31ba0f50-c384-5096-a791-2d20682607e6",
+    "city": "San Francisco",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c9b7137e1a2600dd36",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c9b7137e1a2600dd36"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "旧金山市政厅 Polk Street 台阶（1 Dr Carlton B Goodlett Pl）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "8",
+    "id": "bf714d26-5db3-5cb0-a076-316b57a80373",
+    "city": "Los Angeles",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2b16665a2004c12922",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-2b16665a2004c12922",
+      "https://www.ucausa.org/national-rally#rally-r-4460fe75"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "200 N Grand Ave, Los Angeles, CA 90012"
+    },
+    "source_warnings": [
+      "注意 读者另提供 Chino Hills 免费接驳海报；该线路尚未见于主办方公开公告，时间、上车点与席位待确认，不作为已确认的接驳安排。"
+    ]
+  },
+  {
+    "number": "4",
+    "id": "6642fa3a-9068-5ddf-bf4c-bec94a1bd7b8",
+    "city": "San Jose",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+      "https://www.ucausa.org/national-rally#rally-san-jose"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "San Jose time conflict: forwarded change says 15:00-17:00, UCA and organizer registration still say 12:00.",
+      "Tracker and original organizer start times disagree."
+    ],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 据读者转发的 SVCA Foundation 改期通知，因场地原因改为下午 3–5 点，地点不变。UCA 公开活动页及下方早版海报仍写中午 12 点，请在出发前核对主办方最新通知。"
+    ]
+  },
+  {
+    "number": "5",
+    "id": "6fdf7dc8-454d-5384-b299-6a6f267032cd",
+    "city": "Oakland",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-90479be57fee9a4313",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-90479be57fee9a4313",
+      "https://www.ucausa.org/national-rally#rally-oakland"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "388 9th St, Oakland, CA 94607"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "3",
+    "id": "6890869f-fa6c-5abd-a354-f463d022ddf4",
+    "city": "Cupertino",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+      "https://www.ucausa.org/national-rally#rally-cupertino"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Cupertino meeting point conflict: tracker/registration 10350 Torre Ave versus UCA 10800; final meeting point explicitly pending."
+    ],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 最终集合点待确认"
+    ]
+  },
+  {
+    "number": "6",
+    "id": "4d0a5d08-39cf-58b0-b44e-3e77599582cb",
+    "city": "Fremont",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-191897b2c7e86b629d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-191897b2c7e86b629d",
+      "https://www.ucausa.org/national-rally#rally-fremont"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "16:30",
+      "timezone": "America/Los_Angeles",
+      "venue": "Paseo Padre Pkwy & Walnut Ave, Fremont, CA"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "19",
+    "id": "612ed335-6568-5c10-9418-b3991d716f2e",
+    "city": "Denver",
+    "state": "CO",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-9a82d04da448f59461",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-9a82d04da448f59461",
+      "https://www.ucausa.org/national-rally#rally-denver"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "15:00",
+      "timezone": "America/Denver",
+      "venue": "200 E Colfax Ave, Denver, CO 80203"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "43",
+    "id": "b95da019-568d-5657-8017-2841d651a755",
+    "city": "Calgary",
+    "state": "AB",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-053844b0db0b935263",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-053844b0db0b935263"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": "14:00",
+      "timezone": "America/Edmonton",
+      "venue": "卡尔加里市政厅 Municipal Plaza（800 Macleod Trail SE）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-28",
+    "id": "3b679790-f5aa-51e2-9b01-7810ced61df8",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-salt-lake-city-library-square-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-salt-lake-city-library-square-20261212",
+      "https://www.ucausa.org/national-rally#rally-salt-lake-city"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "16:00",
+      "timezone": "America/Denver",
+      "venue": "210 E 400 S, Salt Lake City, UT"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "13",
+    "id": "38dcd545-05a8-5db8-94e0-df2a31949062",
+    "city": "Houston",
+    "state": "TX",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-59061382e2d325c275",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-59061382e2d325c275",
+      "https://www.ucausa.org/national-rally#rally-houston"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "16:00",
+      "timezone": "America/Chicago",
+      "venue": "Post Oak Blvd & Westheimer Rd, Houston, TX"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-30",
+    "id": "baa25aa0-8215-58d0-833e-87dc0531206f",
+    "city": "Omaha",
+    "state": "NE",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-omaha-72nd-dodge-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-omaha-72nd-dodge-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "14:00",
+      "timezone": "America/Chicago",
+      "venue": "72nd St 与 Dodge St 路口的人行道（靠近 Target），Omaha, NE"
+    },
+    "source_warnings": [
+      "读者提供 · 待确认 尚未找到主办方公开公告，出发前请先核实。"
+    ]
+  },
+  {
+    "number": "new-31",
+    "id": "4ce2a304-e174-50d7-9a9b-9774b87bb9ca",
+    "city": "Olathe",
+    "state": "KS",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-28c2213d0ff435e812",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-28c2213d0ff435e812"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Public meeting venue remains provisional."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 地点为拟定，出发前请再确认"
+    ]
+  },
+  {
+    "number": "18",
+    "id": "e9fc7cca-d859-58ae-b6f5-ced58758bbeb",
+    "city": "Madison",
+    "state": "WI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Specific meeting point has not been announced."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-33",
+    "id": "b3fa3516-ca26-5d0b-93df-18d9140e713a",
+    "city": "Richmond Heights",
+    "state": "MO",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-b7659e009dc41a1609",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-b7659e009dc41a1609",
+      "https://www.ucausa.org/national-rally#rally-r-f6a4f43a"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "11:00",
+      "timezone": "America/Chicago",
+      "venue": "6710 Clayton Rd, Richmond Heights, MO 63117"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "15",
+    "id": "f07e8ee4-bdca-5c9a-9e92-2e290b62243a",
+    "city": "Austin",
+    "state": "TX",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c17a8f36e685ada52a",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c17a8f36e685ada52a"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:30",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Wooldridge Square（900 Guadalupe St）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "17",
+    "id": "45225d58-9b47-5fc7-a167-c39a93d6a152",
+    "city": "St. Paul",
+    "state": "MN",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-72db1ac0f11c804cfb",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-72db1ac0f11c804cfb"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "16:00",
+      "timezone": "America/Chicago",
+      "venue": "明尼苏达州议会大厦 Upper Mall，MLK Blvd 北侧"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "16",
+    "id": "76cc4fbf-dbde-5d1c-b394-4f838ee2afba",
+    "city": "Iowa City",
+    "state": "IA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Conflicting 11:00 and 14:00-15:00 announcements remain unresolved."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 UCA 同时刊登了上午 11 点和下午 2 点到 3 点两版海报；读者帖称上午 11 点，最终时间仍待确认。出发前请核对主办方通知。",
+      "读者留言待确认 出发前请核对最新消息。"
+    ]
+  },
+  {
+    "number": "new-37",
+    "id": "8b7d084a-e324-5ef8-9e36-f58163aa125a",
+    "city": "Nashville",
+    "state": "TN",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-nashville-memorial-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-nashville-memorial-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-e2c4d9a8"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "15:00",
+      "timezone": "America/Chicago",
+      "venue": "5680 Nolensville Pk, Nashville, TN 37211"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "12",
+    "id": "ed75c083-ff8b-5725-b59c-98989037387f",
+    "city": "Chicago",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-77b3b61eb6bc066ee4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-77b3b61eb6bc066ee4",
+      "https://www.ucausa.org/national-rally#rally-chicago"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "2301 S Wentworth Ave, Chicago, IL 60616"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "14",
+    "id": "6121eace-a416-52fb-b1e1-2fdc9e780ae6",
+    "city": "Plano",
+    "state": "TX",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-da3cdaa3f7250cb48c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-da3cdaa3f7250cb48c",
+      "https://www.ucausa.org/national-rally#rally-dallas"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "15:00",
+      "timezone": "America/Chicago",
+      "venue": "2049 Coit Rd. Unit 300, Plano, TX 75075"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-40",
+    "id": "98890c1f-e32b-5b46-9e10-0549df483f93",
+    "city": "Huntsville",
+    "state": "AL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-huntsville-madison-plaza-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-huntsville-madison-plaza-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-5b06d2f2"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "17:30",
+      "timezone": "America/Chicago",
+      "venue": "100 North Side Square, Huntsville, AL 35801"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "37",
+    "id": "3f6faa32-193e-5acf-aaa5-df767cd6ee91",
+    "city": "Tampa",
+    "state": "FL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-5eb774d1963f22696d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-5eb774d1963f22696d",
+      "https://www.ucausa.org/national-rally#rally-r-33e0afc3"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "14:00",
+      "timezone": "America/New_York",
+      "venue": "333 S Franklin St, Tampa, FL 33602"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-42",
+    "id": "5d404423-6b5a-570f-b01c-e81c0be85c73",
+    "city": "Tallahassee",
+    "state": "FL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-tallahassee-capitol-museum-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-tallahassee-capitol-museum-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-68308dad"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "12:00",
+      "timezone": "America/New_York",
+      "venue": "400 S Monroe St, Tallahassee, FL"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-43",
+    "id": "c6296b0c-541d-5082-bd57-c9552fe8e2f7",
+    "city": "Orlando",
+    "state": "FL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-d78b78c82760f98e3d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-d78b78c82760f98e3d",
+      "https://www.ucausa.org/national-rally#rally-orlando"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "16:00",
+      "timezone": "America/New_York",
+      "venue": "400 S Orange Ave, Orlando, FL 32801"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-44",
+    "id": "d37e38fc-b308-551a-bef5-c60d3a9c423a",
+    "city": "Miami",
+    "state": "FL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-miami-torch-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-miami-torch-20261212",
+      "https://www.ucausa.org/national-rally#rally-miami"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Venue is provisional and permit pending."
+    ],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 主办方注明地点暂定，许可仍在办理。请在出发前查看原公告和海报。"
+    ]
+  },
+  {
+    "number": "new-45",
+    "id": "98911e93-0c0e-5def-89a1-927a79ebf243",
+    "city": "Burlington",
+    "state": "VT",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-burlington-city-hall-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-burlington-city-hall-20261212",
+      "https://www.ucausa.org/national-rally#rally-sub-185e6bbd"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "12:00",
+      "timezone": "America/New_York",
+      "venue": "149 Church St, Burlington, VT 05401"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-46",
+    "id": "3387c1d3-4439-5772-998b-435bd015d8bf",
+    "city": "Cleveland",
+    "state": "OH",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-cleveland-asiatown-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-cleveland-asiatown-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "16:00",
+      "timezone": "America/New_York",
+      "venue": "AsiaTown Cleveland（3236 Payne Ave, Cleveland, OH 44114）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-47",
+    "id": "56286014-7b02-5998-afef-93cd80ea1ce3",
+    "city": "Markham",
+    "state": "ON",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-52d70c42b5d61c6324",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-52d70c42b5d61c6324"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Only an intersection area is given; the actual meeting point remains unconfirmed."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 仅据读者补充，出发前请核对时间和集合地点。",
+      "读者留言待确认 出发前请核对最新消息。"
+    ]
+  },
+  {
+    "number": "44",
+    "id": "2a715a36-2db2-5ab6-8f44-6ff826ca5f60",
+    "city": "Toronto",
+    "state": "ON",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7885b067f8efc77c46",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7885b067f8efc77c46"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "15:00",
+      "timezone": "America/Toronto",
+      "venue": "Nathan Phillips Square（100 Queen St W），TORONTO 标志附近"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "35",
+    "id": "b102e157-b546-50d6-8f7c-2d2d67a15e9a",
+    "city": "Cary",
+    "state": "NC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c731e959108cfc1f6e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c731e959108cfc1f6e",
+      "https://www.ucausa.org/national-rally#rally-r-9117f774"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "17:00",
+      "end": "18:30",
+      "timezone": "America/New_York",
+      "venue": "101 Dry Avenue, Cary, NC 27511"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "34",
+    "id": "83eb4919-52c9-5e91-ab2d-50ed71724845",
+    "city": "Charlotte",
+    "state": "NC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-bcfcb85b6a5eb8236d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-bcfcb85b6a5eb8236d",
+      "https://www.ucausa.org/national-rally#rally-r-2eda2e7d"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:30",
+      "end": "14:30",
+      "timezone": "America/New_York",
+      "venue": "600 E 4th Street, Charlotte, NC 28202"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "33",
+    "id": "7c971ac9-ae52-509b-9e28-7013a59a10cb",
+    "city": "Raleigh",
+    "state": "NC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Start time explicitly tentative."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "23",
+    "id": "efe9a2c3-e85c-5102-a373-469136e145b0",
+    "city": "Washington",
+    "state": "DC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3cf091864647745cd6",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3cf091864647745cd6",
+      "https://www.ucausa.org/national-rally#rally-washington-dc"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "16:00",
+      "timezone": "America/New_York",
+      "venue": "2 Lincoln Memorial Cir NW, Washington, DC 20002"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-53",
+    "id": "e1eaebd1-9953-5d10-9150-89674a4f3961",
+    "city": "Indianapolis",
+    "state": "IN",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-1a5cb0921f15921097",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-1a5cb0921f15921097"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Specific meeting point has not been announced."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "读者留言待确认 出发前请核对最新消息。"
+    ]
+  },
+  {
+    "number": "24",
+    "id": "684ee799-4d71-5992-b9ef-61613b4f339a",
+    "city": "Atlanta",
+    "state": "GA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Atlanta Liberty Plaza versus Doraville Asian Square: latest poster and UCA disagree; no original relocation notice verified."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 按最新提供的海报列为亚特兰大市区活动。美国华人联盟仍刊登旧版多拉维尔地点，两处不要混淆。"
+    ]
+  },
+  {
+    "number": "new-55",
+    "id": "d222853d-c743-522a-a01b-1e4144addc9a",
+    "city": "Johns Creek",
+    "state": "GA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-johns-creek-memorial-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-johns-creek-memorial-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": "13:30",
+      "timezone": "America/New_York",
+      "venue": "141 号公路（Peachtree Parkway）与 McGinnis Ferry Rd 交叉口南侧人行道，Johns Creek, GA"
+    },
+    "source_warnings": [
+      "读者提供 · 待确认 尚未找到主办方公开公告，出发前请先核实。"
+    ]
+  },
+  {
+    "number": "new-56",
+    "id": "ef1cfdee-6933-5e1e-b2b5-f7aa52fc32b5",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-4bca157a6ffe9bb6ce",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-4bca157a6ffe9bb6ce"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "17:30",
+      "timezone": "America/New_York",
+      "venue": "匹兹堡市县政府大楼门廊（City-County Building Portico，414 Grant St）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-57",
+    "id": "f83746f4-ad35-540a-a9f6-92bbacd8853b",
+    "city": "Grand Rapids",
+    "state": "MI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-grand-rapids-calder-plaza-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-grand-rapids-calder-plaza-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:15",
+      "end": "14:45",
+      "timezone": "America/New_York",
+      "venue": "Calder Plaza，300 Monroe Ave NW, Grand Rapids, MI 49503；在市政厅旁的红色雕塑处集合"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-58",
+    "id": "2c10cb58-33ab-58ed-8770-38559cf9518c",
+    "city": "Detroit",
+    "state": "MI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-de69cbf3657819ed91",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-de69cbf3657819ed91",
+      "https://www.ucausa.org/national-rally#rally-r-e41dcb58"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "2 Woodward Ave, Detroit, MI 48226"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "31",
+    "id": "e90fadbb-26c0-570e-a130-2a0fbe00c73f",
+    "city": "Livingston",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2c238810f1fc5c3a58",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-2c238810f1fc5c3a58",
+      "https://www.ucausa.org/national-rally#rally-livingston-nj"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "17:00",
+      "timezone": "America/New_York",
+      "venue": "357 S. Livingston Ave., Livingston, NJ 07039"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "30",
+    "id": "61dd164d-cc3f-52df-bf71-6f8507b5cdd0",
+    "city": "Millburn",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3d177ec6181dd820a1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3d177ec6181dd820a1",
+      "https://www.ucausa.org/national-rally#rally-r-cf0928df"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "100 Main St, Millburn, NJ 07041"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-61",
+    "id": "11864217-9fc1-5bd0-afbf-e641b2e3ec51",
+    "city": "Basking Ridge",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-basking-ridge-pleasant-valley-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-basking-ridge-pleasant-valley-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-419ebf9f"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "3405 Valley Road, Basking Ridge, NJ 07920"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "32",
+    "id": "8a160b65-7619-566a-8020-095011ab1795",
+    "city": "Princeton",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+      "https://www.ucausa.org/national-rally#rally-princeton-nj"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Conflicting 13:00-14:00 and 14:00-16:00 schedules remain unresolved."
+    ],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 美国华人联盟的活动列表和海报写下午 1–2 点；读者提供的另一版海报写下午 2–4 点。两版地点一致，尚未确认最终时段。"
+    ]
+  },
+  {
+    "number": "new-63",
+    "id": "9acf48bb-0aa4-5033-82e0-8c0faca54928",
+    "city": "Warren",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-warren-municipal-park-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-warren-municipal-park-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-a958df02"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:30",
+      "end": "12:00",
+      "timezone": "America/New_York",
+      "venue": "46 Mountain Blvd, Warren, NJ 07059"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "25",
+    "id": "085e964d-9ff7-5718-ba93-5ee81ca7db1f",
+    "city": "Boston",
+    "state": "MA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-16e6a330783119f518",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-16e6a330783119f518",
+      "https://www.ucausa.org/national-rally#rally-boston",
+      "https://necaa.net/2026/12/everyone-deserves-to-come-home-safely/"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "official_url"
+    ],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Beach St & Hudson St, Boston, MA"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "28",
+    "id": "298f609d-81bc-56bf-bb12-3a16828cb674",
+    "city": "Brooklyn",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-5124c296075b182db1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-5124c296075b182db1"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:00",
+      "end": "17:00",
+      "timezone": "America/New_York",
+      "venue": "第 44 街和 Fort Hamilton Parkway 路口，邻近梁杰财遇袭的地铁站"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "27",
+    "id": "15a716ad-e7b7-5a47-9088-e8926d8c6681",
+    "city": "Manhattan",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-666a2f01d0830b4f20",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-666a2f01d0830b4f20",
+      "https://www.ucausa.org/national-rally#rally-sub-2fe76c0d"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "Broadway Sidewalk (West Side of City Hall Park), New York, NY"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-67",
+    "id": "ef479eab-783e-5c7b-b593-a2a5a71d70fd",
+    "city": "Manhattan",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-manhattan-a4-artmaking-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-manhattan-a4-artmaking-20261212",
+      "https://www.aaartsalliance.org/events/artmaking-for-community-candlelight-vigil"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "Asian American Arts Alliance（29 West 38th Street，9 楼）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-68",
+    "id": "043d2dbd-7d58-5e08-9b07-af9f4e0f1682",
+    "city": "Albany",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-albany-crossgates-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-albany-crossgates-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:30",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "Crossgates Mall Road 与 Courage Way 路口（纽约州奥尔巴尼都会区）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "38",
+    "id": "f85a8d23-72d5-556a-9ffc-ad68fd1bd22f",
+    "city": "Amherst",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-4578ce300707d91bd0",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-4578ce300707d91bd0",
+      "https://www.ucausa.org/national-rally#rally-r-fcede1f9"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:30",
+      "end": "17:00",
+      "timezone": "America/New_York",
+      "venue": "2055 Niagara Falls Blvd, Amherst, NY 14228"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-70",
+    "id": "4a559822-1602-54fc-bdb0-aa2786ae6afa",
+    "city": "Staten Island",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-staten-island-borough-hall-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-staten-island-borough-hall-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "史泰登岛区政厅外台阶（Staten Island Borough Hall）"
+    },
+    "source_warnings": [
+      "读者提供 · 待确认 尚未找到主办方公开公告，出发前请先核实。"
+    ]
+  },
+  {
+    "number": "new-71",
+    "id": "b76b71f7-b898-55f1-854a-4e2383b7b0cc",
+    "city": "Great Neck",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-great-neck-firefighters-park-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-great-neck-firefighters-park-20261212",
+      "https://www.ucausa.org/national-rally#rally-r-bf4f4feb"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:30",
+      "end": "18:00",
+      "timezone": "America/New_York",
+      "venue": "30 Grace Ave, Great Neck, NY"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "29",
+    "id": "cfcc688a-bd22-51ad-829e-e338fb014890",
+    "city": "Mineola",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-4bfc5f42c4c08d2fe4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-4bfc5f42c4c08d2fe4",
+      "https://www.ucausa.org/national-rally#rally-r-db3dc0c6"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "1550 Franklin Avenue, Mineola, NY"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "26",
+    "id": "c7ab0d75-28b3-54ba-a0d2-d05e86194780",
+    "city": "Philadelphia",
+    "state": "PA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7f10b9b93f3a8823ba",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7f10b9b93f3a8823ba"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "从华埠友谊门（10th St 和 Arch St 路口）出发，经 Market Street 向西至市政府，绕行一圈后返回"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-75",
+    "id": "86a37e92-dd9c-575b-936d-c1444fb1db82",
+    "city": "Chandler",
+    "state": "AZ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chandler-city-hall-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chandler-city-hall-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:30",
+      "end": null,
+      "timezone": "America/Phoenix",
+      "venue": "钱德勒市政厅正门前（Chandler City Hall，175 S Arizona Ave, Chandler, AZ 85225）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-76",
+    "id": "7b6cecf9-effa-53ed-8dc4-ab19ab301743",
+    "city": "Columbus",
+    "state": "OH",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-columbus-uca-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-columbus-uca-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Time and venue not announced.",
+      "No usable exact start time."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-77",
+    "id": "9c59c0c0-9d01-5a17-a03b-29aa58b3f220",
+    "city": "Cincinnati",
+    "state": "OH",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-cincinnati-uca-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-cincinnati-uca-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Time and venue not announced.",
+      "No usable exact start time."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-78",
+    "id": "2d2eb368-5354-56ce-bdab-d96f0097787f",
+    "city": "San Diego",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-san-diego-waterfront-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-san-diego-waterfront-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "Waterfront Park（1600 Pacific Highway, San Diego, CA 92101）"
+    },
+    "source_warnings": [
+      "注意 全国主办方列表仍标详情待公布；出发前请核对。"
+    ]
+  },
+  {
+    "number": "45",
+    "id": "b0680c6b-5e52-503a-924e-3df9f824958f",
+    "city": "Montreal",
+    "state": "QC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Time and venue both still under coordination."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 当地报道指集合时间、地点仍在协调，请以组织者后续公告为准。"
+    ]
+  },
+  {
+    "number": "36",
+    "id": "83a508f7-5b29-54b8-8255-74dc32773af5",
+    "city": "Columbia",
+    "state": "SC",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Start time not announced.",
+      "No usable exact start time."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 集会时间待公布"
+    ]
+  },
+  {
+    "number": "new-83",
+    "id": "c02497e1-df6a-5d0f-a4b2-f4437a69ecad",
+    "city": "Memphis",
+    "state": "TN",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-memphis-uca-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-memphis-uca-20261212"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Time and venue not announced.",
+      "No usable exact start time."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-87",
+    "id": "3f4cfdb6-4d18-51b1-b1ab-2e38b24e3d8c",
+    "city": "Riverside",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-57aa39c0a5420d0aba",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-57aa39c0a5420d0aba"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Time explicitly awaiting verification."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 周日举行，比各地晚一天"
+    ]
+  },
+  {
+    "number": "50",
+    "id": "8b51d102-49ba-55fd-9481-18653f7230c1",
+    "city": "Dublin",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-126f0ff5a83bc6a5e3",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-126f0ff5a83bc6a5e3",
+      "https://www.ucausa.org/national-rally#rally-dublin"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-13",
+      "start": "15:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "4201 Central Pkwy, Dublin, CA 94568"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-89",
+    "id": "dc63b601-b578-5ddb-8ad2-a811b3fcb044",
+    "city": "Ottawa",
+    "state": "ON",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-792f410bdbfb20b0d4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-792f410bdbfb20b0d4"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Venue provisional; time and public safety arrangements unconfirmed."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": [
+      "注意 主办方表示场地与安全协调仍在进行，出发前请查原文。"
+    ]
+  },
+  {
+    "number": "51",
+    "id": "c0210486-6311-525f-a9ab-42520c005f4f",
+    "city": "Nashua",
+    "state": "NH",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-06b12129fb6afa160c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-06b12129fb6afa160c"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-13",
+      "start": "13:00",
+      "end": "14:00",
+      "timezone": "America/New_York",
+      "venue": "纳舒厄市政厅门前（Nashua City Hall，229 Main St）。注意：周日举行，比各地晚一天"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "new-94",
+    "id": "2947b34d-9854-5cab-88c4-6a4573181e19",
+    "city": "Montclair",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-montclair-downtown-vigil-20261215",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-montclair-downtown-vigil-20261215",
+      "https://www.ucausa.org/national-rally#rally-r-3a9caab8"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Registration link exists but a public venue has not been established; no private meeting address will be published."
+    ],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-95",
+    "id": "6b73fd60-51b4-5899-b5cc-680450c4fd88",
+    "city": "Madison Heights",
+    "state": "MI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-madison-heights-aca-20261217",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-madison-heights-aca-20261217",
+      "https://acadetroit.org/events-calendar/community-vigil-in-memory-of-jacky-jie-cai-liang/"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-17",
+      "start": "18:30",
+      "end": "20:00",
+      "timezone": "America/New_York",
+      "venue": "ACA Chinese Community Center（32585 Concord Dr., Madison Heights, MI 48071）"
+    },
+    "source_warnings": []
+  },
+  {
+    "number": "52",
+    "id": "7351e4dd-a7cb-527c-833c-04b8e92bf278",
+    "city": "Cherry Hill",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7ae4e549ef8a714295",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7ae4e549ef8a714295"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": {
+      "date": "2026-12-19",
+      "start": "17:30",
+      "end": "19:00",
+      "timezone": "America/New_York",
+      "venue": "家和超市广场（Marlton Plaza，2005 E Marlton Pike）"
+    },
+    "source_warnings": [
+      "注意 比各地晚一周；下雨改到 12 月 20 日（周日）"
+    ]
+  },
+  {
+    "number": "new-97",
+    "id": "37e0f96d-27b9-5457-8abd-ec95703e77b5",
+    "city": "Fort Lee",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-fort-lee-commons-20261207",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-fort-lee-commons-20261207"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Historical record lacks an established public venue.",
+      "No usable public venue."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-98",
+    "id": "af7349ea-8a62-5344-8a08-993ba7f8a9b4",
+    "city": "Renton",
+    "state": "WA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-622f50343d22c3702d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-622f50343d22c3702d"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Historical record lacks exact time and public venue.",
+      "No usable exact start time.",
+      "No usable public venue."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-99",
+    "id": "367d9cdf-3849-500e-98f5-89b6716ae3d0",
+    "city": "San Francisco",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2d01b927b2013a6037",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-2d01b927b2013a6037"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Historical record lacks exact time and public venue.",
+      "No usable exact start time.",
+      "No usable public venue."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-100",
+    "id": "616a1cf0-52da-546b-a05d-808c1dc83055",
+    "city": "New York",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-816230a537ddce62ce",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-816230a537ddce62ce"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "duplicate",
+    "hold_reasons": [
+      "Duplicate of existing published Cadman Plaza / Brooklyn Bridge march; preserve existing ID and reviewed provenance.",
+      "No usable public venue."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "new-101",
+    "id": "9523e1d7-5fee-5d8c-b774-e6855624ea5a",
+    "city": "Chicago",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-0a7df6ffc3c120ae0a",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-0a7df6ffc3c120ae0a"
+    ],
+    "poster_version": null,
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Historical record lacks usable time and public venue.",
+      "No usable exact start time.",
+      "No usable public venue."
+    ],
+    "changes": [],
+    "tracker_only": true,
+    "verified_schedule": null,
+    "source_warnings": []
+  },
+  {
+    "number": "run-chi-buckingham",
+    "id": "b30bb9cb-892e-5670-9de7-6139832e8be9",
+    "city": "Chicago Area",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Buckingham Memorial Fountain; Buckingham Fountain, 301 S Columbus Dr, Chicago, IL 60605"
+    }
+  },
+  {
+    "number": "run-chi-north",
+    "id": "5356a6e7-2111-5010-8c46-90e4e9858bee",
+    "city": "Chicago Area",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Captain Daniel Wright Woods Forest Preserve; Mettawa, IL"
+    }
+  },
+  {
+    "number": "run-chi-harms",
+    "id": "1df90633-1880-52b9-bed2-f3fba46519e1",
+    "city": "Chicago Area",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Harms Woods – North; Morton Grove, IL 60053"
+    }
+  },
+  {
+    "number": "run-chi-busse",
+    "id": "a9148de8-7e75-5785-b6d1-f56a79d01324",
+    "city": "Chicago Area",
+    "state": "IL",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Busse Woods – Picnic Grove 31; Elk Grove Village, IL"
+    }
+  },
+  {
+    "number": "run-nj-saddleriver",
+    "id": "a6a7df7a-781f-545c-862d-7fb54368cb61",
+    "city": "Bergen County",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Saddle River Park – Wild Duck Pond; Meet at the 4th parking lot, 1133 E Ridgewood Ave, Ridgewood, NJ"
+    }
+  },
+  {
+    "number": "run-ny-marinepark",
+    "id": "452550f1-2da4-5e99-a4af-c53b7570f4f1",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Brooklyn – Marine Park; 3000 Fillmore Ave, Brooklyn, NY 11229"
+    }
+  },
+  {
+    "number": "run-ny-grandarmy",
+    "id": "519f87cc-119e-5bae-ab15-9bbbfe1bc65e",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Manhattan – Grand Army Plaza; 5th Ave & E 60th St, New York, NY 10019"
+    }
+  },
+  {
+    "number": "run-ny-unisphere",
+    "id": "26dd98d7-8371-5b39-a262-c2739e01f09a",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Queens – Corona Park Unisphere; Flushing, NY 11354"
+    }
+  },
+  {
+    "number": "run-ny-bethpage",
+    "id": "3b43e5ec-d461-58c5-a207-9ffb67ef92ac",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Long Island – Bethpage State Park Playground; Old Bethpage, NY 11804"
+    }
+  },
+  {
+    "number": "run-ny-scarsdale",
+    "id": "e4c4b2c7-0e03-5669-947e-305934f2c11c",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Westchester – Dunkin' at Scarsdale Train Station; 10 Depot Pl, Scarsdale, NY 10583"
+    }
+  },
+  {
+    "number": "run-nj-jerseycity",
+    "id": "c3a1325b-b432-58c2-a13d-3fdf28c27dd9",
+    "city": "Jersey City",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Jersey City – McDonald's; 325 Grove St, Jersey City, NJ 07303"
+    }
+  },
+  {
+    "number": "run-nj-jerseycity-newbee",
+    "id": "12a52258-4b83-5a44-8daf-2a5b275b202e",
+    "city": "Jersey City",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Jersey City – 325 Grove St; 325 Grove St, Jersey City, NJ 07303"
+    }
+  },
+  {
+    "number": "run-nj-princeton",
+    "id": "24a59c76-4b43-5bb0-be9d-04c229991726",
+    "city": "Princeton",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Princeton Shopping Center – Starbucks; 301 N Harrison St, Princeton, NJ 08540"
+    }
+  },
+  {
+    "number": "run-ct-coveisland",
+    "id": "659969e1-346b-5f65-9048-f0993537befc",
+    "city": "Stamford",
+    "state": "CT",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Cove Island; Stamford, CT 06902"
+    }
+  },
+  {
+    "number": "run-ny-centralpark",
+    "id": "80fb4322-6d16-53e8-8030-229852a35b71",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Central Park – Maine Monument (Columbus Circle entrance); Central Park South at Columbus Circle, New York, NY 10019"
+    }
+  },
+  {
+    "number": "run-ny-glenhead",
+    "id": "24cdbba7-61f0-546f-8bba-8276573a1d56",
+    "city": "New York Area",
+    "state": "NY",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Long Island – Chinese School; Wenwood Dr, Glen Head, NY 11545"
+    }
+  },
+  {
+    "number": "run-ca-fremont",
+    "id": "e0a96392-8b48-58ce-9782-631272489cfa",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "Fremont – Paseo Padre Pkwy & Walnut Ave; Paseo Padre Pkwy & Walnut Ave, Fremont, CA"
+    }
+  },
+  {
+    "number": "run-ca-sanjose",
+    "id": "210a2e24-141e-56d2-9e96-cabc70922a48",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "San José City Hall; 200 E Santa Clara St, San José, CA 95113"
+    }
+  },
+  {
+    "number": "run-ca-cupertino",
+    "id": "b7ca14dc-b41c-5dad-99e3-1fd9c8f8c4ad",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "Cupertino Library; 10800 Torre Ave, Cupertino, CA 95014"
+    }
+  },
+  {
+    "number": "run-ca-dublin",
+    "id": "6c2c6b06-c603-57d1-ac11-4f17dfb415b8",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "Emerald Glen Park; Emerald Glen Park, Dublin, CA"
+    }
+  },
+  {
+    "number": "run-ca-oakland",
+    "id": "58251d9f-d5ee-5c5e-85f8-40bc0574cc54",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "Oakland Chinatown – Pacific Renaissance Plaza; Pacific Renaissance Plaza, Oakland, CA"
+    }
+  },
+  {
+    "number": "run-ca-sf",
+    "id": "8793c45b-a341-5bac-868e-de841e424d67",
+    "city": "San Francisco Bay Area",
+    "state": "CA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco – 843 Stockton St; 843 Stockton St, San Francisco, CA"
+    }
+  },
+  {
+    "number": "run-on-victoriapark",
+    "id": "93df0142-7076-56ae-90f9-873316d26cff",
+    "city": "Kitchener",
+    "state": "ON",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "09:00",
+      "end": null,
+      "timezone": "America/Toronto",
+      "venue": "Victoria Park; Victoria Park, Kitchener, ON"
+    }
+  },
+  {
+    "number": "run-mi-huron",
+    "id": "ff873581-ad7d-5268-b59f-1cec3192c0c4",
+    "city": "Ann Arbor",
+    "state": "MI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Huron High School – parking lot by the tennis courts; Meet and park by the tennis courts, 2727 Fuller Rd, Ann Arbor, MI 48103"
+    }
+  },
+  {
+    "number": "run-mi-hawkwoods",
+    "id": "6245c6cc-54b8-5da1-bd8b-58789486cee9",
+    "city": "Detroit Area",
+    "state": "MI",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Hawk Woods Park; Auburn Hills, MI"
+    }
+  },
+  {
+    "number": "run-phl-peacevalley",
+    "id": "9ff204df-09c6-5c99-afb3-16732639f065",
+    "city": "Philadelphia Area",
+    "state": "PA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Peace Valley Park (Lake Galena); Meet and park at the lot near the dam, Doylestown, PA"
+    }
+  },
+  {
+    "number": "run-phl-betzwood",
+    "id": "90874d62-d5b7-5ebf-b93e-9cb9050fdd71",
+    "city": "Philadelphia Area",
+    "state": "PA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Betzwood Park; Sullivan Ln, Norristown, PA 19406"
+    }
+  },
+  {
+    "number": "run-nj-middlesex",
+    "id": "536222d0-7aac-529a-94d4-273aeba51094",
+    "city": "Middlesex County",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Middlesex Greenway – trailhead entrance; Middlesex Greenway trailhead, Metuchen, NJ"
+    }
+  },
+  {
+    "number": "run-nj-horseshoe",
+    "id": "475bd518-8449-5758-816e-1a3e1b859b80",
+    "city": "Morris County",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Horseshoe Lake – park pavilion; Horseshoe Lake Park, Eyland Ave, Morris County, NJ"
+    }
+  },
+  {
+    "number": "run-nj-dukeisland",
+    "id": "252b3727-9d4b-512d-8c07-8dacd1e3616b",
+    "city": "Somerset County",
+    "state": "NJ",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Duke Island Park – park pavilion; Duke Island Park, Old York Rd, Bridgewater, NJ"
+    }
+  },
+  {
+    "number": "run-stl-crevecoeur",
+    "id": "d75c2012-530e-51f0-ad98-fc9cf8dfab84",
+    "city": "St. Louis Area",
+    "state": "MO",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Creve Coeur Park – Taco Bell Shelter; 13450 Marine Ave, St. Louis, MO 63146"
+    }
+  },
+  {
+    "number": "run-dfw-windhaven",
+    "id": "9d27e5e0-f5e7-5b28-9c3d-10cb07cb113d",
+    "city": "Dallas–Fort Worth Area",
+    "state": "TX",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "08:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Windhaven Meadows Park; 5400 Windhaven Pkwy, Plano, TX 75093"
+    }
+  },
+  {
+    "number": "run-dfw-horseshoe",
+    "id": "64dbce47-e8cc-52d0-ba64-b3f7882183d6",
+    "city": "Dallas–Fort Worth Area",
+    "state": "TX",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "Horseshoe Trails Park; 2700-2710 Dove Rd, Grapevine, TX 76051"
+    }
+  },
+  {
+    "number": "run-atl-rockmill",
+    "id": "e269d2aa-07f8-526f-81b7-5c2239890614",
+    "city": "Atlanta Area",
+    "state": "GA",
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-chi-run-multi-20261212",
+      "https://jackyliang42.org/#events"
+    ],
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "tracker_only": false,
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "07:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Rock Mill Park; 3100 Kimball Bridge Rd, Alpharetta, GA 30022"
+    }
+  }
+]

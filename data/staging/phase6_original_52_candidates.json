@@ -1,0 +1,1813 @@
+[
+  {
+    "number": "1",
+    "slug": "sf-crissy-field",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "09:00",
+    "end": "17:00",
+    "timezone": "America/Los_Angeles",
+    "venue": "Crissy Field, 1199 E Beach",
+    "uncertainty": " ",
+    "id": "8064bb42-6bfd-53e4-942e-8afbd0731b1d",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-36f37514beb876a633",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-36f37514beb876a633"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "2",
+    "slug": "sf-city-hall",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "City Hall, Polk Street Steps",
+    "uncertainty": "March begins 11:30",
+    "id": "31ba0f50-c384-5096-a791-2d20682607e6",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c9b7137e1a2600dd36",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c9b7137e1a2600dd36",
+      "https://www.ucausa.org/national-rally#rally-sub-9ed3db34"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/7d503910-cb14-4de1-88c4-78990ab8c180.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/7d503910-cb14-4de1-88c4-78990ab8c180.6f2fff87c3c4.jpg"
+    ]
+  },
+  {
+    "number": "3",
+    "slug": "cupertino-library",
+    "city": "Cupertino",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "10350 / 10800 Torre Ave",
+    "uncertainty": "Conflicting venue",
+    "id": "6890869f-fa6c-5abd-a354-f463d022ddf4",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "10800 Torre Ave., Cupertino, CA 95014"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-1c52fa6b815a4c869e",
+      "https://www.ucausa.org/national-rally#rally-cupertino"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/bay-area.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bay-area.85155feaf223.jpg"
+    ]
+  },
+  {
+    "number": "4",
+    "slug": "san-jose-city-hall",
+    "city": "San Jose",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "City Hall, 200 E Santa Clara St",
+    "uncertainty": "",
+    "id": "6642fa3a-9068-5ddf-bf4c-bec94a1bd7b8",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c86c52d4145a65f6f1",
+      "https://www.ucausa.org/national-rally#rally-san-jose"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Latest tracker says 15:00–17:00 while UCA says 12:00: unresolved schedule conflict"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/bay-area.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bay-area.85155feaf223.jpg"
+    ]
+  },
+  {
+    "number": "5",
+    "slug": "oakland-plaza",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "Pacific Renaissance Plaza, 388 9th St",
+    "uncertainty": "",
+    "id": "6fdf7dc8-454d-5384-b299-6a6f267032cd",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "388 9th St, Oakland, CA 94607"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-90479be57fee9a4313",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-90479be57fee9a4313",
+      "https://www.ucausa.org/national-rally#rally-oakland"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/bay-area.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bay-area.85155feaf223.jpg"
+    ]
+  },
+  {
+    "number": "6",
+    "slug": "fremont-rally",
+    "city": "Fremont",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "15:30",
+    "end": "16:30",
+    "timezone": "America/Los_Angeles",
+    "venue": "Paseo Padre Pkwy & Walnut Ave",
+    "uncertainty": "",
+    "id": "4d0a5d08-39cf-58b0-b44e-3e77599582cb",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "16:30",
+      "timezone": "America/Los_Angeles",
+      "venue": "Paseo Padre Pkwy & Walnut Ave, Fremont, CA"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-191897b2c7e86b629d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-191897b2c7e86b629d",
+      "https://www.ucausa.org/national-rally#rally-fremont"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/bay-area.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bay-area.85155feaf223.jpg"
+    ]
+  },
+  {
+    "number": "7",
+    "slug": "bellevue-park",
+    "city": "Bellevue",
+    "state": "WA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "12:00",
+    "timezone": "America/Los_Angeles",
+    "venue": "Bellevue Downtown Park, 10201 NE 4th St",
+    "uncertainty": "",
+    "id": "c4e30177-6474-589d-8d1c-01860b7f76ab",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-aa6f946af673f94e1c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-aa6f946af673f94e1c",
+      "https://www.ucausa.org/national-rally#rally-r-9db0ccf4"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/fcf4a060-04ed-44db-b75b-8324b6f4243e.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca.6ce8ad657ae6.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bellevue-20261212-revised.745f6ebb5687.jpg"
+    ]
+  },
+  {
+    "number": "8",
+    "slug": "los-angeles-city-hall",
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "City Hall / Grand Park, 200 N Spring St",
+    "uncertainty": "",
+    "id": "bf714d26-5db3-5cb0-a076-316b57a80373",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "200 N Grand Ave, Los Angeles, CA 90012"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2b16665a2004c12922",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-2b16665a2004c12922",
+      "https://www.ucausa.org/national-rally#rally-r-4460fe75"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/f9f64fa5-fea1-4ccf-ada6-03d4f3151b22.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca.6ce8ad657ae6.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/losangeles1.bed9bdccf29d.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/la-participant-guide-20261212.af39f7bc04e8.jpg"
+    ]
+  },
+  {
+    "number": "9",
+    "slug": "irvine-city-hall",
+    "city": "Irvine",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:30",
+    "end": "12:00",
+    "timezone": "America/Los_Angeles",
+    "venue": "Irvine City Hall Lawn, 1 Civic Center Plaza",
+    "uncertainty": "",
+    "id": "b7cb1142-f209-5420-8fb4-53d22f092cfb",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:30",
+      "end": "13:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "Irvine City Hall Lawn, 1 Civic Center Plaza"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7326b27802ebc8df1b",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7326b27802ebc8df1b",
+      "https://luma.com/vosfhzft"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Organizer page ends at 13:00, superseding poster 12:00",
+      "Latest primary schedule retained; original poster remains in staging"
+    ],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/irvine-20261212.146b2e2dad61.jpg"
+    ]
+  },
+  {
+    "number": "10",
+    "slug": "portland-waterfront",
+    "city": "Portland",
+    "state": "OR",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "14:30",
+    "end": "16:30",
+    "timezone": "America/Los_Angeles",
+    "venue": "Tom McCall Waterfront Park, 98 SW Naito Pkwy",
+    "uncertainty": "",
+    "id": "8a695800-d7ff-5ab9-8d49-566c851d680c",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-a079773aace173b5e4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-a079773aace173b5e4"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "11",
+    "slug": "sacramento-capitol",
+    "city": "Sacramento",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "12:30",
+    "timezone": "America/Los_Angeles",
+    "venue": "California State Capitol, 1315 10th St",
+    "uncertainty": "",
+    "id": "a7c159a6-4f6c-53fa-aae8-a7e775311ad9",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "11:00",
+      "end": "12:30",
+      "timezone": "America/Los_Angeles",
+      "venue": "1315 10th St, Sacramento, CA 95814"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-12d9cfc0145c6b17d2",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-12d9cfc0145c6b17d2",
+      "https://www.ucausa.org/national-rally#rally-sub-5a898150"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/e8d130ea-da4e-444b-9474-145878f49bdf.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/sacramento-west-steps-20261212.197c039b372f.jpg"
+    ]
+  },
+  {
+    "number": "12",
+    "slug": "chicago-chinatown",
+    "city": "Chicago",
+    "state": "IL",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "",
+    "timezone": "America/Chicago",
+    "venue": "Allen Lee Plaza, 2301 S Wentworth Ave",
+    "uncertainty": "Meeting point pending",
+    "id": "ed75c083-ff8b-5725-b59c-98989037387f",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": null,
+      "timezone": "America/Chicago",
+      "venue": "2301 S Wentworth Ave, Chicago, IL 60616"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-77b3b61eb6bc066ee4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-77b3b61eb6bc066ee4",
+      "https://www.ucausa.org/national-rally#rally-chicago"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/chicago3.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/chicago1.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/chicago2.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca-il.2917ae8a3221.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/caagc.3c9aeabdbe00.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/cbcac.837a2ca934ff.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/cccc.3fef364cba65.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/casl.2ad8b7d6ad23.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/ucra.525d2ea1088c.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/aajc.dd8e49e1a1cd.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/nicolelee.c12d49c616da.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/theresa.554353edf961.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/chicago3.f544bbb4da38.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/chicago1.637476217501.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/chicago2.ebd43d31b5eb.jpg"
+    ]
+  },
+  {
+    "number": "13",
+    "slug": "houston-galleria",
+    "city": "Houston",
+    "state": "TX",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "16:00",
+    "timezone": "America/Chicago",
+    "venue": "The Galleria, Post Oak Blvd & Westheimer Rd",
+    "uncertainty": "",
+    "id": "38dcd545-05a8-5db8-94e0-df2a31949062",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "16:00",
+      "timezone": "America/Chicago",
+      "venue": "Post Oak Blvd & Westheimer Rd, Houston, TX"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-59061382e2d325c275",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-59061382e2d325c275",
+      "https://www.ucausa.org/national-rally#rally-houston"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/houston2.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/houston1.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/houston2.1685da238b07.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/houston1.9e52179ad7de.jpg"
+    ]
+  },
+  {
+    "number": "14",
+    "slug": "plano-vigil",
+    "city": "Plano",
+    "state": "TX",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "end": "15:00",
+    "timezone": "America/Chicago",
+    "venue": "Z Tao Marketplace, 2049 Coit Rd, Unit 300",
+    "uncertainty": "",
+    "id": "6121eace-a416-52fb-b1e1-2fdc9e780ae6",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "14:00",
+      "end": "15:00",
+      "timezone": "America/Chicago",
+      "venue": "2049 Coit Rd. Unit 300, Plano, TX 75075"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-da3cdaa3f7250cb48c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-da3cdaa3f7250cb48c",
+      "https://www.ucausa.org/national-rally#rally-dallas"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/dallas-fort-worth1.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca.6ce8ad657ae6.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/dallas-fort-worth1.2a8de351bbd4.jpg"
+    ]
+  },
+  {
+    "number": "15",
+    "slug": "austin-square",
+    "city": "Austin",
+    "state": "TX",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "11:30",
+    "end": "",
+    "timezone": "America/Chicago",
+    "venue": "Wooldridge Square, 900 Guadalupe St",
+    "uncertainty": "Conflicting end time",
+    "id": "f07e8ee4-bdca-5c9a-9e92-2e290b62243a",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c17a8f36e685ada52a",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c17a8f36e685ada52a",
+      "https://www.ucausa.org/national-rally#rally-austin"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/austin1.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/austin2.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/austin1.546130706e3e.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/austin2.951249ded2ec.jpg"
+    ]
+  },
+  {
+    "number": "16",
+    "slug": "iowa-city-ped-mall",
+    "city": "Iowa City",
+    "state": "IA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "",
+    "end": "",
+    "timezone": "America/Chicago",
+    "venue": "Ped Mall",
+    "uncertainty": "11:00 or 14:00, unresolved",
+    "id": "76cc4fbf-dbde-5d1c-b394-4f838ee2afba",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7b2f8d8ca4d483bdc9",
+      "https://www.ucausa.org/national-rally#rally-iowa-city"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time",
+      "Conflicting poster times remain unresolved",
+      "No exact verified start time"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/iowa-city2.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/iowa-city1.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca.6ce8ad657ae6.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/iowa-city2.82a8439845d3.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/iowa-city1.b390f804121b.jpg"
+    ]
+  },
+  {
+    "number": "17",
+    "slug": "st-paul-capitol",
+    "city": "St. Paul",
+    "state": "MN",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "end": "16:00",
+    "timezone": "America/Chicago",
+    "venue": "Minnesota State Capitol Upper Mall",
+    "uncertainty": "",
+    "id": "45225d58-9b47-5fc7-a167-c39a93d6a152",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-72db1ac0f11c804cfb",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-72db1ac0f11c804cfb",
+      "https://www.ucausa.org/national-rally#rally-st-paul"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time",
+      "Primary public venue not specified"
+    ],
+    "changes": [],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/03376361-8e3e-41d1-ba76-19009b02b97e.png",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/e35e1236-4463-48a1-a4b8-2aaaed900588.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/03376361-8e3e-41d1-ba76-19009b02b97e.bbf3f41a879d.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/e35e1236-4463-48a1-a4b8-2aaaed900588.9c0b1d83588d.jpg"
+    ]
+  },
+  {
+    "number": "18",
+    "slug": "madison-rally",
+    "city": "Madison",
+    "state": "WI",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "",
+    "end": "",
+    "timezone": "America/Chicago",
+    "venue": "Downtown Madison",
+    "uncertainty": "Time and venue pending",
+    "id": "e9fc7cca-d859-58ae-b6f5-ced58758bbeb",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-fd91297a4f825d058f",
+      "https://www.ucausa.org/national-rally#rally-madison"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time",
+      "Primary public venue not specified",
+      "Specific meeting point pending",
+      "No exact verified start time"
+    ],
+    "changes": [],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/27f660ce-3c62-4d68-b9e9-8f54ffed1e5f.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/27f660ce-3c62-4d68-b9e9-8f54ffed1e5f.5c003e662700.jpg"
+    ]
+  },
+  {
+    "number": "19",
+    "slug": "denver-capitol",
+    "city": "Denver",
+    "state": "CO",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "15:00",
+    "timezone": "America/Denver",
+    "venue": "Colorado State Capitol, West Steps",
+    "uncertainty": "",
+    "id": "612ed335-6568-5c10-9418-b3991d716f2e",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "15:00",
+      "timezone": "America/Denver",
+      "venue": "200 E Colfax Ave, Denver, CO 80203"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-9a82d04da448f59461",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-9a82d04da448f59461",
+      "https://www.ucausa.org/national-rally#rally-denver"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/596ccd0f-2d57-4eb2-a7b4-6315291f78d5.jpg"
+    ],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "20",
+    "slug": "honolulu-capitol",
+    "city": "Honolulu",
+    "state": "HI",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "12:00",
+    "timezone": "Pacific/Honolulu",
+    "venue": "Hawaii State Capitol, 415 S Beretania St",
+    "uncertainty": "",
+    "id": "a62c8819-c1d1-5781-a771-ce3f07e6d667",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3c0cccd85191faf4ba",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3c0cccd85191faf4ba"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/hawaii-three-islands-20261212.470592e7626a.jpg"
+    ]
+  },
+  {
+    "number": "21",
+    "slug": "kahului-rally",
+    "city": "Kahului",
+    "state": "HI",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "",
+    "timezone": "Pacific/Honolulu",
+    "venue": "275 W Kaahumanu Ave",
+    "uncertainty": "Public venue identity to verify",
+    "id": "70c2ec29-b1ae-5169-8366-a0bdb21a456e",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-87d226dbbe9142d982",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-87d226dbbe9142d982"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/hawaii-three-islands-20261212.470592e7626a.jpg"
+    ]
+  },
+  {
+    "number": "22",
+    "slug": "hilo-bandstand",
+    "city": "Hilo",
+    "state": "HI",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "",
+    "timezone": "Pacific/Honolulu",
+    "venue": "Moʻoheau Park Bandstand, 369 Kamehameha Ave",
+    "uncertainty": "",
+    "id": "26647721-3ba9-5f62-a9b8-d43cb68e5934",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-38c20596b8fc0a8417",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-38c20596b8fc0a8417"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/hawaii-three-islands-20261212.470592e7626a.jpg"
+    ]
+  },
+  {
+    "number": "23",
+    "slug": "washington-lincoln",
+    "city": "Washington",
+    "state": "DC",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "16:00",
+    "timezone": "America/New_York",
+    "venue": "Lincoln Memorial",
+    "uncertainty": "",
+    "id": "efe9a2c3-e85c-5102-a373-469136e145b0",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "16:00",
+      "timezone": "America/New_York",
+      "venue": "2 Lincoln Memorial Cir NW, Washington, DC 20002"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3cf091864647745cd6",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3cf091864647745cd6",
+      "https://www.ucausa.org/national-rally#rally-washington-dc"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/dc1.jpg",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/dc2.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/dc1.b30c1472d60f.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/dc2.b30c1472d60f.jpg"
+    ]
+  },
+  {
+    "number": "24",
+    "slug": "atlanta-doraville",
+    "city": "Doraville",
+    "state": "GA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "end": "16:00",
+    "timezone": "America/New_York",
+    "venue": "Asian Square, 5150 Buford Hwy NE",
+    "uncertainty": "Check updated location",
+    "id": "684ee799-4d71-5992-b9ef-61613b4f339a",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-31188e0abf17e79d18"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified",
+      "Original Doraville venue superseded; do not silently move this candidate to another Atlanta gathering"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/atlanta-liberty-plaza-20261212.7ac8d549e577.jpg"
+    ]
+  },
+  {
+    "number": "25",
+    "slug": "boston-chinatown",
+    "city": "Boston",
+    "state": "MA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "15:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Chinatown Gateway, Beach St & Hudson St",
+    "uncertainty": "",
+    "id": "085e964d-9ff7-5718-ba93-5ee81ca7db1f",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "Beach St & Hudson St, Boston, MA"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-16e6a330783119f518",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-16e6a330783119f518",
+      "https://www.ucausa.org/national-rally#rally-boston"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/a284a736-4f94-44f0-ad7d-047c60468184.png",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/boston1.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/a284a736-4f94-44f0-ad7d-047c60468184.23079739c111.jpg"
+    ]
+  },
+  {
+    "number": "26",
+    "slug": "philadelphia-chinatown",
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "15:00",
+    "timezone": "America/New_York",
+    "venue": "10th St & Arch St",
+    "uncertainty": "",
+    "id": "c7ab0d75-28b3-54ba-a0d2-d05e86194780",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7f10b9b93f3a8823ba",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7f10b9b93f3a8823ba"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "27",
+    "slug": "manhattan-city-hall",
+    "city": "New York",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "15:00",
+    "timezone": "America/New_York",
+    "venue": "City Hall Park, Broadway Sidewalk",
+    "uncertainty": "",
+    "id": "15a716ad-e7b7-5a47-9088-e8926d8c6681",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": "15:00",
+      "timezone": "America/New_York",
+      "venue": "Broadway Sidewalk (West Side of City Hall Park), New York, NY"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-666a2f01d0830b4f20",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-666a2f01d0830b4f20",
+      "https://www.ucausa.org/national-rally#rally-sub-2fe76c0d"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/ebed6599-0a7c-4e6b-9fb9-015b9a3cdabd.png",
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/08212775-f366-44b8-8de5-e218e43f8dcf.png"
+    ],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "28",
+    "slug": "brooklyn-vigil",
+    "city": "New York",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "16:00",
+    "end": "17:00",
+    "timezone": "America/New_York",
+    "venue": "44th St & Fort Hamilton Pkwy",
+    "uncertainty": "",
+    "id": "298f609d-81bc-56bf-bb12-3a16828cb674",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-5124c296075b182db1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-5124c296075b182db1"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "29",
+    "slug": "mineola-county",
+    "city": "Mineola",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Theodore Roosevelt Executive & Legislative Building, 1550 Franklin Ave",
+    "uncertainty": "",
+    "id": "cfcc688a-bd22-51ad-829e-e338fb014890",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "12:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "1550 Franklin Avenue, Mineola, NY"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-4bfc5f42c4c08d2fe4",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-4bfc5f42c4c08d2fe4",
+      "https://www.ucausa.org/national-rally#rally-r-db3dc0c6"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/7704967b-7a24-450b-8bfe-ae6f02163b8a.jpg"
+    ],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "30",
+    "slug": "millburn-taylor",
+    "city": "Millburn",
+    "state": "NJ",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "16:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Taylor Park",
+    "uncertainty": "",
+    "id": "61dd164d-cc3f-52df-bf71-6f8507b5cdd0",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:00",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": "100 Main St, Millburn, NJ 07041"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3d177ec6181dd820a1",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3d177ec6181dd820a1",
+      "https://www.ucausa.org/national-rally#rally-r-cf0928df"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/7618b4d6-33a0-477d-a9a5-df58249a2d5e.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/7618b4d6-33a0-477d-a9a5-df58249a2d5e.9cbb9aba7cc5.jpg"
+    ]
+  },
+  {
+    "number": "31",
+    "slug": "livingston-town-hall",
+    "city": "Livingston",
+    "state": "NJ",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "15:30",
+    "end": "17:00",
+    "timezone": "America/New_York",
+    "venue": "Livingston Town Hall, 357 S Livingston Ave",
+    "uncertainty": "",
+    "id": "e90fadbb-26c0-570e-a130-2a0fbe00c73f",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:30",
+      "end": "17:00",
+      "timezone": "America/New_York",
+      "venue": "357 S. Livingston Ave., Livingston, NJ 07039"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-2c238810f1fc5c3a58",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-2c238810f1fc5c3a58",
+      "https://www.ucausa.org/national-rally#rally-livingston-nj"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/livingston-nj1.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/livingston-nj1.02cda67f8472.jpg"
+    ]
+  },
+  {
+    "number": "32",
+    "slug": "princeton-monument",
+    "city": "Princeton",
+    "state": "NJ",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "14:00",
+    "timezone": "America/New_York",
+    "venue": "Monument Park, Route 27 & Nassau St",
+    "uncertainty": "Check latest schedule",
+    "id": "8a160b65-7619-566a-8020-095011ab1795",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-8e35b30d54709515d9",
+      "https://www.ucausa.org/national-rally#rally-princeton-nj"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Latest tracker marks time unresolved despite UCA time"
+    ],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/princeton-nj1.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/princeton-nj1.fbc351173d89.jpg",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/princeton-dec12-current.a8666e0912cf.jpg"
+    ]
+  },
+  {
+    "number": "33",
+    "slug": "raleigh-capitol",
+    "city": "Raleigh",
+    "state": "NC",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "14:00",
+    "timezone": "America/New_York",
+    "venue": "NC State Capitol, 1 E Edenton St",
+    "uncertainty": "Tentative",
+    "id": "7c971ac9-ae52-509b-9e28-7013a59a10cb",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-e8e1208d6d265f1512",
+      "https://www.ucausa.org/national-rally#rally-raleigh-durham"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "Primary announcement has no unambiguous exact time",
+      "Primary public venue not specified",
+      "Time remains tentative"
+    ],
+    "changes": [],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/e14463e9-2be9-410a-b1a9-59c619a3c26c.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/e14463e9-2be9-410a-b1a9-59c619a3c26c.7643434671f5.jpg"
+    ]
+  },
+  {
+    "number": "34",
+    "slug": "charlotte-government",
+    "city": "Charlotte",
+    "state": "NC",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "13:30",
+    "end": "14:30",
+    "timezone": "America/New_York",
+    "venue": "Charlotte-Mecklenburg Government Center, 600 E 4th St",
+    "uncertainty": "",
+    "id": "83eb4919-52c9-5e91-ab2d-50ed71724845",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "13:30",
+      "end": "14:30",
+      "timezone": "America/New_York",
+      "venue": "600 E 4th Street, Charlotte, NC 28202"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-bcfcb85b6a5eb8236d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-bcfcb85b6a5eb8236d",
+      "https://www.ucausa.org/national-rally#rally-r-2eda2e7d"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/6ef5c303-02cc-479e-adea-1eb9e448c525.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/6ef5c303-02cc-479e-adea-1eb9e448c525.d926210bd725.jpg"
+    ]
+  },
+  {
+    "number": "35",
+    "slug": "cary-arts",
+    "city": "Cary",
+    "state": "NC",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "17:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Cary Arts Center, 101 Dry Ave",
+    "uncertainty": "End time not announced",
+    "id": "b102e157-b546-50d6-8f7c-2d2d67a15e9a",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "17:00",
+      "end": "18:30",
+      "timezone": "America/New_York",
+      "venue": "101 Dry Avenue, Cary, NC 27511"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-c731e959108cfc1f6e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-c731e959108cfc1f6e",
+      "https://www.ucausa.org/national-rally#rally-r-9117f774"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately",
+      "Latest primary schedule retained; original poster remains in staging"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/67f29345-ad58-477d-9d18-593f1ae11b42.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/67f29345-ad58-477d-9d18-593f1ae11b42.7643434671f5.jpg"
+    ]
+  },
+  {
+    "number": "36",
+    "slug": "columbia-state-house",
+    "city": "Columbia",
+    "state": "SC",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "SC State House, 1100 Gervais St",
+    "uncertainty": "Time pending",
+    "id": "83a508f7-5b29-54b8-8255-74dc32773af5",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ea23d78d1cacc14be5"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified",
+      "No exact verified start time"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "37",
+    "slug": "tampa-convention",
+    "city": "Tampa",
+    "state": "FL",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "14:00",
+    "timezone": "America/New_York",
+    "venue": "Tampa Convention Center, 333 S Franklin St",
+    "uncertainty": "",
+    "id": "3f6faa32-193e-5acf-aaa5-df767cd6ee91",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "10:00",
+      "end": "14:00",
+      "timezone": "America/New_York",
+      "venue": "333 S Franklin St, Tampa, FL 33602"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-5eb774d1963f22696d",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-5eb774d1963f22696d",
+      "https://www.ucausa.org/national-rally#rally-r-33e0afc3"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/069fad79-fe30-4e1c-ba8e-1dac0eca83bf.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/caat.cdeaa3bcf0eb.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/ccctb.dd47852d6dba.png"
+    ]
+  },
+  {
+    "number": "38",
+    "slug": "buffalo-amherst",
+    "city": "Amherst",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-12",
+    "start": "16:30",
+    "end": "17:30",
+    "timezone": "America/New_York",
+    "venue": "Asia Food Market, 2055 Niagara Falls Blvd",
+    "uncertainty": "Time to verify",
+    "id": "f85a8d23-72d5-556a-9ffc-ad68fd1bd22f",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "16:30",
+      "end": "17:00",
+      "timezone": "America/New_York",
+      "venue": "2055 Niagara Falls Blvd, Amherst, NY 14228"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-4578ce300707d91bd0",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-4578ce300707d91bd0",
+      "https://www.ucausa.org/national-rally#rally-r-fcede1f9"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately",
+      "Latest primary schedule retained; original poster remains in staging"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/submissions/1a8056e7-3dac-4793-8482-759d04bae343.png"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/1a8056e7-3dac-4793-8482-759d04bae343.8772f2daa793.jpg"
+    ]
+  },
+  {
+    "number": "39",
+    "slug": "vancouver-memorial",
+    "city": "Vancouver",
+    "state": "BC",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "15:00",
+    "timezone": "America/Vancouver",
+    "venue": "Chinatown Memorial Square, Keefer St & Columbia St",
+    "uncertainty": "",
+    "id": "cf80084c-d00d-566a-89a3-5e428870a660",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ba027c1b45d850ed8e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ba027c1b45d850ed8e"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "40",
+    "slug": "richmond-library",
+    "city": "Richmond",
+    "state": "BC",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "15:00",
+    "end": "17:00",
+    "timezone": "America/Vancouver",
+    "venue": "Richmond Public Library Plaza, 7700 Minoru Gate",
+    "uncertainty": "Tentative",
+    "id": "044ca4c1-886a-565a-ac6f-09f92d3546bb",
+    "verified_schedule": {
+      "date": "2026-12-12",
+      "start": "15:00",
+      "end": "17:00",
+      "timezone": "America/Vancouver",
+      "venue": "Richmond Public Library Plaza, 7700 Minoru Gate"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-d583185f0ebeb49e00",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-d583185f0ebeb49e00",
+      "https://www.eventbrite.com/e/justice-for-jacky-liang-a-community-candlelight-vigil-tickets-2006245245536"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Original public registration corroborates tentative poster time"
+    ],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "41",
+    "slug": "coquitlam-city-hall",
+    "city": "Coquitlam",
+    "state": "BC",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "end": "15:00",
+    "timezone": "America/Vancouver",
+    "venue": "Coquitlam City Hall, Guildford Way & Pinetree Way",
+    "uncertainty": "",
+    "id": "152988ab-a88c-5416-83af-c64b995068fc",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-a3f1c491b71f03c575",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-a3f1c491b71f03c575"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "42",
+    "slug": "kelowna-ben-lee",
+    "city": "Kelowna",
+    "state": "BC",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "",
+    "timezone": "America/Vancouver",
+    "venue": "Ben Lee Park",
+    "uncertainty": "",
+    "id": "74aa64df-d99e-5ee5-b3e4-eb4ab96c3109",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-f203c892e3e31e7223",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-f203c892e3e31e7223"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "43",
+    "slug": "calgary-municipal",
+    "city": "Calgary",
+    "state": "AB",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "14:00",
+    "timezone": "America/Edmonton",
+    "venue": "Municipal Plaza, 800 Macleod Trail SE",
+    "uncertainty": "",
+    "id": "b95da019-568d-5657-8017-2841d651a755",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-053844b0db0b935263",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-053844b0db0b935263"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "44",
+    "slug": "toronto-nathan-phillips",
+    "city": "Toronto",
+    "state": "ON",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "15:00",
+    "timezone": "America/Toronto",
+    "venue": "Nathan Phillips Square, 100 Queen St W",
+    "uncertainty": "",
+    "id": "2a715a36-2db2-5ab6-8f44-6ff826ca5f60",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7885b067f8efc77c46",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7885b067f8efc77c46"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "45",
+    "slug": "montreal-bethune",
+    "city": "Montreal",
+    "state": "QC",
+    "country": "CA",
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "",
+    "timezone": "America/Toronto",
+    "venue": "Place Bethune / Norman Bethune Square",
+    "uncertainty": "To verify",
+    "id": "b0680c6b-5e52-503a-924e-3df9f824958f",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-3f4b5c2a32a1692492"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified",
+      "Both time and venue remain unresolved"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "46",
+    "slug": "brooklyn-community-meeting",
+    "city": "New York",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-09",
+    "start": "19:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "6023 Fort Hamilton Pkwy",
+    "uncertainty": "Public venue identity to verify",
+    "id": "7a270926-186a-5343-ab84-28ebb6dd7826",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-be2c2e13c1bd20c778"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified",
+      "Public venue identity and latest occurrence not independently verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "47",
+    "slug": "brooklyn-family-court",
+    "city": "New York",
+    "state": "NY",
+    "country": "US",
+    "date": "2026-12-10",
+    "start": "11:00",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Brooklyn Family Court, 330 Jay St",
+    "uncertainty": "Court schedule and public access require official confirmation",
+    "id": "e5404570-bd5f-52d2-b28a-0c3ac184a0d2",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-66c58ab224ad24918e"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified",
+      "Court calendar and public access not independently verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "48",
+    "slug": "markham-xinflix",
+    "city": "Markham",
+    "state": "ON",
+    "country": "CA",
+    "date": "2026-12-10",
+    "start": "14:00",
+    "end": "16:00",
+    "timezone": "America/Toronto",
+    "venue": "Xinflix Auditorium, 421 Bentley St, Unit 8",
+    "uncertainty": "",
+    "id": "40b9aca5-52d2-5373-8fd6-af869bfca331",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-317ecee6b7e49aaf27",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-317ecee6b7e49aaf27"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "49",
+    "slug": "uca-online-meeting",
+    "city": "Online",
+    "state": "",
+    "country": "US",
+    "date": "2026-12-10",
+    "start": "20:30",
+    "end": "",
+    "timezone": "America/New_York",
+    "venue": "Online",
+    "uncertainty": "No geographic point",
+    "id": "1fe800b5-6dbb-55e6-9dda-63fb25f2bb28",
+    "verified_schedule": {
+      "date": "2026-12-10",
+      "start": "20:30",
+      "end": null,
+      "timezone": "America/New_York",
+      "venue": null
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-ef579df2eaa4f63598",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-ef579df2eaa4f63598",
+      "https://www.ucausa.org/national-rally#rally-online"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/online.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/logos/uca.6ce8ad657ae6.png",
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/online.c17efa52a95a.jpg"
+    ]
+  },
+  {
+    "number": "50",
+    "slug": "dublin-emerald",
+    "city": "Dublin",
+    "state": "CA",
+    "country": "US",
+    "date": "2026-12-13",
+    "start": "15:00",
+    "end": "",
+    "timezone": "America/Los_Angeles",
+    "venue": "Emerald Glen Park, 4201 Central Pkwy",
+    "uncertainty": "",
+    "id": "8b51d102-49ba-55fd-9481-18653f7230c1",
+    "verified_schedule": {
+      "date": "2026-12-13",
+      "start": "15:00",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "venue": "4201 Central Pkwy, Dublin, CA 94568"
+    },
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-126f0ff5a83bc6a5e3",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-126f0ff5a83bc6a5e3",
+      "https://www.ucausa.org/national-rally#rally-dublin"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "publish",
+    "hold_reasons": [],
+    "changes": [
+      "Latest original-announcement venue retained; poster wording preserved separately"
+    ],
+    "primary_posters": [
+      "https://storage.googleapis.com/objects.ucausa.org/national-jacky-liang-day-posters/bay-area.jpg"
+    ],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/bay-area.85155feaf223.jpg"
+    ]
+  },
+  {
+    "number": "51",
+    "slug": "nashua-city-hall",
+    "city": "Nashua",
+    "state": "NH",
+    "country": "US",
+    "date": "2026-12-13",
+    "start": "13:00",
+    "end": "14:00",
+    "timezone": "America/New_York",
+    "venue": "Nashua City Hall, 229 Main St",
+    "uncertainty": "To verify",
+    "id": "c0210486-6311-525f-a9ab-42520c005f4f",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-06b12129fb6afa160c",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-06b12129fb6afa160c"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": []
+  },
+  {
+    "number": "52",
+    "slug": "cherry-hill-vigil",
+    "city": "Cherry Hill",
+    "state": "NJ",
+    "country": "US",
+    "date": "2026-12-19",
+    "start": "17:30",
+    "end": "19:00",
+    "timezone": "America/New_York",
+    "venue": "Marlton Plaza, 2005 E Marlton Pike",
+    "uncertainty": "Rain date 2026-12-20",
+    "id": "7351e4dd-a7cb-527c-833c-04b8e92bf278",
+    "verified_schedule": null,
+    "tracker_url": "https://houniaohome.com/tracker/jacky-liang/#event-x-7ae4e549ef8a714295",
+    "source_urls": [
+      "https://houniaohome.com/tracker/jacky-liang/#event-x-7ae4e549ef8a714295"
+    ],
+    "poster_version": "2026-12-08 23:56 America/Los_Angeles",
+    "checked_on": "2026-12-09",
+    "recommendation": "hold",
+    "hold_reasons": [
+      "No independently accessible original organizer announcement verified"
+    ],
+    "changes": [],
+    "primary_posters": [],
+    "latest_tracker_posters": [
+      "https://houniaohome.com/static/img/tracker/jacky-liang/posters/cherry-hill-nj1.bf7c239a12d8.jpg"
+    ]
+  }
+]

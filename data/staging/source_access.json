@@ -1,0 +1,138 @@
+{
+  "verified_on": "2026-12-09",
+  "results": [
+    {
+      "id": "fbi",
+      "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+      "status": 200,
+      "final_url": "https://cde.ucr.cjis.gov/LATEST/webapp/",
+      "bytes": 60799
+    },
+    {
+      "id": "doj",
+      "url": "https://www.justice.gov/hatecrimes/hate-crime-statistics",
+      "status": 200,
+      "final_url": "https://www.justice.gov/hatecrimes/hate-crime-statistics",
+      "bytes": 68735,
+      "title": "Hate Crimes | Facts and Statistics"
+    },
+    {
+      "id": "california",
+      "url": "https://data-openjustice.doj.ca.gov/dataset/hate-crime",
+      "status": 200,
+      "final_url": "https://data-openjustice.doj.ca.gov/user/login",
+      "bytes": 6169,
+      "title": "Log in | OpenJustice Data",
+      "links": []
+    },
+    {
+      "id": "stop",
+      "url": "https://stopaapihate.org/explore-our-data/",
+      "status": 200,
+      "final_url": "https://stopaapihate.org/explore-our-data/",
+      "bytes": 352097,
+      "title": "Reporting Center Data - Stop AAPI Hate Action"
+    },
+    {
+      "id": "aaf",
+      "url": "https://www.aafederation.org/research/2024-hah-findings/",
+      "status": 200,
+      "final_url": "https://www.aafederation.org/research/2024-hah-findings/",
+      "bytes": 328645,
+      "title": "More than Just Strategies: The Lasting Impact of the Hope Against Hate Campaign - Asian American Federation"
+    },
+    {
+      "id": "aajc",
+      "url": "https://www.advancingjustice-aajc.org/stand-against-hatred",
+      "status": 404,
+      "final_url": "https://www.advancingjustice-aajc.org/stand-against-hatred",
+      "bytes": 40815,
+      "title": "Page Not Found | Asian Americans Advancing Justice - AAJC"
+    },
+    {
+      "id": "densho",
+      "url": "https://encyclopedia.densho.org/Manzanar/",
+      "status": 403,
+      "final_url": "https://encyclopedia.densho.org/Manzanar/",
+      "bytes": 5137,
+      "title": "Just a moment..."
+    },
+    {
+      "id": "loc",
+      "url": "https://www.loc.gov/item/today-in-history/september-02/",
+      "status": 403,
+      "final_url": "https://www.loc.gov/item/today-in-history/september-02/",
+      "bytes": 5245,
+      "title": "Just a moment..."
+    },
+    {
+      "id": "nara",
+      "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+      "status": 200,
+      "final_url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+      "bytes": 50478,
+      "title": "Chinese Exclusion Act (1882) | National Archives"
+    },
+    {
+      "id": "fbi_catalog",
+      "url": "https://catalog.data.gov/api/3/action/package_show?id=hate-crime-statistics",
+      "status": 404,
+      "final_url": "https://catalog.data.gov/api/3/action/package_show?id=hate-crime-statistics",
+      "bytes": 36
+    },
+    {
+      "id": "stop_state",
+      "url": "https://stopaapihate.org/wp-content/uploads/2025/11/state-level-dataset-2020-2024.xlsx",
+      "status": 200,
+      "final_url": "https://stopaapihate.org/wp-content/uploads/2025/11/state-level-dataset-2020-2024.xlsx",
+      "bytes": 25119
+    },
+    {
+      "id": "stop_county",
+      "url": "https://stopaapihate.org/wp-content/uploads/2025/11/county-level-dataset-2020-2024.xlsx",
+      "status": 200,
+      "final_url": "https://stopaapihate.org/wp-content/uploads/2025/11/county-level-dataset-2020-2024.xlsx",
+      "bytes": 29070
+    },
+    {
+      "id": "fbi_table2019",
+      "url": "https://ucr.fbi.gov/hate-crime/2019/tables/table-1.xls",
+      "status": 403,
+      "final_url": "https://ucr.fbi.gov/hate-crime/2019/tables/table-1.xls",
+      "bytes": 212000,
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "id": "fbi_pdf2025",
+      "url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+      "status": 200,
+      "final_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+      "bytes": 1167012,
+      "content_type": "application/pdf"
+    },
+    {
+      "id": "aajc_correct",
+      "url": "https://www.advancingjustice-aajc.org/anti-asian-hate",
+      "status": 200,
+      "final_url": "https://www.advancingjustice-aajc.org/anti-asian-hate",
+      "bytes": 63719,
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "id": "aajc_stand",
+      "url": "https://www.standagainsthatred.org/about",
+      "status": 200,
+      "final_url": "https://www.standagainsthatred.org/about",
+      "bytes": 77829,
+      "content_type": "text/html;charset=utf-8"
+    },
+    {
+      "id": "ca_portal",
+      "url": "https://openjustice.doj.ca.gov/exploration/crime-statistics/hate-crime",
+      "status": 200,
+      "final_url": "https://openjustice.doj.ca.gov/exploration/crime-statistics/hate-crime",
+      "bytes": 3139,
+      "content_type": "text/html; charset=UTF-8"
+    }
+  ]
+}
