@@ -123,7 +123,7 @@ test("Owner dashboard has localized navigation, account identity and a Team-only
   await page.locator("#admin-language").click();
   await expect(page.locator("#collections")).toContainText("团队与权限");
   await expect(page.locator("#roles")).toContainText("账号编号");
-  await page.getByRole("button", { name: "待审提交", exact: true }).click();
+  await page.getByRole("button", { name: "公众提交", exact: true }).click();
   await expect(page.locator("#roles")).toBeHidden();
   await expect(page.locator("#admin-list")).toContainText("没有记录");
   await page.screenshot({ path: "test-results/phase5-admin.png" });

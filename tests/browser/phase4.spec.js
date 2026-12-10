@@ -132,6 +132,8 @@ test("moderator sign-in, safe record rendering, held review and approval use aut
     name: "Hold",
     exact: true,
   }).click();
+  await expect(page.locator("#admin-list")).not.toContainText(row.title);
+  await page.locator('[data-submission-view="held"]').click();
   await expect(page.locator("#admin-list")).toContainText("On hold");
   await page.locator("#admin-list article button").click();
   await page.locator("#review-notes").fill("TEST source checked");
@@ -139,6 +141,7 @@ test("moderator sign-in, safe record rendering, held review and approval use aut
     name: "Approve",
     exact: true,
   }).click();
+  await page.locator('[data-submission-view="reviewed"]').click();
   await expect(page.locator("#admin-list")).toContainText("Approved");
   expect(calls.map((c) => c.p_decision)).toEqual(["hold", "approve"]);
 });

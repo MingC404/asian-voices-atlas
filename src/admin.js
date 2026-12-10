@@ -5,18 +5,20 @@ import "./styles/phase5.css";
 import { createClient } from "@supabase/supabase-js";
 import { normalizeProjectUrl } from "./services/supabase-config.js";
 import { valueLabel } from "./i18n/ui.js";
+import { displayEventTime } from "./services/records.js";
 let language = localStorage.getItem("ava:admin-language") === "zh"
   ? "zh"
   : "en";
 const a = (en, zh) => language === "zh" ? zh : en,
   $ = (s) => document.querySelector(s),
-  el = (tag, text) => {
+  el = (tag, text, className) => {
     const e = document.createElement(tag);
     e.textContent = text;
+    if (className) e.className = className;
     return e;
   };
 const navNames = {
-  submissions: ["Submissions", "待审提交"],
+  submissions: ["Submissions", "公众提交"],
   events: ["Community Actions", "社区行动"],
   reports: ["Correction Reports", "纠错反馈"],
   audit: ["Audit Log", "审核日志"],
@@ -70,7 +72,7 @@ const label = (k) =>
 const terms = {
   pending: ["Pending", "待审核"],
   held: ["On hold", "暂缓"],
-  approved: ["Approved", "已批准"],
+  approved: ["Approved", "已通过"],
   rejected: ["Rejected", "已拒绝"],
   published: ["Published", "已发布"],
   draft: ["Draft", "草稿"],
@@ -114,6 +116,7 @@ let client,
   statusKey = "welcome",
   lastDiagnostic = "";
 const selected = new Set();
+let submissionView = "pending", reviewAudit = [];
 function status(key) {
   statusKey = key;
   const messages = {
@@ -122,8 +125,8 @@ function status(key) {
       "请使用已授权的独立账号登录。刷新页面需重新登录。",
     ],
     loaded: [
-      "Records loaded. Search and counts apply to this page.",
-      "记录已加载；搜索和数量统计针对当前页。",
+      "Records loaded. Submission counts cover all submissions; other collections show one page.",
+      "记录已加载；公众提交数量覆盖全部提交，其他栏目按页显示。",
     ],
     saved: ["Saved with an audit record.", "已保存并记录审核历史。"],
     reviewed: [
@@ -164,11 +167,11 @@ function shell() {
       a("Sign in", "登录")
     }</button></form><p id="admin-status" role="status"></p><section id="workspace" hidden><p id="identity"></p><nav id="collections" aria-label="${
       a("Staff sections", "后台栏目")
-    }"></nav><div class="admin-toolbar"><label>${
+    }"></nav><nav id="submission-views" hidden></nav><div class="admin-toolbar"><label><span id="admin-search-label">${
       a("Search this page", "搜索当前页")
-    }<input id="admin-search" type="search"></label><label>${
+    }</span><input id="admin-search" type="search"></label><label>${
       a("Status", "状态")
-    }<select id="admin-filter"><option value="">${a("All", "全部")}</option>${
+    }<select id="admin-filter" aria-label="${a("Status", "状态")}"><option value="">${a("All", "全部")}</option>${
       [
         "pending",
         "held",
@@ -190,8 +193,8 @@ function shell() {
       a("Team & Roles", "团队与权限")
     }</h2><p>${
       a(
-        "Create or invite the account in Supabase Auth first. Grant a role to its account ID.",
-        "先在 Supabase Auth 创建或邀请独立账号，再根据账号编号授权。",
+        "Create a password account in Supabase Authentication → Users first, then grant its User UID a role here. Email invitations still need a separate password setup flow.",
+        "先在 Supabase Authentication → Users 创建密码账号，再在此按 User UID 授权。邮件邀请目前仍缺少独立设密流程。",
       )
     }</p><label>${
       a("Account ID", "账号编号")
@@ -248,7 +251,21 @@ async function load() {
     $("#workspace").hidden = true;
     throw Error("Staff authorization required");
   }
-  rows = await rpc("admin_list", { p_kind: kind, p_offset: offset });
+  if (kind === "submissions") {
+    const submissions = [];
+    for (let pageOffset = 0; pageOffset <= 100000; pageOffset += 100) {
+      const page = await rpc("admin_list", { p_kind: kind, p_offset: pageOffset });
+      submissions.push(...page);
+      if (page.length < 100) break;
+      if (pageOffset === 100000) throw Error("Too many submissions to summarize safely.");
+    }
+    rows = [...new Map(submissions.map(row => [row.submission_id, row])).values()];
+    // Audit is optional enrichment. A missing audit response must not hide the queue.
+    try { reviewAudit = await rpc("admin_list", { p_kind: "audit", p_offset: 0 }); }
+    catch { reviewAudit = []; }
+  } else {
+    rows = await rpc("admin_list", { p_kind: kind, p_offset: offset });
+  }
   selected.clear();
   selectedRecord = null;
   $("#editor").hidden = true;
@@ -278,6 +295,9 @@ function setupWorkspace() {
       action(async () => {
         kind = k;
         offset = 0;
+        $("#admin-search").value = "";
+        $("#admin-filter").value = "";
+        if (k === "submissions") submissionView = "pending";
         setupWorkspace();
         await load();
       });
@@ -285,13 +305,129 @@ function setupWorkspace() {
   }
   $("#roles").hidden = identity.role !== "owner" || kind !== "staff";
 }
+function configureSubmissionViews() {
+  const isSubmissions = kind === "submissions";
+  const nav = $("#submission-views"), filter = $("#admin-filter");
+  nav.hidden = !isSubmissions;
+  nav.setAttribute("aria-label", a("Submission views", "提交视图"));
+  nav.replaceChildren();
+  $("#admin-search-label").textContent = isSubmissions
+    ? a("Search submissions", "搜索公众提交") : a("Search this page", "搜索当前页");
+  if (isSubmissions) {
+    for (const [view, en, zh] of [["pending", "Needs review", "待审核"], ["held", "On hold", "暂缓"], ["reviewed", "Reviewed", "已处理"]]) {
+      const count = rows.filter(r => view === "reviewed"
+        ? ["approved", "rejected"].includes(r.moderation_status) : r.moderation_status === view).length;
+      const button = el("button", "");
+      button.type = "button";
+      button.dataset.submissionView = view;
+      button.className = "submission-view " + view;
+      button.setAttribute("aria-pressed", String(view === submissionView));
+      button.append(el("span", a(en, zh)), el("strong", String(count), "view-count"));
+      button.onclick = () => {
+        submissionView = view;
+        offset = 0;
+        selectedRecord = null;
+        $("#editor").hidden = true;
+        filter.value = "";
+        render();
+      };
+      nav.append(button);
+    }
+  }
+  const previous = filter.value;
+  filter.replaceChildren();
+  const statuses = isSubmissions
+    ? submissionView === "reviewed" ? ["", "approved", "rejected"] : [submissionView]
+    : ["", "pending", "held", "approved", "rejected", "published", "draft", "archived"];
+  for (const value of statuses) {
+    const option = el("option", value ? term(value) : a("All results", "全部结果"));
+    option.value = value;
+    filter.append(option);
+  }
+  if (statuses.includes(previous)) filter.value = previous;
+  filter.closest("label").hidden = isSubmissions && submissionView !== "reviewed";
+}
+function statusBadge(value) {
+  return el("span", term(value), "record-status status-" + value);
+}
+function staffTime(value) {
+  const date = new Date(value);
+  return value && Number.isFinite(date.getTime())
+    ? new Intl.DateTimeFormat(language === "zh" ? "zh-CN" : "en-US", { dateStyle: "medium", timeStyle: "short" }).format(date)
+    : a("Not recorded", "未记录");
+}
+function linkedAction(row) {
+  const box = el("div", "", "submission-link");
+  if (row.moderation_status !== "approved") return box;
+  if (!row.published_event_id) {
+    box.append(el("p", a("Approved; no linked Action ID recorded.", "已通过，尚无关联 Action 编号记录。")));
+    return box;
+  }
+  const link = el("a", a("View linked Action", "查看关联 Action"));
+  const url = new URL("./", location.href);
+  url.searchParams.set("event", row.published_event_id);
+  link.href = url.href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  box.append(link, el("span", short(row.published_event_id), "linked-action-id"), el("p",
+    a("Approval may link to an existing Action; it does not always create a new activity.", "审批可能关联已有 Action，不一定新增活动。")));
+  const count = rows.filter(r => r.moderation_status === "approved" && r.published_event_id === row.published_event_id).length;
+  if (count > 1) box.append(el("p", a(`${count} approved submissions link to this same Action.`, `${count} 条已通过提交关联同一条 Action。`)));
+  return box;
+}
+function renderSubmissions(list, query, filter) {
+  const reviewed = submissionView === "reviewed";
+  const matching = rows.filter(row => {
+    if (reviewed ? !["approved", "rejected"].includes(row.moderation_status) : row.moderation_status !== submissionView) return false;
+    return (!filter || row.moderation_status === filter) && (!query || JSON.stringify(row).toLowerCase().includes(query));
+  }).sort((x, y) => reviewed
+    ? (Date.parse(y.reviewed_at) || 0) - (Date.parse(x.reviewed_at) || 0)
+    : (Date.parse(x.submitted_at) || 0) - (Date.parse(y.submitted_at) || 0));
+  offset = Math.min(offset, Math.max(0, Math.ceil(matching.length / 100) - 1) * 100);
+  $("#previous").disabled = offset === 0;
+  $("#more").disabled = offset + 100 >= matching.length;
+  $("#page-number").textContent = a("Page ", "第 ") + (offset / 100 + 1) + a("", " 页");
+  $("#pending-count").textContent = a(
+    `All submissions: ${rows.filter(r => r.moderation_status === "pending").length} need review · ${rows.filter(r => r.moderation_status === "held").length} on hold · ${matching.length} match this view and search`,
+    `全部提交：${rows.filter(r => r.moderation_status === "pending").length} 条待审核 · ${rows.filter(r => r.moderation_status === "held").length} 条暂缓 · 当前视图及搜索匹配 ${matching.length} 条`,
+  );
+  for (const row of matching.slice(offset, offset + 100)) {
+    const card = el("article", "", "submission-card");
+    card.dataset.submissionId = row.submission_id;
+    const heading = el("div", "", "submission-heading");
+    if (reviewed) heading.append(statusBadge(row.moderation_status));
+    heading.append(el("h2", row.title));
+    if (!reviewed) heading.append(statusBadge(row.moderation_status));
+    card.append(heading);
+    if (reviewed) {
+      card.append(el("p", a("Reviewed: ", "审核时间：") + staffTime(row.reviewed_at), "submission-review-time"));
+      const audit = reviewAudit.find(log => log.target_id === row.submission_id && log.action === (row.moderation_status === "approved" ? "approve" : "reject") &&
+        (!log.after_record?.reviewed_at || log.after_record.reviewed_at === row.reviewed_at));
+      if (audit?.actor_id) card.append(el("p", a("Reviewer account: ", "审核人账号：") + short(audit.actor_id), "submission-reviewer"));
+    }
+    card.append(el("p", a("Activity: ", "活动时间：") + displayEventTime(row, language), "submission-event-time"),
+      el("p", a("Submitted: ", "提交时间：") + staffTime(row.submitted_at), "submission-submitted-time"));
+    if (row.moderation_status === "approved") card.append(linkedAction(row));
+    const button = el("button", reviewed ? a("View submission", "查看提交") : a("View and review", "查看并审核"), "review-entry");
+    button.type = "button";
+    button.onclick = () => edit(row);
+    card.append(button);
+    list.append(card);
+  }
+  if (!list.children.length) list.append(el("p", a("No records match this view and search.", "当前视图及搜索条件下没有记录。"), "submission-empty"));
+}
 function render() {
   setupWorkspace();
+  configureSubmissionViews();
   const query = $("#admin-search").value.toLowerCase(),
     filter = $("#admin-filter").value,
     list = $("#admin-list");
   list.replaceChildren();
-  $("#batch").hidden = kind !== "submissions";
+  $("#batch").hidden = true;
+  if (kind === "submissions") {
+    renderSubmissions(list, query, filter);
+    return;
+  }
   $("#previous").disabled = offset === 0;
   $("#more").disabled = rows.length < 100;
   $("#page-number").textContent = a("Page ", "第 ") + (offset / 100 + 1) +
@@ -394,6 +530,10 @@ function edit(r) {
   const box = $("#editor");
   box.hidden = false;
   box.replaceChildren(el("h2", r.title || a("Record details", "记录详情")));
+  if (kind === "submissions") {
+    box.append(statusBadge(r.moderation_status));
+    if (r.moderation_status === "approved") box.append(linkedAction(r));
+  }
   const dl = el("dl", "");
   dl.className = "record-details-grid";
   for (
@@ -450,6 +590,7 @@ function edit(r) {
   );
   box.append(diagnostic);
   if (["audit", "staff"].includes(kind)) return;
+  if (kind === "submissions" && !["pending", "held"].includes(r.moderation_status)) return;
   const notesLabel = el("label", a("Review notes", "审核备注")),
     notes = document.createElement("textarea");
   notes.id = "review-notes";
@@ -682,6 +823,7 @@ function bind() {
       identity = await rpc("admin_identity");
       if (!identity?.role) throw Error("Authenticated but unauthorized");
       kind = identity.role === "data_editor" ? "incidents" : "submissions";
+      submissionView = "pending";
       offset = 0;
       await load();
     });
@@ -691,18 +833,20 @@ function bind() {
       await client.auth.signOut();
       location.reload();
     });
-  $("#admin-search").oninput = render;
-  $("#admin-filter").onchange = render;
+  $("#admin-search").oninput = () => { if (kind === "submissions") offset = 0; render(); };
+  $("#admin-filter").onchange = () => { if (kind === "submissions") offset = 0; render(); };
   $("#refresh").onclick = () => action(() => load());
   $("#more").onclick = () =>
     action(async () => {
       offset += 100;
-      await load();
+      if (kind === "submissions") render();
+      else await load();
     });
   $("#previous").onclick = () =>
     action(async () => {
       offset = Math.max(0, offset - 100);
-      await load();
+      if (kind === "submissions") render();
+      else await load();
     });
   $("#batch").onclick = () =>
     action(async () => {
