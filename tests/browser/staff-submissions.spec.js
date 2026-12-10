@@ -37,6 +37,7 @@ test('default review queue counts across RPC pages; hold/reject refresh counts w
  await expect(page.locator('[data-submission-view=pending] strong')).toHaveText('2');await expect(page.locator('[data-submission-view=held] strong')).toHaveText('1');
  await expect(page.locator('#admin-list article')).toHaveCount(2);expect(reads.some(r=>r.p_kind==='submissions'&&r.p_offset===100)).toBe(true);
  await expect(page.locator('#admin-list')).not.toContainText('private-fixture@example.org');
+  await expect(page.locator('#admin-list .submission-duplicate').first()).toContainText('Compare sources');
  await expect(page.getByRole('button',{name:/Approve selected|^Approve$|^Reject$|^Hold$/})).toHaveCount(0);
  await expect(page.locator('#admin-list .submission-event-time').first()).toContainText('2027');
  await expect(page.locator('#admin-list .submission-submitted-time').first()).toContainText('2026');

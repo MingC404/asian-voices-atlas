@@ -130,8 +130,8 @@ function status(key) {
     ],
     saved: ["Saved with an audit record.", "已保存并记录审核历史。"],
     reviewed: [
-      "Review saved. Approved actions are available on the public map.",
-      "审核已保存；批准的活动可在公开地图检索。",
+      "Review saved. The list and counts have been refreshed.",
+      "审核已保存，列表与数量已更新。",
     ],
     role: [
       "Role updated. Revocation applies immediately to new operations.",
@@ -408,6 +408,11 @@ function renderSubmissions(list, query, filter) {
     card.append(el("p", a("Activity: ", "活动时间：") + displayEventTime(row, language), "submission-event-time"),
       el("p", a("Submitted: ", "提交时间：") + staffTime(row.submitted_at), "submission-submitted-time"));
     if (row.moderation_status === "approved") card.append(linkedAction(row));
+    if (!reviewed && rows.some(other => other.submission_id !== row.submission_id &&
+      ((row.official_url && other.official_url === row.official_url) ||
+        (other.title === row.title && other.start_datetime === row.start_datetime)))) {
+      card.append(el("p", a("Possible matching submission. Compare sources and linked Actions before approval.", "可能存在相同活动的提交，请在审核前对照来源与关联 Action。"), "submission-duplicate"));
+    }
     const button = el("button", reviewed ? a("View submission", "查看提交") : a("View and review", "查看并审核"), "review-entry");
     button.type = "button";
     button.onclick = () => edit(row);
