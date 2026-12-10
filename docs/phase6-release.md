@@ -4,6 +4,17 @@
 
 生产 SQL 已执行，公开基线为 16 Memory / 103 Action，均排除 TEST。不得重跑 SQL、恢复旧 16/26 预期、重复处理既有 Irvine 审批或重建本机测试凭证。
 
+## 最终交付状态（2026-12-10）
+
+- GitHub Pages 已部署成功，应用提交为 `c424ab003a1a3c39cb40c0d7f4cfd5cbe27fb431`：[部署运行](https://github.com/MingC404/asian-voices-atlas/actions/runs/48479123775)。后续仅更新本文档，无需重新构建应用。
+- 正式 Chrome、Edge 两个独立浏览器会话实际通过：首页 HTTP 200、16/103 计数、Vincent Chin 与 Irvine 详情、地图点位及列表入口、无坐标线上活动、中英文、移动 Bottom Sheet、无复制链接控件、Submit Event 及真实 Widget 加载。
+- 用户在正式站完成真实挑战与发送，返回成功编号；随后用户确认在正式 Owner 后台完成对应 pending 收件核对及 Reject。内容为用户随填测试，保持 rejected 并保留审核证据，不作为真实活动发布。具体编号仅保存在忽略的本机交付记录中，不提交私有内容。
+- Owner 私有状态由用户在正式后台确认；本轮收尾没有用服务端密钥模拟 Owner，也没有直接读取其浏览器会话或声称另做了 authenticated RPC 复核。
+- 拒绝测试投稿后，独立匿名只读复核仍为 16 已发布 Memory、103 已发布 Action；待审提交和纠错表继续返回 401 / 42501。
+- 最终公众提交保持开放：前端 true、Worker public=true / test-access=false、Edge public / enabled=true。Widget 与 Edge hostname 均仅保留 `mingc404.github.io`，临时 `127.0.0.1` 已移除；旧本机凭证没有重建。
+- 32 项本地单元/隔离数据库检查及构建通过；浏览器回归与最终定向复核通过。没有重跑生产 SQL。
+- 双独立审核账号并发未执行；此前并发 approve 来自同一 Owner。该边界保持明确，不影响已完成的正式提交和拒绝流程。
+
 ## 视觉修改
 
 - 桌面侧栏从 340px 增至 388px；1450px 以上从 350px 增至 398px。较窄桌面按可用空间收窄；移动导航保持原布局。
